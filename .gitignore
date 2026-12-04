@@ -6,3 +6,4 @@ app/public/obras/
 salida/
 *.log
 .venv-cb/
+videos/

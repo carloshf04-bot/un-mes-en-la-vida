@@ -20,6 +20,7 @@ node scripts/producir.mjs <slug> --sin-render               # mete los tiempos r
 node scripts/producir.mjs <slug> --muestras                 # render del largo + mezcla a -14 LUFS + miniaturas
 node scripts/shorts.mjs <slug>                              # trocea el largo en shorts verticales de 45–60 s
 node scripts/publicacion.mjs <slug>                         # publicacion.md con capítulos (minutos) y un título por short real
+node scripts/carpeta.mjs <slug>                             # guarda en videos/ «LARGO <TEMA>.mp4» y «SHORT <TEMA> (1∕4).mp4»… (TEMA = "tema" del guion)
 # En serie y reanudable: bash scripts/voces.sh <slugs…>; bash scripts/render.sh <slugs…>; bash scripts/cierre.sh <slugs…>
 # cierre.sh corrige el pico real si pasa de -1 dBTP (scripts/pico.sh) y corta los shorts.
 ```

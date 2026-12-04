@@ -45,6 +45,7 @@ La voz (Chatterbox, narrador de España, con `"velocidad": 1.15`) lee unas **120
   // Si quien narra es MUJER o NIÑA: "voz": "narradora-es" (obligatorio).
   "voz": "narradora-es",
   "drama": 0.65,                      // expresividad global de la voz (0.4 sereno · 0.65 documental · 0.85 muy dramático)
+  "tema": "SOLDADO DE WASHINGTON",   // nombre corto en mayúsculas para la carpeta videos/ (LARGO <TEMA>, SHORT <TEMA> (1∕4)); que no repita ninguno de oficina/temas.json
   "velocidad": 1.15,                  // con Chatterbox: acelera el audio sin cambiar el tono (recomendado 1.15)
   "musica": "calma | nostalgia | tension | epico | futuro | misterio",
   "paleta": { "acento": "#f2b544", "texto": "#f5efe0", "fondo": "#0c1424", "papel": "#f3e9d2" },
