@@ -79,6 +79,10 @@ Lanza los puestos como subagentes:
   - Los misterios sin dar teorías por probadas.
 - **La tarea programada** del estudio sigue en pausa: reactívala solo si yo lo digo.
 
+## Calendario de publicación
+
+Está en `oficina/CALENDARIO_PUBLICACION.md`. Ya están publicadas las semanas del 23 de noviembre y del 30 de noviembre al 4 de diciembre. Las del 7, 14 y 21 de diciembre están producidas y programadas. Cada semana nueva va a continuación, con un vídeo por día laborable.
+
 ## Dónde lo dejamos (semana del 28 de diciembre de 2026, sin hacer)
 
 En `ideas/banco.md` están marcadas `[~]` y tienen ya la ficha de investigación:
