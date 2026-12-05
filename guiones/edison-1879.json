@@ -60,7 +60,12 @@
       "pelo": "#4a3a2c",
       "peinado": "corto",
       "barba": "ninguna",
-      "ropa": { "tipo": "camisa", "color": "#ece8de", "color2": "#5e5e62", "detalle": "#3a3530" },
+      "ropa": {
+        "tipo": "camisa",
+        "color": "#ece8de",
+        "color2": "#5e5e62",
+        "detalle": "#3a3530"
+      },
       "sombrero": "ninguno",
       "gafas": false,
       "altura": 1,
@@ -71,7 +76,12 @@
       "pelo": "#4a3a2c",
       "peinado": "corto",
       "barba": "ninguna",
-      "ropa": { "tipo": "abrigo", "color": "#2b2a2c", "color2": "#45454b", "detalle": "#1a1a1a" },
+      "ropa": {
+        "tipo": "abrigo",
+        "color": "#2b2a2c",
+        "color2": "#45454b",
+        "detalle": "#1a1a1a"
+      },
       "sombrero": "ninguno",
       "gafas": false,
       "altura": 1,
@@ -82,7 +92,12 @@
       "pelo": "#3b2a20",
       "peinado": "corto",
       "barba": "corta",
-      "ropa": { "tipo": "camisa", "color": "#d8cfbe", "color2": "#3a3530", "detalle": "#4a3a2e" },
+      "ropa": {
+        "tipo": "camisa",
+        "color": "#d8cfbe",
+        "color2": "#3a3530",
+        "detalle": "#4a3a2e"
+      },
       "sombrero": "ninguno",
       "gafas": false,
       "altura": 1.02,
@@ -93,7 +108,12 @@
       "pelo": "#5a4030",
       "peinado": "corto",
       "barba": "bigote",
-      "ropa": { "tipo": "traje", "color": "#3a3e4a", "color2": "#3a3e4a", "detalle": "#efe9de" },
+      "ropa": {
+        "tipo": "traje",
+        "color": "#3a3e4a",
+        "color2": "#3a3e4a",
+        "detalle": "#efe9de"
+      },
       "sombrero": "ninguno",
       "gafas": true,
       "altura": 1,
@@ -104,7 +124,12 @@
       "pelo": "#6b4a30",
       "peinado": "corto",
       "barba": "ninguna",
-      "ropa": { "tipo": "camisa", "color": "#c9bfae", "color2": "#4a4a52", "detalle": "#8a7a62" },
+      "ropa": {
+        "tipo": "camisa",
+        "color": "#c9bfae",
+        "color2": "#4a4a52",
+        "detalle": "#8a7a62"
+      },
       "sombrero": "ninguno",
       "gafas": false,
       "altura": 0.95,
@@ -115,7 +140,12 @@
       "pelo": "#4a3424",
       "peinado": "corto",
       "barba": "corta",
-      "ropa": { "tipo": "camisa", "color": "#8a7f6e", "color2": "#3e3a34", "detalle": "#6b4a2e" },
+      "ropa": {
+        "tipo": "camisa",
+        "color": "#8a7f6e",
+        "color2": "#3e3a34",
+        "detalle": "#6b4a2e"
+      },
       "sombrero": "ninguno",
       "gafas": false,
       "altura": 1,
@@ -126,7 +156,12 @@
       "pelo": "#8a6a48",
       "peinado": "corto",
       "barba": "bigote",
-      "ropa": { "tipo": "camisa", "color": "#d8d0c0", "color2": "#4a4038", "detalle": "#7a6a58" },
+      "ropa": {
+        "tipo": "camisa",
+        "color": "#d8d0c0",
+        "color2": "#4a4038",
+        "detalle": "#7a6a58"
+      },
       "sombrero": "ninguno",
       "gafas": false,
       "altura": 0.98,
@@ -137,7 +172,12 @@
       "pelo": "#2a2220",
       "peinado": "corto",
       "barba": "bigote",
-      "ropa": { "tipo": "abrigo", "color": "#2a2a2e", "color2": "#3a3a40", "detalle": "#1a1a1a" },
+      "ropa": {
+        "tipo": "abrigo",
+        "color": "#2a2a2e",
+        "color2": "#3a3a40",
+        "detalle": "#1a1a1a"
+      },
       "sombrero": "ala",
       "colorSombrero": "#1e1e1e",
       "gafas": false,
@@ -149,7 +189,12 @@
       "pelo": "#8a8278",
       "peinado": "corto",
       "barba": "corta",
-      "ropa": { "tipo": "traje", "color": "#2a2a30", "color2": "#2a2a30", "detalle": "#efe9de" },
+      "ropa": {
+        "tipo": "traje",
+        "color": "#2a2a30",
+        "color2": "#2a2a30",
+        "detalle": "#efe9de"
+      },
       "sombrero": "ninguno",
       "gafas": false,
       "altura": 1.02,
@@ -160,7 +205,12 @@
       "pelo": "#2e2018",
       "peinado": "mono",
       "barba": "ninguna",
-      "ropa": { "tipo": "vestido", "color": "#5a2333", "color2": "#5a2333", "detalle": "#e8dcc8" },
+      "ropa": {
+        "tipo": "vestido",
+        "color": "#5a2333",
+        "color2": "#5a2333",
+        "detalle": "#e8dcc8"
+      },
       "sombrero": "ninguno",
       "gafas": false,
       "altura": 0.92,
@@ -172,7 +222,12 @@
       "pelo": "#4a3326",
       "peinado": "trenzas",
       "barba": "ninguna",
-      "ropa": { "tipo": "vestido", "color": "#efe9de", "color2": "#efe9de", "detalle": "#2c3550" },
+      "ropa": {
+        "tipo": "vestido",
+        "color": "#efe9de",
+        "color2": "#efe9de",
+        "detalle": "#2c3550"
+      },
       "sombrero": "ninguno",
       "gafas": false,
       "altura": 0.6,
@@ -184,7 +239,12 @@
       "pelo": "#6a5a4a",
       "peinado": "mono",
       "barba": "ninguna",
-      "ropa": { "tipo": "vestido", "color": "#2e2a28", "color2": "#2e2a28", "detalle": "#f4efe4" },
+      "ropa": {
+        "tipo": "vestido",
+        "color": "#2e2a28",
+        "color2": "#2e2a28",
+        "detalle": "#f4efe4"
+      },
       "sombrero": "panuelo",
       "colorSombrero": "#efe9de",
       "gafas": false,
@@ -197,7 +257,12 @@
       "pelo": "#3a2a1e",
       "peinado": "corto",
       "barba": "bigote",
-      "ropa": { "tipo": "abrigo", "color": "#1d1c22", "color2": "#26252a", "detalle": "#c9b48a" },
+      "ropa": {
+        "tipo": "abrigo",
+        "color": "#1d1c22",
+        "color2": "#26252a",
+        "detalle": "#c9b48a"
+      },
       "sombrero": "copa",
       "colorSombrero": "#141414",
       "gafas": false,
@@ -209,7 +274,12 @@
       "pelo": "#5b3a24",
       "peinado": "mono",
       "barba": "ninguna",
-      "ropa": { "tipo": "vestido", "color": "#2c3550", "color2": "#2c3550", "detalle": "#e6dccb" },
+      "ropa": {
+        "tipo": "vestido",
+        "color": "#2c3550",
+        "color2": "#2c3550",
+        "detalle": "#e6dccb"
+      },
       "sombrero": "ninguno",
       "gafas": false,
       "altura": 0.92,
@@ -223,16 +293,40 @@
         "texto": "La última noche de mil ochocientos setenta y nueve, los trenes llegan llenos a mi pueblo. Una multitud baja al andén para ver una luz que no tiene llama. Y alguien, entre la gente, viene dispuesto a apagarla.",
         "drama": 0.85,
         "fondo": {
-          "lugar": "calle", "hora": "noche", "clima": "despejado", "nevado": true, "luna": false,
+          "lugar": "calle",
+          "hora": "noche",
+          "clima": "despejado",
+          "nevado": true,
+          "luna": false,
           "props": [
-            { "tipo": "laboratorio-menlo", "x": -0.8, "escala": 0.8, "detras": true },
-            { "tipo": "farola", "x": 0.15 },
-            { "tipo": "farola", "x": 1.1 },
-            { "tipo": "arbol-desnudo", "x": 1.45 }
+            {
+              "tipo": "laboratorio-menlo",
+              "x": -0.8,
+              "escala": 0.8,
+              "detras": true
+            },
+            {
+              "tipo": "farola",
+              "x": 0.15
+            },
+            {
+              "tipo": "farola",
+              "x": 1.1
+            },
+            {
+              "tipo": "arbol-desnudo",
+              "x": 1.45
+            }
           ]
         },
         "personajes": [
-          { "quien": "edisonabrigo", "x": 0.5, "accion": "quieto", "emocion": "sorpresa", "mirar": -1 }
+          {
+            "quien": "edisonabrigo",
+            "x": 0.5,
+            "accion": "quieto",
+            "emocion": "sorpresa",
+            "mirar": -1
+          }
         ],
         "camara": "lenta"
       },
@@ -240,26 +334,64 @@
         "texto": "Me llamo Tómas Alva Édison, tengo treinta y dos años y estoy casi sordo. Los periódicos me llaman el Mago de Menlo Park, por el fonógrafo. Pero esta historia no va de magia, va de un trocito de papel.",
         "drama": 0.65,
         "fondo": {
-          "lugar": "interior", "hora": "noche", "pared": "madera", "ventana": true,
+          "lugar": "interior",
+          "hora": "noche",
+          "pared": "madera",
+          "ventana": true,
           "props": [
-            { "tipo": "estanteria", "x": -1.35 },
-            { "tipo": "electrometro", "x": -0.85, "escala": 0.8 },
-            { "tipo": "mesa", "x": 1.05 },
-            { "tipo": "bombilla", "x": 1.05, "escala": 0.4 },
-            { "tipo": "estanteria", "x": 1.5, "escala": 0.85 }
+            {
+              "tipo": "estanteria",
+              "x": -1.35
+            },
+            {
+              "tipo": "electrometro",
+              "x": -0.85,
+              "escala": 0.8
+            },
+            {
+              "tipo": "mesa",
+              "x": 1.05
+            },
+            {
+              "tipo": "bombilla",
+              "x": 1.05,
+              "escala": 0.4
+            },
+            {
+              "tipo": "estanteria",
+              "x": 1.5,
+              "escala": 0.85
+            }
           ]
         },
         "personajes": [
-          { "quien": "edison", "x": 0.4, "accion": "hablar", "emocion": "neutral", "mirar": -1 }
+          {
+            "quien": "edison",
+            "x": 0.4,
+            "accion": "hablar",
+            "emocion": "neutral",
+            "mirar": -1
+          }
         ],
         "camara": "general",
-        "insercion": { "tipo": "mapa", "lugar": "Menlo Park", "detalle": "Nueva Jersey (EE. UU.) · diciembre de 1879", "icono": "📍" }
+        "insercion": {
+          "tipo": "mapa",
+          "lugar": "Menlo Park",
+          "detalle": "Nueva Jersey (EE. UU.) · diciembre de 1879",
+          "icono": "📍"
+        }
       },
       {
         "texto": "Dicen que inventé la bombilla. No es verdad, y prefiero dejarlo claro ya. Antes que la mía hubo muchas otras.",
         "drama": 0.75,
         "personajes": [
-          { "quien": "edison", "x": 0.4, "accion": "senalar", "emocion": "neutral", "mirar": -1 }
+          {
+            "quien": "edison",
+            "x": 0.4,
+            "accion": "senalar",
+            "emocion": "neutral",
+            "mirar": -1
+          }
         ],
         "camara": "cerca"
       },
@@ -267,16 +399,39 @@
         "texto": "En febrero de este año, Yósef Suan encendió una lámpara de carbono en Niucásel, Inglaterra. La vieron más de setecientas personas.",
         "drama": 0.65,
         "fondo": {
-          "lugar": "interior", "hora": "noche", "pared": "piedra", "ventana": false,
+          "lugar": "interior",
+          "hora": "noche",
+          "pared": "piedra",
+          "ventana": false,
           "props": [
-            { "tipo": "columna", "x": -1.25 },
-            { "tipo": "mesa", "x": -0.35 },
-            { "tipo": "bombilla", "x": -0.35, "escala": 0.4 },
-            { "tipo": "columna", "x": 1.25 }
+            {
+              "tipo": "columna",
+              "x": -1.25
+            },
+            {
+              "tipo": "mesa",
+              "x": -0.35
+            },
+            {
+              "tipo": "bombilla",
+              "x": -0.35,
+              "escala": 0.4
+            },
+            {
+              "tipo": "columna",
+              "x": 1.25
+            }
           ]
         },
         "personajes": [
-          { "quien": "swan", "x": 0.4, "accion": "senalar", "emocion": "feliz", "mirar": -1, "habla": false }
+          {
+            "quien": "swan",
+            "x": 0.4,
+            "accion": "senalar",
+            "emocion": "feliz",
+            "mirar": -1,
+            "habla": false
+          }
         ],
         "camara": "cerca"
       },
@@ -284,17 +439,45 @@
         "texto": "En Canadá, Úudward y Évans patentaron otra en mil ochocientos setenta y cuatro. Lo mío es distinto: una lámpara que dure, y un sistema para llevarla a cada casa.",
         "drama": 0.65,
         "fondo": {
-          "lugar": "interior", "hora": "dia", "pared": "madera", "ventana": true, "clima": "nublado",
+          "lugar": "interior",
+          "hora": "dia",
+          "pared": "madera",
+          "ventana": true,
+          "clima": "nublado",
           "props": [
-            { "tipo": "estanteria", "x": -1.35 },
-            { "tipo": "electrometro", "x": -0.85, "escala": 0.8 },
-            { "tipo": "mesa", "x": 1.05 },
-            { "tipo": "bombilla", "x": 1.05, "escala": 0.4 },
-            { "tipo": "estanteria", "x": 1.5, "escala": 0.85 }
+            {
+              "tipo": "estanteria",
+              "x": -1.35
+            },
+            {
+              "tipo": "electrometro",
+              "x": -0.85,
+              "escala": 0.8
+            },
+            {
+              "tipo": "mesa",
+              "x": 1.05
+            },
+            {
+              "tipo": "bombilla",
+              "x": 1.05,
+              "escala": 0.4
+            },
+            {
+              "tipo": "estanteria",
+              "x": 1.5,
+              "escala": 0.85
+            }
           ]
         },
         "personajes": [
-          { "quien": "edison", "x": 0.4, "accion": "pensar", "emocion": "neutral", "mirar": -1 }
+          {
+            "quien": "edison",
+            "x": 0.4,
+            "accion": "pensar",
+            "emocion": "neutral",
+            "mirar": -1
+          }
         ],
         "camara": "cerca"
       },
@@ -302,18 +485,53 @@
         "texto": "En octubre, Charls Báchelor, mi mano derecha, horneó un simple hilo de algodón hasta volverlo carbón. En su cuaderno anotó unos experimentos muy interesantes. Yo lo habría festejado con más ruido.",
         "drama": 0.65,
         "fondo": {
-          "lugar": "interior", "hora": "noche", "pared": "madera", "ventana": true,
+          "lugar": "interior",
+          "hora": "noche",
+          "pared": "madera",
+          "ventana": true,
           "props": [
-            { "tipo": "estanteria", "x": -1.35 },
-            { "tipo": "electrometro", "x": -0.85, "escala": 0.8 },
-            { "tipo": "mesa", "x": 1.05 },
-            { "tipo": "bombilla", "x": 1.05, "escala": 0.4 },
-            { "tipo": "estanteria", "x": 1.5, "escala": 0.85 }
+            {
+              "tipo": "estanteria",
+              "x": -1.35
+            },
+            {
+              "tipo": "electrometro",
+              "x": -0.85,
+              "escala": 0.8
+            },
+            {
+              "tipo": "mesa",
+              "x": 1.05
+            },
+            {
+              "tipo": "bombilla",
+              "x": 1.05,
+              "escala": 0.4
+            },
+            {
+              "tipo": "estanteria",
+              "x": 1.5,
+              "escala": 0.85
+            }
           ]
         },
         "personajes": [
-          { "quien": "edison", "x": 0.4, "accion": "celebrar", "emocion": "feliz", "mirar": -1 },
-          { "quien": "batchelor", "x": -0.4, "accion": "escribir", "emocion": "neutral", "mirar": 1, "habla": false, "objeto": "📒" }
+          {
+            "quien": "edison",
+            "x": 0.4,
+            "accion": "celebrar",
+            "emocion": "feliz",
+            "mirar": -1
+          },
+          {
+            "quien": "batchelor",
+            "x": -0.4,
+            "accion": "escribir",
+            "emocion": "neutral",
+            "mirar": 1,
+            "habla": false,
+            "objeto": "📒"
+          }
         ],
         "camara": "general"
       },
@@ -321,26 +539,68 @@
         "texto": "Aquella lámpara aguantó unas catorce horas, no las cuarenta que contarán algunos. Y lo de las diez mil maneras que no funcionan no tiene fuente. Lo más antiguo es de mil novecientos diez, y habla de baterías.",
         "drama": 0.65,
         "personajes": [
-          { "quien": "edison", "x": 0.4, "accion": "hablar", "emocion": "neutral", "mirar": -1 }
+          {
+            "quien": "edison",
+            "x": 0.4,
+            "accion": "hablar",
+            "emocion": "neutral",
+            "mirar": -1
+          }
         ],
         "camara": "cerca",
-        "insercion": { "tipo": "dato", "valor": "≈14 h", "etiqueta": "duró la lámpara de hilo de algodón carbonizado (22–23 oct. 1879); no fueron 40", "icono": "🧵" }
+        "insercion": {
+          "tipo": "dato",
+          "valor": "≈14 h",
+          "etiqueta": "duró la lámpara de hilo de algodón carbonizado (22–23 oct. 1879); no fueron 40",
+          "icono": "🧵"
+        }
       },
       {
         "texto": "En noviembre cambiamos el hilo por cartulina de Brístol, cortada en forma de herradura. La metemos en un molde y la horneamos toda la noche. Sale negra y finísima.",
         "drama": 0.6,
         "fondo": {
-          "lugar": "interior", "hora": "noche", "pared": "ladrillo", "ventana": true,
+          "lugar": "interior",
+          "hora": "noche",
+          "pared": "ladrillo",
+          "ventana": true,
           "props": [
-            { "tipo": "estufa", "x": -1.0, "escala": 0.85 },
-            { "tipo": "mesa", "x": 1.05 },
-            { "tipo": "📄", "x": 1.0, "escala": 0.25 },
-            { "tipo": "estanteria", "x": 1.5, "escala": 0.85 }
+            {
+              "tipo": "estufa",
+              "x": -1.0,
+              "escala": 0.85
+            },
+            {
+              "tipo": "mesa",
+              "x": 1.05
+            },
+            {
+              "tipo": "📄",
+              "x": 1.0,
+              "escala": 0.25
+            },
+            {
+              "tipo": "estanteria",
+              "x": 1.5,
+              "escala": 0.85
+            }
           ]
         },
         "personajes": [
-          { "quien": "edison", "x": 0.45, "accion": "quieto", "emocion": "feliz", "mirar": -1 },
-          { "quien": "batchelor", "x": -0.4, "accion": "trabajar", "emocion": "neutral", "mirar": -1, "habla": false }
+          {
+            "quien": "edison",
+            "x": 0.45,
+            "accion": "quieto",
+            "emocion": "feliz",
+            "mirar": -1
+          },
+          {
+            "quien": "batchelor",
+            "x": -0.4,
+            "accion": "trabajar",
+            "emocion": "neutral",
+            "mirar": -1,
+            "habla": false
+          }
         ],
         "camara": "general"
       },
@@ -348,15 +608,36 @@
         "texto": "Las lámparas piden una máquina que les dé corriente. La nuestra tiene dos columnas altas, y la llamamos María Ana, la de la cintura larga.",
         "drama": 0.6,
         "fondo": {
-          "lugar": "interior", "hora": "noche", "pared": "ladrillo", "ventana": true,
+          "lugar": "interior",
+          "hora": "noche",
+          "pared": "ladrillo",
+          "ventana": true,
           "props": [
-            { "tipo": "maquina", "x": -1.4, "escala": 0.8 },
-            { "tipo": "dinamo", "x": -0.6, "escala": 0.9 },
-            { "tipo": "estanteria", "x": 1.4, "escala": 0.85 }
+            {
+              "tipo": "maquina",
+              "x": -1.4,
+              "escala": 0.8
+            },
+            {
+              "tipo": "dinamo",
+              "x": -0.6,
+              "escala": 0.9
+            },
+            {
+              "tipo": "estanteria",
+              "x": 1.4,
+              "escala": 0.85
+            }
           ]
         },
         "personajes": [
-          { "quien": "edison", "x": 0.45, "accion": "senalar", "emocion": "feliz", "mirar": -1 }
+          {
+            "quien": "edison",
+            "x": 0.45,
+            "accion": "senalar",
+            "emocion": "feliz",
+            "mirar": -1
+          }
         ],
         "camara": "cerca"
       },
@@ -366,15 +647,35 @@
         "texto": "Este mes tengo un plan muy claro. Quiero enseñar al mundo un sistema entero: máquina, cables, lámparas e interruptores. Y quiero que sea aquí, en mi pueblo.",
         "drama": 0.7,
         "fondo": {
-          "lugar": "calle", "hora": "dia", "clima": "nublado", "nevado": true,
+          "lugar": "calle",
+          "hora": "dia",
+          "clima": "nublado",
+          "nevado": true,
           "props": [
-            { "tipo": "laboratorio-menlo", "x": -0.85, "escala": 0.8, "detras": true },
-            { "tipo": "poste", "x": 0.95 },
-            { "tipo": "arbol-desnudo", "x": 1.4 }
+            {
+              "tipo": "laboratorio-menlo",
+              "x": -0.85,
+              "escala": 0.8,
+              "detras": true
+            },
+            {
+              "tipo": "poste",
+              "x": 0.95
+            },
+            {
+              "tipo": "arbol-desnudo",
+              "x": 1.4
+            }
           ]
         },
         "personajes": [
-          { "quien": "edisonabrigo", "x": 0.4, "accion": "caminar", "emocion": "feliz", "mirar": -1 }
+          {
+            "quien": "edisonabrigo",
+            "x": 0.4,
+            "accion": "caminar",
+            "emocion": "feliz",
+            "mirar": -1
+          }
         ],
         "camara": "general"
       },
@@ -383,11 +684,26 @@
         "texto": "Menlo Park es una aldea junto a la vía del tren de Niu Iork a Filadelfia. Aquí está mi laboratorio de madera blanca, de dos plantas.",
         "drama": 0.55,
         "fondo": {
-          "lugar": "calle", "hora": "dia", "clima": "nublado", "nevado": true,
+          "lugar": "calle",
+          "hora": "dia",
+          "clima": "nublado",
+          "nevado": true,
           "props": [
-            { "tipo": "arbol-desnudo", "x": -1.4 },
-            { "tipo": "laboratorio-menlo", "x": -0.55, "escala": 0.8, "detras": true },
-            { "tipo": "tren", "x": 0.85, "escala": 0.6 }
+            {
+              "tipo": "arbol-desnudo",
+              "x": -1.4
+            },
+            {
+              "tipo": "laboratorio-menlo",
+              "x": -0.55,
+              "escala": 0.8,
+              "detras": true
+            },
+            {
+              "tipo": "tren",
+              "x": 0.85,
+              "escala": 0.6
+            }
           ]
         },
         "personajes": [],
@@ -398,26 +714,67 @@
         "texto": "A Yon Krúsi, mi jefe de taller, le encargo preparar la gran noche. Tiene que cablear el laboratorio y las casas, y plantar postes con lámparas en la calle.",
         "drama": 0.65,
         "fondo": {
-          "lugar": "interior", "hora": "dia", "pared": "ladrillo", "ventana": true, "clima": "nublado",
+          "lugar": "interior",
+          "hora": "dia",
+          "pared": "ladrillo",
+          "ventana": true,
+          "clima": "nublado",
           "props": [
-            { "tipo": "maquina", "x": -1.4, "escala": 0.8 },
-            { "tipo": "dinamo", "x": -0.95, "escala": 0.85 },
-            { "tipo": "estanteria", "x": 1.4, "escala": 0.85 }
+            {
+              "tipo": "maquina",
+              "x": -1.4,
+              "escala": 0.8
+            },
+            {
+              "tipo": "dinamo",
+              "x": -0.95,
+              "escala": 0.85
+            },
+            {
+              "tipo": "estanteria",
+              "x": 1.4,
+              "escala": 0.85
+            }
           ]
         },
         "personajes": [
-          { "quien": "edison", "x": 0.45, "accion": "hablar", "emocion": "neutral", "mirar": -1 },
-          { "quien": "kruesi", "x": -0.35, "accion": "quieto", "emocion": "neutral", "mirar": 1, "habla": false }
+          {
+            "quien": "edison",
+            "x": 0.45,
+            "accion": "hablar",
+            "emocion": "neutral",
+            "mirar": -1
+          },
+          {
+            "quien": "kruesi",
+            "x": -0.35,
+            "accion": "quieto",
+            "emocion": "neutral",
+            "mirar": 1,
+            "habla": false
+          }
         ],
         "camara": "general",
         "insercion": {
           "tipo": "objetos",
           "titulo": "El encargo de John Kruesi",
           "items": [
-            { "icono": "🪵", "nombre": "Postes con lámparas en la calle" },
-            { "icono": "🏠", "nombre": "Cables al laboratorio, la oficina y las casas" },
-            { "icono": "⚙️", "nombre": "Un generador en el taller de máquinas" },
-            { "icono": "📒", "nombre": "Todo apuntado en un libro de pedidos" }
+            {
+              "icono": "🪵",
+              "nombre": "Postes con lámparas en la calle"
+            },
+            {
+              "icono": "🏠",
+              "nombre": "Cables al laboratorio, la oficina y las casas"
+            },
+            {
+              "icono": "⚙️",
+              "nombre": "Un generador en el taller de máquinas"
+            },
+            {
+              "icono": "📒",
+              "nombre": "Todo apuntado en un libro de pedidos"
+            }
           ]
         }
       },
@@ -426,17 +783,46 @@
         "texto": "Ese mismo viernes me escribe Gróvnor Láuri, el abogado de mis inversores. Mi compañía arrancó con trescientos mil dólares. Cuando anuncié la luz eléctrica, las acciones del gas bajaron.",
         "drama": 0.6,
         "fondo": {
-          "lugar": "interior", "hora": "dia", "pared": "ladrillo", "ventana": true, "clima": "nublado",
+          "lugar": "interior",
+          "hora": "dia",
+          "pared": "ladrillo",
+          "ventana": true,
+          "clima": "nublado",
           "props": [
-            { "tipo": "estanteria", "x": -1.35 },
-            { "tipo": "reloj", "x": -0.85, "escala": 0.85 },
-            { "tipo": "mesa", "x": 1.05 },
-            { "tipo": "📜", "x": 1.0, "escala": 0.3 },
-            { "tipo": "🖋️", "x": 1.2, "escala": 0.28 }
+            {
+              "tipo": "estanteria",
+              "x": -1.35
+            },
+            {
+              "tipo": "reloj",
+              "x": -0.85,
+              "escala": 0.85
+            },
+            {
+              "tipo": "mesa",
+              "x": 1.05
+            },
+            {
+              "tipo": "📜",
+              "x": 1.0,
+              "escala": 0.3
+            },
+            {
+              "tipo": "🖋️",
+              "x": 1.2,
+              "escala": 0.28
+            }
           ]
         },
         "personajes": [
-          { "quien": "edison", "x": 0.4, "accion": "quieto", "emocion": "neutral", "mirar": -1, "objeto": "✉️" }
+          {
+            "quien": "edison",
+            "x": 0.4,
+            "accion": "quieto",
+            "emocion": "neutral",
+            "mirar": -1,
+            "objeto": "✉️"
+          }
         ],
         "camara": "cerca"
       },
@@ -445,36 +831,94 @@
         "texto": "En la casa de cristal trabaja Lúdvig Bem, mi soplador de vidrio alemán. Sopla cada globo a pulmón y duerme en el desván. Cobra veinte dólares a la semana.",
         "drama": 0.6,
         "fondo": {
-          "lugar": "interior", "hora": "dia", "pared": "madera", "ventana": true, "clima": "nublado",
+          "lugar": "interior",
+          "hora": "dia",
+          "pared": "madera",
+          "ventana": true,
+          "clima": "nublado",
           "props": [
-            { "tipo": "estanteria", "x": -1.4, "escala": 0.85 },
-            { "tipo": "mesa", "x": -0.6 },
-            { "tipo": "🔥", "x": -0.72, "escala": 0.22 },
-            { "tipo": "🫙", "x": -0.45, "escala": 0.26 },
-            { "tipo": "chimenea", "x": 1.35 }
+            {
+              "tipo": "estanteria",
+              "x": -1.4,
+              "escala": 0.85
+            },
+            {
+              "tipo": "mesa",
+              "x": -0.6
+            },
+            {
+              "tipo": "🔥",
+              "x": -0.72,
+              "escala": 0.22
+            },
+            {
+              "tipo": "🫙",
+              "x": -0.45,
+              "escala": 0.26
+            },
+            {
+              "tipo": "chimenea",
+              "x": 1.35
+            }
           ]
         },
         "personajes": [
-          { "quien": "boehm", "x": 0.35, "accion": "trabajar", "emocion": "neutral", "mirar": -1, "habla": false }
+          {
+            "quien": "boehm",
+            "x": 0.35,
+            "accion": "trabajar",
+            "emocion": "neutral",
+            "mirar": -1,
+            "habla": false
+          }
         ],
         "camara": "cerca"
       },
       {
         "dia": 4,
-        "texto": "Es domingo, y Fráncis Ápton, mi matemático, no sale del laboratorio. Estudió en Berlín con Jélmjolts y calcula cada lámpara y cada cable.",
+        "texto": "Fráncis Ápton, mi matemático, no sale del laboratorio ni los domingos. Estudió en Berlín con Jélmjolts y calcula cada lámpara y cada cable.",
         "drama": 0.55,
         "fondo": {
-          "lugar": "interior", "hora": "dia", "pared": "madera", "ventana": true, "clima": "nublado",
+          "lugar": "interior",
+          "hora": "dia",
+          "pared": "madera",
+          "ventana": true,
+          "clima": "nublado",
           "props": [
-            { "tipo": "estanteria", "x": -1.35 },
-            { "tipo": "electrometro", "x": -0.85, "escala": 0.8 },
-            { "tipo": "mesa", "x": 1.05 },
-            { "tipo": "bombilla", "x": 1.05, "escala": 0.4 },
-            { "tipo": "estanteria", "x": 1.5, "escala": 0.85 }
+            {
+              "tipo": "estanteria",
+              "x": -1.35
+            },
+            {
+              "tipo": "electrometro",
+              "x": -0.85,
+              "escala": 0.8
+            },
+            {
+              "tipo": "mesa",
+              "x": 1.05
+            },
+            {
+              "tipo": "bombilla",
+              "x": 1.05,
+              "escala": 0.4
+            },
+            {
+              "tipo": "estanteria",
+              "x": 1.5,
+              "escala": 0.85
+            }
           ]
         },
         "personajes": [
-          { "quien": "upton", "x": 0.35, "accion": "escribir", "emocion": "cansado", "mirar": 1, "habla": false }
+          {
+            "quien": "upton",
+            "x": 0.35,
+            "accion": "escribir",
+            "emocion": "cansado",
+            "mirar": 1,
+            "habla": false
+          }
         ],
         "camara": "cerca"
       },
@@ -483,18 +927,44 @@
         "texto": "Por estos días escribe a su padre que trabajar en domingo va contra su norma. Imagino que el trabajo que le cayó encima tenía mi cara.",
         "drama": 0.5,
         "personajes": [
-          { "quien": "upton", "x": 0.35, "accion": "pensar", "emocion": "enfado", "mirar": -1, "habla": false, "objeto": "✉️" }
+          {
+            "quien": "upton",
+            "x": 0.35,
+            "accion": "pensar",
+            "emocion": "enfado",
+            "mirar": -1,
+            "habla": false,
+            "objeto": "✉️"
+          }
         ],
         "camara": "cerca",
-        "insercion": { "tipo": "cita", "frase": "Va contra mi norma trabajar en domingo, pero el trabajo me cayó encima.", "firma": "Francis Upton a su padre, principios de diciembre de 1879 (traducción)" }
+        "insercion": {
+          "tipo": "cita",
+          "frase": "Va contra mi norma trabajar en domingo, pero el trabajo me cayó encima.",
+          "firma": "Francis Upton a su padre, principios de diciembre de 1879 (traducción)"
+        }
       },
       {
         "dia": 5,
         "texto": "El más joven es Fráncis Yel, de diecinueve años. Entró en febrero y lo apunta todo en un diario. Por él sabemos cómo vivíamos aquí.",
         "drama": 0.55,
         "personajes": [
-          { "quien": "edison", "x": 0.45, "accion": "quieto", "emocion": "feliz", "mirar": -1 },
-          { "quien": "jehl", "x": -0.4, "accion": "escribir", "emocion": "neutral", "mirar": 1, "habla": false, "objeto": "📒" }
+          {
+            "quien": "edison",
+            "x": 0.45,
+            "accion": "quieto",
+            "emocion": "feliz",
+            "mirar": -1
+          },
+          {
+            "quien": "jehl",
+            "x": -0.4,
+            "accion": "escribir",
+            "emocion": "neutral",
+            "mirar": 1,
+            "habla": false,
+            "objeto": "📒"
+          }
         ],
         "camara": "general"
       },
@@ -503,18 +973,54 @@
         "texto": "Cuando trabajamos de noche, encargo comida para todos. Hay cerveza, y la comida suele acabar con un puro. Luego alguien toca el órgano de arriba y cantamos, yo también.",
         "drama": 0.5,
         "fondo": {
-          "lugar": "interior", "hora": "noche", "pared": "madera", "ventana": true,
+          "lugar": "interior",
+          "hora": "noche",
+          "pared": "madera",
+          "ventana": true,
           "props": [
-            { "tipo": "estanteria", "x": -1.35 },
-            { "tipo": "electrometro", "x": -0.85, "escala": 0.8 },
-            { "tipo": "mesa", "x": 1.05 },
-            { "tipo": "bombilla", "x": 1.05, "escala": 0.4 },
-            { "tipo": "estanteria", "x": 1.5, "escala": 0.85 }
+            {
+              "tipo": "estanteria",
+              "x": -1.35
+            },
+            {
+              "tipo": "electrometro",
+              "x": -0.85,
+              "escala": 0.8
+            },
+            {
+              "tipo": "mesa",
+              "x": 1.05
+            },
+            {
+              "tipo": "bombilla",
+              "x": 1.05,
+              "escala": 0.4
+            },
+            {
+              "tipo": "estanteria",
+              "x": 1.5,
+              "escala": 0.85
+            }
           ]
         },
         "personajes": [
-          { "quien": "batchelor", "x": -0.4, "accion": "celebrar", "emocion": "feliz", "mirar": 1, "habla": false, "objeto": "🍺" },
-          { "quien": "jehl", "x": 0.4, "accion": "celebrar", "emocion": "feliz", "mirar": -1, "habla": false }
+          {
+            "quien": "batchelor",
+            "x": -0.4,
+            "accion": "celebrar",
+            "emocion": "feliz",
+            "mirar": 1,
+            "habla": false,
+            "objeto": "🍺"
+          },
+          {
+            "quien": "jehl",
+            "x": 0.4,
+            "accion": "celebrar",
+            "emocion": "feliz",
+            "mirar": -1,
+            "habla": false
+          }
         ],
         "camara": "general"
       },
@@ -523,8 +1029,21 @@
         "texto": "Para no dormirnos, apostamos cuánto aguantará cada lámpara antes de fundirse. Báchelor, imagino, pierde más que nadie. Esto último no lo cuenta ningún cuaderno.",
         "drama": 0.5,
         "personajes": [
-          { "quien": "edison", "x": 0.4, "accion": "hablar", "emocion": "feliz", "mirar": -1 },
-          { "quien": "batchelor", "x": -0.4, "accion": "pensar", "emocion": "cansado", "mirar": 1, "habla": false }
+          {
+            "quien": "edison",
+            "x": 0.4,
+            "accion": "hablar",
+            "emocion": "feliz",
+            "mirar": -1
+          },
+          {
+            "quien": "batchelor",
+            "x": -0.4,
+            "accion": "pensar",
+            "emocion": "cansado",
+            "mirar": 1,
+            "habla": false
+          }
         ],
         "camara": "general"
       },
@@ -534,36 +1053,91 @@
         "texto": "Hoy pido otra patente: cómo fabricar los filamentos de cartulina en herradura. Las ideas vuelan, y aquí hay que llegar el primero.",
         "drama": 0.6,
         "fondo": {
-          "lugar": "interior", "hora": "dia", "pared": "ladrillo", "ventana": true, "clima": "nublado",
+          "lugar": "interior",
+          "hora": "dia",
+          "pared": "ladrillo",
+          "ventana": true,
+          "clima": "nublado",
           "props": [
-            { "tipo": "estanteria", "x": -1.35 },
-            { "tipo": "reloj", "x": -0.85, "escala": 0.85 },
-            { "tipo": "mesa", "x": 1.05 },
-            { "tipo": "📜", "x": 1.0, "escala": 0.3 },
-            { "tipo": "🖋️", "x": 1.2, "escala": 0.28 }
+            {
+              "tipo": "estanteria",
+              "x": -1.35
+            },
+            {
+              "tipo": "reloj",
+              "x": -0.85,
+              "escala": 0.85
+            },
+            {
+              "tipo": "mesa",
+              "x": 1.05
+            },
+            {
+              "tipo": "📜",
+              "x": 1.0,
+              "escala": 0.3
+            },
+            {
+              "tipo": "🖋️",
+              "x": 1.2,
+              "escala": 0.28
+            }
           ]
         },
         "personajes": [
-          { "quien": "edison", "x": 0.4, "accion": "escribir", "emocion": "neutral", "mirar": 1 }
+          {
+            "quien": "edison",
+            "x": 0.4,
+            "accion": "escribir",
+            "emocion": "neutral",
+            "mirar": 1
+          }
         ],
         "camara": "cerca",
-        "insercion": { "tipo": "dato", "valor": "11 dic. 1879", "etiqueta": "solicitud de patente para fabricar filamentos de cartulina en herradura", "icono": "📜" }
+        "insercion": {
+          "tipo": "dato",
+          "valor": "11 dic. 1879",
+          "etiqueta": "solicitud de patente para fabricar filamentos de cartulina en herradura",
+          "icono": "📜"
+        }
       },
       {
         "dia": 9,
         "texto": "Por la calle que baja al andén, los hombres de Krúsi clavan postes de madera. De poste a poste tienden los cables, y arriba cuelga una lámpara.",
         "drama": 0.6,
         "fondo": {
-          "lugar": "calle", "hora": "dia", "clima": "nublado", "nevado": true,
+          "lugar": "calle",
+          "hora": "dia",
+          "clima": "nublado",
+          "nevado": true,
           "props": [
-            { "tipo": "poste", "x": -1.0 },
-            { "tipo": "farola", "x": -0.3 },
-            { "tipo": "poste", "x": 1.05 },
-            { "tipo": "arbol-desnudo", "x": 1.45 }
+            {
+              "tipo": "poste",
+              "x": -1.0
+            },
+            {
+              "tipo": "farola",
+              "x": -0.3
+            },
+            {
+              "tipo": "poste",
+              "x": 1.05
+            },
+            {
+              "tipo": "arbol-desnudo",
+              "x": 1.45
+            }
           ]
         },
         "personajes": [
-          { "quien": "kruesi", "x": 0.4, "accion": "trabajar", "emocion": "neutral", "mirar": -1, "habla": false }
+          {
+            "quien": "kruesi",
+            "x": 0.4,
+            "accion": "trabajar",
+            "emocion": "neutral",
+            "mirar": -1,
+            "habla": false
+          }
         ],
         "camara": "cerca"
       },
@@ -572,15 +1146,35 @@
         "texto": "Séra Yórdan, la tía Sáli, guisa y limpia en la casa de huéspedes de mis solteros. Este mes estrena farola eléctrica en la puerta. Imagino que así encuentran mejor el camino de vuelta.",
         "drama": 0.5,
         "fondo": {
-          "lugar": "calle", "hora": "atardecer", "clima": "nublado", "nevado": true,
+          "lugar": "calle",
+          "hora": "atardecer",
+          "clima": "nublado",
+          "nevado": true,
           "props": [
-            { "tipo": "casa", "x": -0.85, "escala": 0.8 },
-            { "tipo": "farola", "x": -0.2 },
-            { "tipo": "arbol-desnudo", "x": 1.3 }
+            {
+              "tipo": "casa",
+              "x": -0.85,
+              "escala": 0.8
+            },
+            {
+              "tipo": "farola",
+              "x": -0.2
+            },
+            {
+              "tipo": "arbol-desnudo",
+              "x": 1.3
+            }
           ]
         },
         "personajes": [
-          { "quien": "sarah", "x": 0.4, "accion": "quieto", "emocion": "feliz", "mirar": -1, "habla": false }
+          {
+            "quien": "sarah",
+            "x": 0.4,
+            "accion": "quieto",
+            "emocion": "feliz",
+            "mirar": -1,
+            "habla": false
+          }
         ],
         "camara": "cerca"
       },
@@ -589,19 +1183,59 @@
         "texto": "En casa me esperan Méri, mi mujer, y nuestros tres hijos. A los dos mayores los llamo Dot y Dash, punto y raya, como en el Morse. Yo fui telegrafista, y se me nota.",
         "drama": 0.5,
         "fondo": {
-          "lugar": "interior", "hora": "noche", "pared": "papel", "ventana": true,
+          "lugar": "interior",
+          "hora": "noche",
+          "pared": "papel",
+          "ventana": true,
           "props": [
-            { "tipo": "chimenea", "x": -1.1 },
-            { "tipo": "cuadro", "x": -0.5 },
-            { "tipo": "mesa", "x": 1.05 },
-            { "tipo": "bombilla", "x": 1.05, "escala": 0.35 },
-            { "tipo": "reloj", "x": 1.5, "escala": 0.8 }
+            {
+              "tipo": "chimenea",
+              "x": -1.1
+            },
+            {
+              "tipo": "cuadro",
+              "x": -0.5
+            },
+            {
+              "tipo": "mesa",
+              "x": 1.05
+            },
+            {
+              "tipo": "bombilla",
+              "x": 1.05,
+              "escala": 0.35
+            },
+            {
+              "tipo": "reloj",
+              "x": 1.5,
+              "escala": 0.8
+            }
           ]
         },
         "personajes": [
-          { "quien": "edison", "x": 0.7, "accion": "hablar", "emocion": "feliz", "mirar": -1 },
-          { "quien": "dot", "x": 0.0, "accion": "saludar", "emocion": "feliz", "mirar": 1, "habla": false },
-          { "quien": "mary", "x": -0.7, "accion": "quieto", "emocion": "feliz", "mirar": 1, "habla": false }
+          {
+            "quien": "edison",
+            "x": 0.7,
+            "accion": "hablar",
+            "emocion": "feliz",
+            "mirar": -1
+          },
+          {
+            "quien": "dot",
+            "x": 0.0,
+            "accion": "saludar",
+            "emocion": "feliz",
+            "mirar": 1,
+            "habla": false
+          },
+          {
+            "quien": "mary",
+            "x": -0.7,
+            "accion": "quieto",
+            "emocion": "feliz",
+            "mirar": 1,
+            "habla": false
+          }
         ],
         "camara": "general"
       },
@@ -610,18 +1244,43 @@
         "texto": "El pequeño, Uíliam, tiene poco más de un año. Imagino que Méri preferiría verme a mí en casa, y no solo a mis bombillas.",
         "drama": 0.5,
         "personajes": [
-          { "quien": "edison", "x": 0.4, "accion": "sentado", "emocion": "cansado", "mirar": -1 },
-          { "quien": "mary", "x": -0.4, "accion": "quieto", "emocion": "neutral", "mirar": 1, "habla": false }
+          {
+            "quien": "edison",
+            "x": 0.4,
+            "accion": "sentado",
+            "emocion": "cansado",
+            "mirar": -1
+          },
+          {
+            "quien": "mary",
+            "x": -0.4,
+            "accion": "quieto",
+            "emocion": "neutral",
+            "mirar": 1,
+            "habla": false
+          }
         ],
         "camara": "general",
         "insercion": {
           "tipo": "objetos",
           "titulo": "Mi familia",
           "items": [
-            { "icono": "👩", "nombre": "Mary Stilwell Edison, mi mujer" },
-            { "icono": "👧", "nombre": "Marion, «Dot» (punto)" },
-            { "icono": "👦", "nombre": "Thomas Jr., «Dash» (raya)" },
-            { "icono": "👶", "nombre": "William Leslie, de 14 meses" }
+            {
+              "icono": "👩",
+              "nombre": "Mary Stilwell Edison, mi mujer"
+            },
+            {
+              "icono": "👧",
+              "nombre": "Marion, «Dot» (punto)"
+            },
+            {
+              "icono": "👦",
+              "nombre": "Thomas Jr., «Dash» (raya)"
+            },
+            {
+              "icono": "👶",
+              "nombre": "William Leslie, de 14 meses"
+            }
           ]
         }
       },
@@ -630,18 +1289,54 @@
         "texto": "Un periodista entra y sale del laboratorio como uno más: Éduin Fox, del Niu Iork Jérald. Es amigo mío y fue telegrafista, como yo. Se cuenta que prometió no publicar nada hasta que yo le avisara.",
         "drama": 0.6,
         "fondo": {
-          "lugar": "interior", "hora": "dia", "pared": "ladrillo", "ventana": true, "clima": "nublado",
+          "lugar": "interior",
+          "hora": "dia",
+          "pared": "ladrillo",
+          "ventana": true,
+          "clima": "nublado",
           "props": [
-            { "tipo": "estanteria", "x": -1.35 },
-            { "tipo": "reloj", "x": -0.85, "escala": 0.85 },
-            { "tipo": "mesa", "x": 1.05 },
-            { "tipo": "📜", "x": 1.0, "escala": 0.3 },
-            { "tipo": "🖋️", "x": 1.2, "escala": 0.28 }
+            {
+              "tipo": "estanteria",
+              "x": -1.35
+            },
+            {
+              "tipo": "reloj",
+              "x": -0.85,
+              "escala": 0.85
+            },
+            {
+              "tipo": "mesa",
+              "x": 1.05
+            },
+            {
+              "tipo": "📜",
+              "x": 1.0,
+              "escala": 0.3
+            },
+            {
+              "tipo": "🖋️",
+              "x": 1.2,
+              "escala": 0.28
+            }
           ]
         },
         "personajes": [
-          { "quien": "edison", "x": 0.45, "accion": "hablar", "emocion": "neutral", "mirar": -1 },
-          { "quien": "fox", "x": -0.4, "accion": "escribir", "emocion": "feliz", "mirar": 1, "habla": false, "objeto": "📒" }
+          {
+            "quien": "edison",
+            "x": 0.45,
+            "accion": "hablar",
+            "emocion": "neutral",
+            "mirar": -1
+          },
+          {
+            "quien": "fox",
+            "x": -0.4,
+            "accion": "escribir",
+            "emocion": "feliz",
+            "mirar": 1,
+            "habla": false,
+            "objeto": "📒"
+          }
         ],
         "camara": "general"
       },
@@ -650,7 +1345,14 @@
         "texto": "El diecisiete, el Jérald ya publica algo sobre mí. Todavía no sé lo que va a salir el domingo. Y no me va a gustar el momento.",
         "drama": 0.7,
         "personajes": [
-          { "quien": "edison", "x": 0.4, "accion": "quieto", "emocion": "sorpresa", "mirar": -1, "objeto": "📰" }
+          {
+            "quien": "edison",
+            "x": 0.4,
+            "accion": "quieto",
+            "emocion": "sorpresa",
+            "mirar": -1,
+            "objeto": "📰"
+          }
         ],
         "camara": "cerca"
       },
@@ -660,17 +1362,44 @@
         "texto": "Las lámparas ya no se apagan a las pocas horas. Algunas llevan días brillando sobre las mesas del laboratorio. Ahora el peligro es que alguien lo cuente antes de estar listos.",
         "drama": 0.7,
         "fondo": {
-          "lugar": "interior", "hora": "noche", "pared": "madera", "ventana": true,
+          "lugar": "interior",
+          "hora": "noche",
+          "pared": "madera",
+          "ventana": true,
           "props": [
-            { "tipo": "estanteria", "x": -1.35 },
-            { "tipo": "electrometro", "x": -0.85, "escala": 0.8 },
-            { "tipo": "mesa", "x": 1.05 },
-            { "tipo": "bombilla", "x": 1.05, "escala": 0.45 },
-            { "tipo": "estanteria", "x": 1.5, "escala": 0.85 }
+            {
+              "tipo": "estanteria",
+              "x": -1.35
+            },
+            {
+              "tipo": "electrometro",
+              "x": -0.85,
+              "escala": 0.8
+            },
+            {
+              "tipo": "mesa",
+              "x": 1.05
+            },
+            {
+              "tipo": "bombilla",
+              "x": 1.05,
+              "escala": 0.45
+            },
+            {
+              "tipo": "estanteria",
+              "x": 1.5,
+              "escala": 0.85
+            }
           ]
         },
         "personajes": [
-          { "quien": "edison", "x": 0.4, "accion": "pensar", "emocion": "neutral", "mirar": 1 }
+          {
+            "quien": "edison",
+            "x": 0.4,
+            "accion": "pensar",
+            "emocion": "neutral",
+            "mirar": 1
+          }
         ],
         "camara": "cerca"
       },
@@ -679,15 +1408,36 @@
         "texto": "Un periódico de Niu Iork cuenta mi invento antes de tiempo. Llega el domingo, y el Jérald dedica a mi luz más de una página entera. El titular habla de un trocito de papel.",
         "drama": 0.8,
         "fondo": {
-          "lugar": "calle", "hora": "dia", "clima": "nublado", "nevado": true,
+          "lugar": "calle",
+          "hora": "dia",
+          "clima": "nublado",
+          "nevado": true,
           "props": [
-            { "tipo": "laboratorio-menlo", "x": -0.85, "escala": 0.8, "detras": true },
-            { "tipo": "poste", "x": 0.95 },
-            { "tipo": "arbol-desnudo", "x": 1.4 }
+            {
+              "tipo": "laboratorio-menlo",
+              "x": -0.85,
+              "escala": 0.8,
+              "detras": true
+            },
+            {
+              "tipo": "poste",
+              "x": 0.95
+            },
+            {
+              "tipo": "arbol-desnudo",
+              "x": 1.4
+            }
           ]
         },
         "personajes": [
-          { "quien": "edisonabrigo", "x": 0.45, "accion": "quieto", "emocion": "sorpresa", "mirar": -1, "objeto": "📰" }
+          {
+            "quien": "edisonabrigo",
+            "x": 0.45,
+            "accion": "quieto",
+            "emocion": "sorpresa",
+            "mirar": -1,
+            "objeto": "📰"
+          }
         ],
         "camara": "cerca"
       },
@@ -697,24 +1447,56 @@
         "drama": 0.7,
         "personajes": [],
         "camara": "subir",
-        "insercion": { "tipo": "cita", "frase": "Como la suave puesta de sol de un otoño italiano.", "firma": "New York Herald, 21 de diciembre de 1879, «Edison's Light» (Edwin M. Fox; traducción)" }
+        "insercion": {
+          "tipo": "cita",
+          "frase": "Como la suave puesta de sol de un otoño italiano.",
+          "firma": "New York Herald, 21 de diciembre de 1879, «Edison's Light» (Edwin M. Fox; traducción)"
+        }
       },
       {
         "dia": 18,
         "texto": "No me gusta nada este adelanto. Ese mismo día telegrafío a Londres: daos prisa con las dos últimas patentes, que el Jérald lo ha publicado.",
         "drama": 0.75,
         "fondo": {
-          "lugar": "interior", "hora": "dia", "pared": "ladrillo", "ventana": true, "clima": "nublado",
+          "lugar": "interior",
+          "hora": "dia",
+          "pared": "ladrillo",
+          "ventana": true,
+          "clima": "nublado",
           "props": [
-            { "tipo": "estanteria", "x": -1.35 },
-            { "tipo": "reloj", "x": -0.85, "escala": 0.85 },
-            { "tipo": "mesa", "x": 1.05 },
-            { "tipo": "📜", "x": 1.0, "escala": 0.3 },
-            { "tipo": "🖋️", "x": 1.2, "escala": 0.28 }
+            {
+              "tipo": "estanteria",
+              "x": -1.35
+            },
+            {
+              "tipo": "reloj",
+              "x": -0.85,
+              "escala": 0.85
+            },
+            {
+              "tipo": "mesa",
+              "x": 1.05
+            },
+            {
+              "tipo": "📜",
+              "x": 1.0,
+              "escala": 0.3
+            },
+            {
+              "tipo": "🖋️",
+              "x": 1.2,
+              "escala": 0.28
+            }
           ]
         },
         "personajes": [
-          { "quien": "edison", "x": 0.4, "accion": "escribir", "emocion": "enfado", "mirar": 1 }
+          {
+            "quien": "edison",
+            "x": 0.4,
+            "accion": "escribir",
+            "emocion": "enfado",
+            "mirar": 1
+          }
         ],
         "camara": "cerca"
       },
@@ -723,17 +1505,45 @@
         "texto": "Ápton, en cambio, escribe a su padre que cree de verdad que hemos logrado algo grande. Yo, imagino, sigo contando las horas de cada lámpara.",
         "drama": 0.6,
         "fondo": {
-          "lugar": "interior", "hora": "noche", "pared": "madera", "ventana": true,
+          "lugar": "interior",
+          "hora": "noche",
+          "pared": "madera",
+          "ventana": true,
           "props": [
-            { "tipo": "estanteria", "x": -1.35 },
-            { "tipo": "electrometro", "x": -0.85, "escala": 0.8 },
-            { "tipo": "mesa", "x": 1.05 },
-            { "tipo": "bombilla", "x": 1.05, "escala": 0.45 },
-            { "tipo": "estanteria", "x": 1.5, "escala": 0.85 }
+            {
+              "tipo": "estanteria",
+              "x": -1.35
+            },
+            {
+              "tipo": "electrometro",
+              "x": -0.85,
+              "escala": 0.8
+            },
+            {
+              "tipo": "mesa",
+              "x": 1.05
+            },
+            {
+              "tipo": "bombilla",
+              "x": 1.05,
+              "escala": 0.45
+            },
+            {
+              "tipo": "estanteria",
+              "x": 1.5,
+              "escala": 0.85
+            }
           ]
         },
         "personajes": [
-          { "quien": "upton", "x": 0.35, "accion": "escribir", "emocion": "feliz", "mirar": 1, "habla": false }
+          {
+            "quien": "upton",
+            "x": 0.35,
+            "accion": "escribir",
+            "emocion": "feliz",
+            "mirar": 1,
+            "habla": false
+          }
         ],
         "camara": "cerca"
       },
@@ -742,17 +1552,46 @@
         "texto": "Al día siguiente la historia llega a un periódico de Londres. Mi rival Uíliam Sóyer responde en el Niu Iork San. Según él, he fracasado como inventor, y me pone ocho retos.",
         "drama": 0.75,
         "fondo": {
-          "lugar": "interior", "hora": "dia", "pared": "ladrillo", "ventana": true, "clima": "nublado",
+          "lugar": "interior",
+          "hora": "dia",
+          "pared": "ladrillo",
+          "ventana": true,
+          "clima": "nublado",
           "props": [
-            { "tipo": "estanteria", "x": -1.35 },
-            { "tipo": "reloj", "x": -0.85, "escala": 0.85 },
-            { "tipo": "mesa", "x": 1.05 },
-            { "tipo": "📜", "x": 1.0, "escala": 0.3 },
-            { "tipo": "🖋️", "x": 1.2, "escala": 0.28 }
+            {
+              "tipo": "estanteria",
+              "x": -1.35
+            },
+            {
+              "tipo": "reloj",
+              "x": -0.85,
+              "escala": 0.85
+            },
+            {
+              "tipo": "mesa",
+              "x": 1.05
+            },
+            {
+              "tipo": "📜",
+              "x": 1.0,
+              "escala": 0.3
+            },
+            {
+              "tipo": "🖋️",
+              "x": 1.2,
+              "escala": 0.28
+            }
           ]
         },
         "personajes": [
-          { "quien": "edison", "x": 0.4, "accion": "quieto", "emocion": "enfado", "mirar": -1, "objeto": "📰" }
+          {
+            "quien": "edison",
+            "x": 0.4,
+            "accion": "quieto",
+            "emocion": "enfado",
+            "mirar": -1,
+            "objeto": "📰"
+          }
         ],
         "camara": "cerca"
       },
@@ -761,28 +1600,73 @@
         "texto": "Sóyer también fabrica lámparas, y tiene derecho a dudar. Mi cartulina, la verdad, todavía no está lista para venderse.",
         "drama": 0.6,
         "personajes": [
-          { "quien": "edison", "x": 0.4, "accion": "pensar", "emocion": "neutral", "mirar": -1 }
+          {
+            "quien": "edison",
+            "x": 0.4,
+            "accion": "pensar",
+            "emocion": "neutral",
+            "mirar": -1
+          }
         ],
         "camara": "cerca",
-        "insercion": { "tipo": "dato", "valor": "8", "etiqueta": "desafíos que William E. Sawyer lanza a Edison en una carta al New York Sun (fechada el 21 dic. 1879)", "icono": "✉️" }
+        "insercion": {
+          "tipo": "dato",
+          "valor": "8",
+          "etiqueta": "desafíos que William E. Sawyer lanza a Edison en una carta al New York Sun (fechada el 21 dic. 1879)",
+          "icono": "✉️"
+        }
       },
       {
         "dia": 22,
         "texto": "Es Navidad, y Báchelor cumple treinta y cuatro años. Los cuadernos no cuentan si lo festejamos. Yo apostaría a que sí.",
         "drama": 0.5,
         "fondo": {
-          "lugar": "interior", "hora": "noche", "pared": "madera", "ventana": true,
+          "lugar": "interior",
+          "hora": "noche",
+          "pared": "madera",
+          "ventana": true,
           "props": [
-            { "tipo": "estanteria", "x": -1.35 },
-            { "tipo": "electrometro", "x": -0.85, "escala": 0.8 },
-            { "tipo": "mesa", "x": 1.05 },
-            { "tipo": "bombilla", "x": 1.05, "escala": 0.45 },
-            { "tipo": "estanteria", "x": 1.5, "escala": 0.85 }
+            {
+              "tipo": "estanteria",
+              "x": -1.35
+            },
+            {
+              "tipo": "electrometro",
+              "x": -0.85,
+              "escala": 0.8
+            },
+            {
+              "tipo": "mesa",
+              "x": 1.05
+            },
+            {
+              "tipo": "bombilla",
+              "x": 1.05,
+              "escala": 0.45
+            },
+            {
+              "tipo": "estanteria",
+              "x": 1.5,
+              "escala": 0.85
+            }
           ]
         },
         "personajes": [
-          { "quien": "edison", "x": 0.4, "accion": "hablar", "emocion": "feliz", "mirar": -1 },
-          { "quien": "batchelor", "x": -0.4, "accion": "trabajar", "emocion": "feliz", "mirar": 1, "habla": false }
+          {
+            "quien": "edison",
+            "x": 0.4,
+            "accion": "hablar",
+            "emocion": "feliz",
+            "mirar": -1
+          },
+          {
+            "quien": "batchelor",
+            "x": -0.4,
+            "accion": "trabajar",
+            "emocion": "feliz",
+            "mirar": 1,
+            "habla": false
+          }
         ],
         "camara": "general"
       },
@@ -791,16 +1675,43 @@
         "texto": "Llega un sábado de locos. Abro el laboratorio a inversores y periodistas, y viene hasta un editor de Filadelfia.",
         "drama": 0.65,
         "fondo": {
-          "lugar": "calle", "hora": "dia", "clima": "nublado", "nevado": true,
+          "lugar": "calle",
+          "hora": "dia",
+          "clima": "nublado",
+          "nevado": true,
           "props": [
-            { "tipo": "laboratorio-menlo", "x": -0.95, "escala": 0.8, "detras": true },
-            { "tipo": "poste", "x": 1.0 },
-            { "tipo": "arbol-desnudo", "x": 1.45 }
+            {
+              "tipo": "laboratorio-menlo",
+              "x": -0.95,
+              "escala": 0.8,
+              "detras": true
+            },
+            {
+              "tipo": "poste",
+              "x": 1.0
+            },
+            {
+              "tipo": "arbol-desnudo",
+              "x": 1.45
+            }
           ]
         },
         "personajes": [
-          { "quien": "edisonabrigo", "x": 0.4, "accion": "saludar", "emocion": "feliz", "mirar": -1 },
-          { "quien": "visitante", "x": -0.4, "accion": "saludar", "emocion": "neutral", "mirar": 1, "habla": false }
+          {
+            "quien": "edisonabrigo",
+            "x": 0.4,
+            "accion": "saludar",
+            "emocion": "feliz",
+            "mirar": -1
+          },
+          {
+            "quien": "visitante",
+            "x": -0.4,
+            "accion": "saludar",
+            "emocion": "neutral",
+            "mirar": 1,
+            "habla": false
+          }
         ],
         "camara": "general"
       },
@@ -809,17 +1720,46 @@
         "texto": "Ese día me escriben que dos lámparas llevan ciento cincuenta y dos y doscientas ocho horas sin apagarse. Y nadie las ha tocado. Báchelor, imagino, deja de apostar.",
         "drama": 0.7,
         "fondo": {
-          "lugar": "interior", "hora": "dia", "pared": "madera", "ventana": true, "clima": "nublado",
+          "lugar": "interior",
+          "hora": "dia",
+          "pared": "madera",
+          "ventana": true,
+          "clima": "nublado",
           "props": [
-            { "tipo": "estanteria", "x": -1.35 },
-            { "tipo": "mesa", "x": -0.7 },
-            { "tipo": "bombilla", "x": -0.82, "escala": 0.4 },
-            { "tipo": "bombilla", "x": -0.58, "escala": 0.4 },
-            { "tipo": "estanteria", "x": 1.45, "escala": 0.85 }
+            {
+              "tipo": "estanteria",
+              "x": -1.35
+            },
+            {
+              "tipo": "mesa",
+              "x": -0.7
+            },
+            {
+              "tipo": "bombilla",
+              "x": -0.82,
+              "escala": 0.4
+            },
+            {
+              "tipo": "bombilla",
+              "x": -0.58,
+              "escala": 0.4
+            },
+            {
+              "tipo": "estanteria",
+              "x": 1.45,
+              "escala": 0.85
+            }
           ]
         },
         "personajes": [
-          { "quien": "batchelor", "x": 0.4, "accion": "quieto", "emocion": "sorpresa", "mirar": -1, "habla": false }
+          {
+            "quien": "batchelor",
+            "x": 0.4,
+            "accion": "quieto",
+            "emocion": "sorpresa",
+            "mirar": -1,
+            "habla": false
+          }
         ],
         "camara": "cerca"
       },
@@ -828,21 +1768,61 @@
         "texto": "Ese sábado se vende una acción de mi compañía por tres mil quinientos dólares. Ápton se lo cuenta a su padre: la luz eléctrica está por las nubes.",
         "drama": 0.75,
         "fondo": {
-          "lugar": "interior", "hora": "dia", "pared": "ladrillo", "ventana": true, "clima": "nublado",
+          "lugar": "interior",
+          "hora": "dia",
+          "pared": "ladrillo",
+          "ventana": true,
+          "clima": "nublado",
           "props": [
-            { "tipo": "estanteria", "x": -1.35 },
-            { "tipo": "reloj", "x": -0.85, "escala": 0.85 },
-            { "tipo": "mesa", "x": 1.05 },
-            { "tipo": "📜", "x": 1.0, "escala": 0.3 },
-            { "tipo": "🖋️", "x": 1.2, "escala": 0.28 }
+            {
+              "tipo": "estanteria",
+              "x": -1.35
+            },
+            {
+              "tipo": "reloj",
+              "x": -0.85,
+              "escala": 0.85
+            },
+            {
+              "tipo": "mesa",
+              "x": 1.05
+            },
+            {
+              "tipo": "📜",
+              "x": 1.0,
+              "escala": 0.3
+            },
+            {
+              "tipo": "🖋️",
+              "x": 1.2,
+              "escala": 0.28
+            }
           ]
         },
         "personajes": [
-          { "quien": "edison", "x": 0.4, "accion": "celebrar", "emocion": "feliz", "mirar": -1 },
-          { "quien": "upton", "x": -0.4, "accion": "escribir", "emocion": "feliz", "mirar": 1, "habla": false }
+          {
+            "quien": "edison",
+            "x": 0.4,
+            "accion": "celebrar",
+            "emocion": "feliz",
+            "mirar": -1
+          },
+          {
+            "quien": "upton",
+            "x": -0.4,
+            "accion": "escribir",
+            "emocion": "feliz",
+            "mirar": 1,
+            "habla": false
+          }
         ],
         "camara": "general",
-        "insercion": { "tipo": "dato", "valor": "3.500 $", "etiqueta": "por una acción de la Edison Electric Light Co., el 27 dic. 1879 (carta de Upton a su padre)", "icono": "📈" }
+        "insercion": {
+          "tipo": "dato",
+          "valor": "3.500 $",
+          "etiqueta": "por una acción de la Edison Electric Light Co., el 27 dic. 1879 (carta de Upton a su padre)",
+          "icono": "📈"
+        }
       },
       {
         "dia": 25,
@@ -850,17 +1830,45 @@
         "texto": "No todos aplauden. En el Niu Iork Táims, el profesor Jénri Mórton, del instituto Stívens, protesta contra mi luz. Es un físico serio, y su duda pesa.",
         "drama": 0.7,
         "fondo": {
-          "lugar": "interior", "hora": "dia", "pared": "papel", "ventana": true, "clima": "nublado",
+          "lugar": "interior",
+          "hora": "dia",
+          "pared": "papel",
+          "ventana": true,
+          "clima": "nublado",
           "props": [
-            { "tipo": "chimenea", "x": -1.1 },
-            { "tipo": "cuadro", "x": -0.5 },
-            { "tipo": "mesa", "x": 1.05 },
-            { "tipo": "bombilla", "x": 1.05, "escala": 0.35 },
-            { "tipo": "reloj", "x": 1.5, "escala": 0.8 }
+            {
+              "tipo": "chimenea",
+              "x": -1.1
+            },
+            {
+              "tipo": "cuadro",
+              "x": -0.5
+            },
+            {
+              "tipo": "mesa",
+              "x": 1.05
+            },
+            {
+              "tipo": "bombilla",
+              "x": 1.05,
+              "escala": 0.35
+            },
+            {
+              "tipo": "reloj",
+              "x": 1.5,
+              "escala": 0.8
+            }
           ]
         },
         "personajes": [
-          { "quien": "edison", "x": 0.4, "accion": "quieto", "emocion": "enfado", "mirar": -1, "objeto": "📰" }
+          {
+            "quien": "edison",
+            "x": 0.4,
+            "accion": "quieto",
+            "emocion": "enfado",
+            "mirar": -1,
+            "objeto": "📰"
+          }
         ],
         "camara": "cerca"
       },
@@ -869,17 +1877,49 @@
         "texto": "Mientras tanto, la gente ya no espera a que la invite. Cada noche llegan montones de curiosos a mirar las farolas.",
         "drama": 0.65,
         "fondo": {
-          "lugar": "calle", "hora": "noche", "clima": "despejado", "nevado": true, "luna": false,
+          "lugar": "calle",
+          "hora": "noche",
+          "clima": "despejado",
+          "nevado": true,
+          "luna": false,
           "props": [
-            { "tipo": "laboratorio-menlo", "x": -0.8, "escala": 0.8, "detras": true },
-            { "tipo": "farola", "x": 0.15 },
-            { "tipo": "farola", "x": 1.1 },
-            { "tipo": "arbol-desnudo", "x": 1.45 }
+            {
+              "tipo": "laboratorio-menlo",
+              "x": -0.8,
+              "escala": 0.8,
+              "detras": true
+            },
+            {
+              "tipo": "farola",
+              "x": 0.15
+            },
+            {
+              "tipo": "farola",
+              "x": 1.1
+            },
+            {
+              "tipo": "arbol-desnudo",
+              "x": 1.45
+            }
           ]
         },
         "personajes": [
-          { "quien": "visitante", "x": -0.4, "accion": "senalar", "emocion": "sorpresa", "mirar": 1, "habla": false },
-          { "quien": "visitanta", "x": 0.45, "accion": "quieto", "emocion": "sorpresa", "mirar": -1, "habla": false }
+          {
+            "quien": "visitante",
+            "x": -0.4,
+            "accion": "senalar",
+            "emocion": "sorpresa",
+            "mirar": 1,
+            "habla": false
+          },
+          {
+            "quien": "visitanta",
+            "x": 0.45,
+            "accion": "quieto",
+            "emocion": "sorpresa",
+            "mirar": -1,
+            "habla": false
+          }
         ],
         "camara": "general"
       },
@@ -888,15 +1928,37 @@
         "texto": "Abro las puertas al público. El Jérald escribe que cada tren de la noche deja por lo menos un par de docenas de visitantes.",
         "drama": 0.7,
         "fondo": {
-          "lugar": "calle", "hora": "noche", "clima": "despejado", "nevado": true, "luna": false,
+          "lugar": "calle",
+          "hora": "noche",
+          "clima": "despejado",
+          "nevado": true,
+          "luna": false,
           "props": [
-            { "tipo": "tren", "x": -0.75, "escala": 0.7 },
-            { "tipo": "farola", "x": 0.95 },
-            { "tipo": "poste", "x": 1.4 }
+            {
+              "tipo": "tren",
+              "x": -0.75,
+              "escala": 0.7
+            },
+            {
+              "tipo": "farola",
+              "x": 0.95
+            },
+            {
+              "tipo": "poste",
+              "x": 1.4
+            }
           ]
         },
         "personajes": [
-          { "quien": "visitante", "x": 0.5, "accion": "caminar", "emocion": "feliz", "mirar": 1, "habla": false, "entra": "izq" }
+          {
+            "quien": "visitante",
+            "x": 0.5,
+            "accion": "caminar",
+            "emocion": "feliz",
+            "mirar": 1,
+            "habla": false,
+            "entra": "izq"
+          }
         ],
         "camara": "paneo"
       },
@@ -905,35 +1967,90 @@
         "texto": "Al día siguiente, según el Jérald, Menlo Park está abarrotado de visitantes que vienen de todas partes. Y todavía falta la última noche del año.",
         "drama": 0.75,
         "fondo": {
-          "lugar": "calle", "hora": "noche", "clima": "despejado", "nevado": true, "luna": false,
+          "lugar": "calle",
+          "hora": "noche",
+          "clima": "despejado",
+          "nevado": true,
+          "luna": false,
           "props": [
-            { "tipo": "laboratorio-menlo", "x": -0.8, "escala": 0.8, "detras": true },
-            { "tipo": "farola", "x": 0.15 },
-            { "tipo": "farola", "x": 1.1 },
-            { "tipo": "arbol-desnudo", "x": 1.45 }
+            {
+              "tipo": "laboratorio-menlo",
+              "x": -0.8,
+              "escala": 0.8,
+              "detras": true
+            },
+            {
+              "tipo": "farola",
+              "x": 0.15
+            },
+            {
+              "tipo": "farola",
+              "x": 1.1
+            },
+            {
+              "tipo": "arbol-desnudo",
+              "x": 1.45
+            }
           ]
         },
         "personajes": [
-          { "quien": "edisonabrigo", "x": 0.45, "accion": "saludar", "emocion": "feliz", "mirar": -1 },
-          { "quien": "visitanta", "x": -0.4, "accion": "saludar", "emocion": "feliz", "mirar": 1, "habla": false }
+          {
+            "quien": "edisonabrigo",
+            "x": 0.45,
+            "accion": "saludar",
+            "emocion": "feliz",
+            "mirar": -1
+          },
+          {
+            "quien": "visitanta",
+            "x": -0.4,
+            "accion": "saludar",
+            "emocion": "feliz",
+            "mirar": 1,
+            "habla": false
+          }
         ],
         "camara": "general",
-        "insercion": { "tipo": "cita", "frase": "Menlo Park, abarrotado de visitantes que venían de todas partes.", "firma": "New York Herald, 30 de diciembre de 1879 (traducción)" }
+        "insercion": {
+          "tipo": "cita",
+          "frase": "Menlo Park, abarrotado de visitantes que venían de todas partes.",
+          "firma": "New York Herald, 30 de diciembre de 1879 (traducción)"
+        }
       },
       {
         "dia": 28,
         "texto": "Llega la Nochevieja de mil ochocientos setenta y nueve. Los trenes vienen llenos desde Niu Iork y Niúark. Casi cada tren que para trae grupos de curiosos, hasta desbordar el andén.",
         "drama": 0.85,
         "fondo": {
-          "lugar": "calle", "hora": "noche", "clima": "despejado", "nevado": true, "luna": false,
+          "lugar": "calle",
+          "hora": "noche",
+          "clima": "despejado",
+          "nevado": true,
+          "luna": false,
           "props": [
-            { "tipo": "tren", "x": -0.75, "escala": 0.7 },
-            { "tipo": "farola", "x": 0.95 },
-            { "tipo": "poste", "x": 1.4 }
+            {
+              "tipo": "tren",
+              "x": -0.75,
+              "escala": 0.7
+            },
+            {
+              "tipo": "farola",
+              "x": 0.95
+            },
+            {
+              "tipo": "poste",
+              "x": 1.4
+            }
           ]
         },
         "personajes": [
-          { "quien": "edisonabrigo", "x": 0.5, "accion": "quieto", "emocion": "sorpresa", "mirar": -1 }
+          {
+            "quien": "edisonabrigo",
+            "x": 0.5,
+            "accion": "quieto",
+            "emocion": "sorpresa",
+            "mirar": -1
+          }
         ],
         "camara": "general"
       },
@@ -942,17 +2059,49 @@
         "texto": "Muchos vienen de gala y con chistera, según cuentan. Se habla de unas tres mil personas. Yo no puedo contarlas: estoy ocupado con las bombillas.",
         "drama": 0.75,
         "fondo": {
-          "lugar": "calle", "hora": "noche", "clima": "despejado", "nevado": true, "luna": false,
+          "lugar": "calle",
+          "hora": "noche",
+          "clima": "despejado",
+          "nevado": true,
+          "luna": false,
           "props": [
-            { "tipo": "laboratorio-menlo", "x": -0.8, "escala": 0.8, "detras": true },
-            { "tipo": "farola", "x": 0.15 },
-            { "tipo": "farola", "x": 1.1 },
-            { "tipo": "arbol-desnudo", "x": 1.45 }
+            {
+              "tipo": "laboratorio-menlo",
+              "x": -0.8,
+              "escala": 0.8,
+              "detras": true
+            },
+            {
+              "tipo": "farola",
+              "x": 0.15
+            },
+            {
+              "tipo": "farola",
+              "x": 1.1
+            },
+            {
+              "tipo": "arbol-desnudo",
+              "x": 1.45
+            }
           ]
         },
         "personajes": [
-          { "quien": "visitante", "x": -0.4, "accion": "saludar", "emocion": "feliz", "mirar": 1, "habla": false },
-          { "quien": "visitanta", "x": 0.45, "accion": "celebrar", "emocion": "feliz", "mirar": -1, "habla": false }
+          {
+            "quien": "visitante",
+            "x": -0.4,
+            "accion": "saludar",
+            "emocion": "feliz",
+            "mirar": 1,
+            "habla": false
+          },
+          {
+            "quien": "visitanta",
+            "x": 0.45,
+            "accion": "celebrar",
+            "emocion": "feliz",
+            "mirar": -1,
+            "habla": false
+          }
         ],
         "camara": "general"
       },
@@ -961,17 +2110,47 @@
         "texto": "La gente se pega al vidrio, buscando la llama. No hay llama. Solo un hilo de carbono en herradura que brilla en el vacío.",
         "drama": 0.8,
         "fondo": {
-          "lugar": "interior", "hora": "noche", "pared": "madera", "ventana": true,
+          "lugar": "interior",
+          "hora": "noche",
+          "pared": "madera",
+          "ventana": true,
           "props": [
-            { "tipo": "estanteria", "x": -1.4 },
-            { "tipo": "mesa", "x": 0.0 },
-            { "tipo": "bombilla", "x": 0.0, "escala": 0.5 },
-            { "tipo": "estanteria", "x": 1.45, "escala": 0.85 }
+            {
+              "tipo": "estanteria",
+              "x": -1.4
+            },
+            {
+              "tipo": "mesa",
+              "x": 0.0
+            },
+            {
+              "tipo": "bombilla",
+              "x": 0.0,
+              "escala": 0.5
+            },
+            {
+              "tipo": "estanteria",
+              "x": 1.45,
+              "escala": 0.85
+            }
           ]
         },
         "personajes": [
-          { "quien": "edison", "x": 0.5, "accion": "senalar", "emocion": "feliz", "mirar": -1 },
-          { "quien": "visitanta", "x": -0.5, "accion": "quieto", "emocion": "sorpresa", "mirar": 1, "habla": false }
+          {
+            "quien": "edison",
+            "x": 0.5,
+            "accion": "senalar",
+            "emocion": "feliz",
+            "mirar": -1
+          },
+          {
+            "quien": "visitanta",
+            "x": -0.5,
+            "accion": "quieto",
+            "emocion": "sorpresa",
+            "mirar": 1,
+            "habla": false
+          }
         ],
         "camara": "general"
       },
@@ -985,9 +2164,18 @@
           "tipo": "objetos",
           "titulo": "Las 53 lámparas (recuento del Herald)",
           "items": [
-            { "icono": "🧪", "nombre": "25 en el laboratorio" },
-            { "icono": "📚", "nombre": "8 en la oficina y la contaduría" },
-            { "icono": "🏮", "nombre": "20 en la calle y en algunas casas" }
+            {
+              "icono": "🧪",
+              "nombre": "25 en el laboratorio"
+            },
+            {
+              "icono": "📚",
+              "nombre": "8 en la oficina y la contaduría"
+            },
+            {
+              "icono": "🏮",
+              "nombre": "20 en la calle y en algunas casas"
+            }
           ]
         }
       },
@@ -996,15 +2184,37 @@
         "texto": "En el taller, una máquina de vapor mueve el generador. Los cables llevan la corriente de poste en poste, hasta el andén.",
         "drama": 0.7,
         "fondo": {
-          "lugar": "interior", "hora": "noche", "pared": "ladrillo", "ventana": true,
+          "lugar": "interior",
+          "hora": "noche",
+          "pared": "ladrillo",
+          "ventana": true,
           "props": [
-            { "tipo": "maquina", "x": -1.4, "escala": 0.8 },
-            { "tipo": "dinamo", "x": -0.6, "escala": 0.9 },
-            { "tipo": "estanteria", "x": 1.4, "escala": 0.85 }
+            {
+              "tipo": "maquina",
+              "x": -1.4,
+              "escala": 0.8
+            },
+            {
+              "tipo": "dinamo",
+              "x": -0.6,
+              "escala": 0.9
+            },
+            {
+              "tipo": "estanteria",
+              "x": 1.4,
+              "escala": 0.85
+            }
           ]
         },
         "personajes": [
-          { "quien": "kruesi", "x": 0.45, "accion": "trabajar", "emocion": "neutral", "mirar": -1, "habla": false }
+          {
+            "quien": "kruesi",
+            "x": 0.45,
+            "accion": "trabajar",
+            "emocion": "neutral",
+            "mirar": -1,
+            "habla": false
+          }
         ],
         "camara": "cerca"
       },
@@ -1013,16 +2223,40 @@
         "texto": "En plena Nochevieja, alguien intenta dejar mi luz a oscuras con un cortocircuito. Es lo que más temía. Y varias lámparas acaban en bolsillos ajenos.",
         "drama": 0.9,
         "fondo": {
-          "lugar": "calle", "hora": "noche", "clima": "despejado", "nevado": true, "luna": false,
+          "lugar": "calle",
+          "hora": "noche",
+          "clima": "despejado",
+          "nevado": true,
+          "luna": false,
           "props": [
-            { "tipo": "laboratorio-menlo", "x": -0.8, "escala": 0.8, "detras": true },
-            { "tipo": "farola", "x": 0.15 },
-            { "tipo": "farola", "x": 1.1 },
-            { "tipo": "arbol-desnudo", "x": 1.45 }
+            {
+              "tipo": "laboratorio-menlo",
+              "x": -0.8,
+              "escala": 0.8,
+              "detras": true
+            },
+            {
+              "tipo": "farola",
+              "x": 0.15
+            },
+            {
+              "tipo": "farola",
+              "x": 1.1
+            },
+            {
+              "tipo": "arbol-desnudo",
+              "x": 1.45
+            }
           ]
         },
         "personajes": [
-          { "quien": "edisonabrigo", "x": 0.45, "accion": "asustado", "emocion": "miedo", "mirar": -1 }
+          {
+            "quien": "edisonabrigo",
+            "x": 0.45,
+            "accion": "asustado",
+            "emocion": "miedo",
+            "mirar": -1
+          }
         ],
         "camara": "cerca"
       },
@@ -1031,7 +2265,13 @@
         "texto": "Nadie sabe quién fue, y no voy a inventarme un culpable. A medianoche, mil ochocientos ochenta llega con las farolas brillando.",
         "drama": 0.75,
         "personajes": [
-          { "quien": "edisonabrigo", "x": 0.4, "accion": "quieto", "emocion": "neutral", "mirar": -1 }
+          {
+            "quien": "edisonabrigo",
+            "x": 0.4,
+            "accion": "quieto",
+            "emocion": "neutral",
+            "mirar": -1
+          }
         ],
         "camara": "lenta"
       },
@@ -1040,39 +2280,114 @@
         "texto": "Año nuevo, y el Jérald titula: la gran obra de Édison. Pero el trabajo está parado. La gente entra en el laboratorio, en el taller y hasta en mi despacho.",
         "drama": 0.7,
         "fondo": {
-          "lugar": "interior", "hora": "dia", "pared": "madera", "ventana": true, "clima": "nublado",
+          "lugar": "interior",
+          "hora": "dia",
+          "pared": "madera",
+          "ventana": true,
+          "clima": "nublado",
           "props": [
-            { "tipo": "estanteria", "x": -1.35 },
-            { "tipo": "electrometro", "x": -0.85, "escala": 0.8 },
-            { "tipo": "mesa", "x": 1.05 },
-            { "tipo": "bombilla", "x": 1.05, "escala": 0.4 },
-            { "tipo": "estanteria", "x": 1.5, "escala": 0.85 }
+            {
+              "tipo": "estanteria",
+              "x": -1.35
+            },
+            {
+              "tipo": "electrometro",
+              "x": -0.85,
+              "escala": 0.8
+            },
+            {
+              "tipo": "mesa",
+              "x": 1.05
+            },
+            {
+              "tipo": "bombilla",
+              "x": 1.05,
+              "escala": 0.4
+            },
+            {
+              "tipo": "estanteria",
+              "x": 1.5,
+              "escala": 0.85
+            }
           ]
         },
         "personajes": [
-          { "quien": "edison", "x": 0.7, "accion": "quieto", "emocion": "cansado", "mirar": -1 },
-          { "quien": "visitanta", "x": 0.0, "accion": "senalar", "emocion": "feliz", "mirar": -1, "habla": false },
-          { "quien": "visitante", "x": -0.7, "accion": "caminar", "emocion": "feliz", "mirar": 1, "habla": false }
+          {
+            "quien": "edison",
+            "x": 0.7,
+            "accion": "quieto",
+            "emocion": "cansado",
+            "mirar": -1
+          },
+          {
+            "quien": "visitanta",
+            "x": 0.0,
+            "accion": "senalar",
+            "emocion": "feliz",
+            "mirar": -1,
+            "habla": false
+          },
+          {
+            "quien": "visitante",
+            "x": -0.7,
+            "accion": "caminar",
+            "emocion": "feliz",
+            "mirar": 1,
+            "habla": false
+          }
         ],
         "camara": "general",
-        "insercion": { "tipo": "dato", "valor": "1 ene. 1880", "etiqueta": "el Herald publica «Edison's Great Work»; las visitas paran el trabajo del laboratorio", "icono": "📰" }
+        "insercion": {
+          "tipo": "dato",
+          "valor": "1 ene. 1880",
+          "etiqueta": "el Herald publica «Edison's Great Work»; las visitas paran el trabajo del laboratorio",
+          "icono": "📰"
+        }
       },
       {
         "dia": 30,
         "texto": "Al segundo día del año, el Jérald titula: acosando a Édison. Ese mismo día cierro el laboratorio al público. Tengo que volver a trabajar.",
         "drama": 0.7,
         "fondo": {
-          "lugar": "interior", "hora": "dia", "pared": "ladrillo", "ventana": true, "clima": "nublado",
+          "lugar": "interior",
+          "hora": "dia",
+          "pared": "ladrillo",
+          "ventana": true,
+          "clima": "nublado",
           "props": [
-            { "tipo": "estanteria", "x": -1.35 },
-            { "tipo": "reloj", "x": -0.85, "escala": 0.85 },
-            { "tipo": "mesa", "x": 1.05 },
-            { "tipo": "📜", "x": 1.0, "escala": 0.3 },
-            { "tipo": "🖋️", "x": 1.2, "escala": 0.28 }
+            {
+              "tipo": "estanteria",
+              "x": -1.35
+            },
+            {
+              "tipo": "reloj",
+              "x": -0.85,
+              "escala": 0.85
+            },
+            {
+              "tipo": "mesa",
+              "x": 1.05
+            },
+            {
+              "tipo": "📜",
+              "x": 1.0,
+              "escala": 0.3
+            },
+            {
+              "tipo": "🖋️",
+              "x": 1.2,
+              "escala": 0.28
+            }
           ]
         },
         "personajes": [
-          { "quien": "edison", "x": 0.4, "accion": "escribir", "emocion": "cansado", "mirar": 1 }
+          {
+            "quien": "edison",
+            "x": 0.4,
+            "accion": "escribir",
+            "emocion": "cansado",
+            "mirar": 1
+          }
         ],
         "camara": "cerca"
       },
@@ -1081,12 +2396,31 @@
         "texto": "Pero dejo una orden: que mi casa y las farolas de la calle sigan brillando cada noche. Quien quiera verlas, que las mire desde fuera.",
         "drama": 0.6,
         "fondo": {
-          "lugar": "calle", "hora": "noche", "clima": "despejado", "nevado": true, "luna": false,
+          "lugar": "calle",
+          "hora": "noche",
+          "clima": "despejado",
+          "nevado": true,
+          "luna": false,
           "props": [
-            { "tipo": "casa", "x": -0.8, "escala": 0.8 },
-            { "tipo": "farola", "x": -0.15 },
-            { "tipo": "farola", "x": 0.6 },
-            { "tipo": "laboratorio-menlo", "x": 1.2, "escala": 0.7, "detras": true }
+            {
+              "tipo": "casa",
+              "x": -0.8,
+              "escala": 0.8
+            },
+            {
+              "tipo": "farola",
+              "x": -0.15
+            },
+            {
+              "tipo": "farola",
+              "x": 0.6
+            },
+            {
+              "tipo": "laboratorio-menlo",
+              "x": 1.2,
+              "escala": 0.7,
+              "detras": true
+            }
           ]
         },
         "personajes": [],
@@ -1096,17 +2430,45 @@
         "texto": "Ese enero digo en el Jérald que la luz eléctrica será tan barata que solo los extravagantes quemarán velas. Con los años, alguien cambiará extravagantes por ricos. Yo no lo dije así.",
         "drama": 0.6,
         "fondo": {
-          "lugar": "interior", "hora": "dia", "pared": "papel", "ventana": true, "clima": "nublado",
+          "lugar": "interior",
+          "hora": "dia",
+          "pared": "papel",
+          "ventana": true,
+          "clima": "nublado",
           "props": [
-            { "tipo": "chimenea", "x": -1.1 },
-            { "tipo": "cuadro", "x": -0.5 },
-            { "tipo": "mesa", "x": 1.05 },
-            { "tipo": "bombilla", "x": 1.05, "escala": 0.35 },
-            { "tipo": "reloj", "x": 1.5, "escala": 0.8 }
+            {
+              "tipo": "chimenea",
+              "x": -1.1
+            },
+            {
+              "tipo": "cuadro",
+              "x": -0.5
+            },
+            {
+              "tipo": "mesa",
+              "x": 1.05
+            },
+            {
+              "tipo": "bombilla",
+              "x": 1.05,
+              "escala": 0.35
+            },
+            {
+              "tipo": "reloj",
+              "x": 1.5,
+              "escala": 0.8
+            }
           ]
         },
         "personajes": [
-          { "quien": "edison", "x": 0.4, "accion": "hablar", "emocion": "feliz", "mirar": -1, "objeto": "🕯️" }
+          {
+            "quien": "edison",
+            "x": 0.4,
+            "accion": "hablar",
+            "emocion": "feliz",
+            "mirar": -1,
+            "objeto": "🕯️"
+          }
         ],
         "camara": "cerca"
       },
@@ -1114,35 +2476,90 @@
         "texto": "El veintisiete de enero de mil ochocientos ochenta me dan la patente doscientos veintitrés mil ochocientos noventa y ocho. Llega veintisiete días después de la Nochevieja.",
         "drama": 0.7,
         "fondo": {
-          "lugar": "interior", "hora": "dia", "pared": "ladrillo", "ventana": true, "clima": "nublado",
+          "lugar": "interior",
+          "hora": "dia",
+          "pared": "ladrillo",
+          "ventana": true,
+          "clima": "nublado",
           "props": [
-            { "tipo": "estanteria", "x": -1.35 },
-            { "tipo": "reloj", "x": -0.85, "escala": 0.85 },
-            { "tipo": "mesa", "x": 1.05 },
-            { "tipo": "📜", "x": 1.0, "escala": 0.3 },
-            { "tipo": "🖋️", "x": 1.2, "escala": 0.28 }
+            {
+              "tipo": "estanteria",
+              "x": -1.35
+            },
+            {
+              "tipo": "reloj",
+              "x": -0.85,
+              "escala": 0.85
+            },
+            {
+              "tipo": "mesa",
+              "x": 1.05
+            },
+            {
+              "tipo": "📜",
+              "x": 1.0,
+              "escala": 0.3
+            },
+            {
+              "tipo": "🖋️",
+              "x": 1.2,
+              "escala": 0.28
+            }
           ]
         },
         "personajes": [
-          { "quien": "edison", "x": 0.4, "accion": "celebrar", "emocion": "feliz", "mirar": -1, "objeto": "📜" }
+          {
+            "quien": "edison",
+            "x": 0.4,
+            "accion": "celebrar",
+            "emocion": "feliz",
+            "mirar": -1,
+            "objeto": "📜"
+          }
         ],
         "camara": "cerca",
-        "insercion": { "tipo": "dato", "valor": "223.898", "etiqueta": "patente de EE. UU. «Electric-Lamp», concedida el 27 de enero de 1880", "prop": "bombilla" }
+        "insercion": {
+          "tipo": "dato",
+          "valor": "223.898",
+          "etiqueta": "patente de EE. UU. «Electric-Lamp», concedida el 27 de enero de 1880",
+          "prop": "bombilla"
+        }
       },
       {
         "texto": "Ese mismo año cambiamos la cartulina por bambú, que dura mucho más. Y en mil ochocientos ochenta y dos abrimos la planta eléctrica de la calle Perl, en Niu Iork.",
         "drama": 0.6,
         "fondo": {
-          "lugar": "calle", "hora": "dia", "clima": "despejado",
+          "lugar": "calle",
+          "hora": "dia",
+          "clima": "despejado",
           "props": [
-            { "tipo": "casa", "x": -1.4, "escala": 0.8 },
-            { "tipo": "farola", "x": -0.85 },
-            { "tipo": "farola", "x": 0.95 },
-            { "tipo": "poste", "x": 1.4 }
+            {
+              "tipo": "casa",
+              "x": -1.4,
+              "escala": 0.8
+            },
+            {
+              "tipo": "farola",
+              "x": -0.85
+            },
+            {
+              "tipo": "farola",
+              "x": 0.95
+            },
+            {
+              "tipo": "poste",
+              "x": 1.4
+            }
           ]
         },
         "personajes": [
-          { "quien": "edisonabrigo", "x": 0.4, "accion": "caminar", "emocion": "feliz", "mirar": -1 }
+          {
+            "quien": "edisonabrigo",
+            "x": 0.4,
+            "accion": "caminar",
+            "emocion": "feliz",
+            "mirar": -1
+          }
         ],
         "camara": "paneo"
       },
@@ -1150,19 +2567,61 @@
         "texto": "La bombilla no la inventé yo, ni la logré solo. Báchelor, Ápton, Krúsi, Bem, Yel y muchos más trabajaron conmigo. Y antes que yo llegaron Suan, Úudward y Évans.",
         "drama": 0.65,
         "fondo": {
-          "lugar": "interior", "hora": "dia", "pared": "madera", "ventana": true, "clima": "nublado",
+          "lugar": "interior",
+          "hora": "dia",
+          "pared": "madera",
+          "ventana": true,
+          "clima": "nublado",
           "props": [
-            { "tipo": "estanteria", "x": -1.35 },
-            { "tipo": "electrometro", "x": -0.95, "escala": 0.8 },
-            { "tipo": "mesa", "x": 1.1 },
-            { "tipo": "bombilla", "x": 1.1, "escala": 0.4 },
-            { "tipo": "estanteria", "x": 1.5, "escala": 0.85 }
+            {
+              "tipo": "estanteria",
+              "x": -1.35
+            },
+            {
+              "tipo": "electrometro",
+              "x": -0.95,
+              "escala": 0.8
+            },
+            {
+              "tipo": "mesa",
+              "x": 1.1
+            },
+            {
+              "tipo": "bombilla",
+              "x": 1.1,
+              "escala": 0.4
+            },
+            {
+              "tipo": "estanteria",
+              "x": 1.5,
+              "escala": 0.85
+            }
           ]
         },
         "personajes": [
-          { "quien": "edison", "x": 0.7, "accion": "hablar", "emocion": "feliz", "mirar": -1 },
-          { "quien": "kruesi", "x": 0.0, "accion": "quieto", "emocion": "feliz", "mirar": 1, "habla": false },
-          { "quien": "batchelor", "x": -0.7, "accion": "quieto", "emocion": "feliz", "mirar": 1, "habla": false }
+          {
+            "quien": "edison",
+            "x": 0.7,
+            "accion": "hablar",
+            "emocion": "feliz",
+            "mirar": -1
+          },
+          {
+            "quien": "kruesi",
+            "x": 0.0,
+            "accion": "quieto",
+            "emocion": "feliz",
+            "mirar": 1,
+            "habla": false
+          },
+          {
+            "quien": "batchelor",
+            "x": -0.7,
+            "accion": "quieto",
+            "emocion": "feliz",
+            "mirar": 1,
+            "habla": false
+          }
         ],
         "camara": "general"
       },
@@ -1170,17 +2629,44 @@
         "texto": "Yo y todas las personas con nombre de este vídeo fuimos reales, y las fechas, los periódicos y las cartas están documentados. Mis pensamientos, los diálogos y las escenas de cada día son imaginados.",
         "drama": 0.6,
         "fondo": {
-          "lugar": "interior", "hora": "noche", "pared": "madera", "ventana": true,
+          "lugar": "interior",
+          "hora": "noche",
+          "pared": "madera",
+          "ventana": true,
           "props": [
-            { "tipo": "estanteria", "x": -1.35 },
-            { "tipo": "electrometro", "x": -0.85, "escala": 0.8 },
-            { "tipo": "mesa", "x": 1.05 },
-            { "tipo": "bombilla", "x": 1.05, "escala": 0.45 },
-            { "tipo": "estanteria", "x": 1.5, "escala": 0.85 }
+            {
+              "tipo": "estanteria",
+              "x": -1.35
+            },
+            {
+              "tipo": "electrometro",
+              "x": -0.85,
+              "escala": 0.8
+            },
+            {
+              "tipo": "mesa",
+              "x": 1.05
+            },
+            {
+              "tipo": "bombilla",
+              "x": 1.05,
+              "escala": 0.45
+            },
+            {
+              "tipo": "estanteria",
+              "x": 1.5,
+              "escala": 0.85
+            }
           ]
         },
         "personajes": [
-          { "quien": "edison", "x": 0.4, "accion": "hablar", "emocion": "neutral", "mirar": -1 }
+          {
+            "quien": "edison",
+            "x": 0.4,
+            "accion": "hablar",
+            "emocion": "neutral",
+            "mirar": -1
+          }
         ],
         "camara": "cerca"
       },
@@ -1188,17 +2674,48 @@
         "texto": "¿Tú habrías cogido el tren aquella Nochevieja para ver cincuenta y tres bombillas? Cuéntamelo en los comentarios y suscríbete para el próximo mes.",
         "drama": 0.6,
         "fondo": {
-          "lugar": "calle", "hora": "noche", "clima": "despejado", "nevado": true, "luna": false,
+          "lugar": "calle",
+          "hora": "noche",
+          "clima": "despejado",
+          "nevado": true,
+          "luna": false,
           "props": [
-            { "tipo": "laboratorio-menlo", "x": -0.8, "escala": 0.8, "detras": true },
-            { "tipo": "farola", "x": 0.15 },
-            { "tipo": "farola", "x": 1.1 },
-            { "tipo": "arbol-desnudo", "x": 1.45 }
+            {
+              "tipo": "laboratorio-menlo",
+              "x": -0.8,
+              "escala": 0.8,
+              "detras": true
+            },
+            {
+              "tipo": "farola",
+              "x": 0.15
+            },
+            {
+              "tipo": "farola",
+              "x": 1.1
+            },
+            {
+              "tipo": "arbol-desnudo",
+              "x": 1.45
+            }
           ]
         },
         "personajes": [
-          { "quien": "edisonabrigo", "x": 0.45, "accion": "saludar", "emocion": "feliz", "mirar": -1 },
-          { "quien": "batchelor", "x": -0.4, "accion": "saludar", "emocion": "feliz", "mirar": 1, "habla": false }
+          {
+            "quien": "edisonabrigo",
+            "x": 0.45,
+            "accion": "saludar",
+            "emocion": "feliz",
+            "mirar": -1
+          },
+          {
+            "quien": "batchelor",
+            "x": -0.4,
+            "accion": "saludar",
+            "emocion": "feliz",
+            "mirar": 1,
+            "habla": false
+          }
         ],
         "camara": "general"
       }
