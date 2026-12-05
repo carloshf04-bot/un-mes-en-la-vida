@@ -1,11 +1,11 @@
 {
   "slug": "melaza-1919",
-  "titulo": "un repartidor del North End",
+  "titulo": "un repartidor de Boston",
   "lugar": "North End, Boston (Massachusetts)",
   "epoca": "Diciembre de 1918 y enero de 1919",
   "categoria": "epoca",
-  "voz": "narrador-es",
   "drama": 0.55,
+  "tema": "REPARTIDOR DE BOSTON",
   "velocidad": 1.15,
   "musica": "nostalgia",
   "paleta": {
@@ -27,11 +27,9 @@
     "Cármine": "Carmine",
     "Rívir": "Revere",
     "Cops": "Copp's",
-    "Chárlstaun": "Charlestown",
     "Cálvin": "Calvin",
     "Cúlich": "Coolidge",
     "Masachúsets": "Massachusetts",
-    "Befána": "Befana",
     "Nantáquet": "Nantucket",
     "Jéimarquet": "Haymarket",
     "Róyal": "Royal",
@@ -42,6 +40,7 @@
     "Langóne": "Langone",
     "Pascuále": "Pasquale",
     "Iantósca": "Iantosca",
+    "María": "Maria",
     "Stásio": "Stasio"
   },
   "reparto": {
@@ -50,12 +49,7 @@
       "pelo": "#1e1814",
       "peinado": "corto",
       "barba": "ninguna",
-      "ropa": {
-        "tipo": "camisa",
-        "color": "#5a4a3a",
-        "color2": "#2e2e34",
-        "detalle": "#8a2a2a"
-      },
+      "ropa": { "tipo": "camisa", "color": "#5a4a3a", "color2": "#2e2e34", "detalle": "#8a2a2a" },
       "sombrero": "gorra",
       "colorSombrero": "#3a3632",
       "gafas": false,
@@ -67,12 +61,7 @@
       "pelo": "#1e1814",
       "peinado": "coleta",
       "barba": "ninguna",
-      "ropa": {
-        "tipo": "vestido",
-        "color": "#2e2a30",
-        "color2": "#2a2630",
-        "detalle": "#e8e2d6"
-      },
+      "ropa": { "tipo": "vestido", "color": "#2e2a30", "color2": "#2a2630", "detalle": "#e8e2d6" },
       "sombrero": "ninguno",
       "gafas": false,
       "altura": 0.92,
@@ -84,34 +73,11 @@
       "pelo": "#2a1e16",
       "peinado": "trenzas",
       "barba": "ninguna",
-      "ropa": {
-        "tipo": "vestido",
-        "color": "#7a3a2e",
-        "color2": "#6a3228",
-        "detalle": "#e8e2d6"
-      },
+      "ropa": { "tipo": "vestido", "color": "#7a3a2e", "color2": "#6a3228", "detalle": "#e8e2d6" },
       "sombrero": "ninguno",
       "gafas": false,
       "altura": 0.6,
       "zapatos": "#2a1e16",
-      "voz": "narradora-es"
-    },
-    "nonna": {
-      "piel": "#dcb08c",
-      "pelo": "#c8c4be",
-      "peinado": "coleta",
-      "barba": "ninguna",
-      "ropa": {
-        "tipo": "vestido",
-        "color": "#1e1e22",
-        "color2": "#1a1a1e",
-        "detalle": "#3a3a40"
-      },
-      "sombrero": "panuelo",
-      "colorSombrero": "#2a2a2e",
-      "gafas": false,
-      "altura": 0.86,
-      "zapatos": "#141414",
       "voz": "narradora-es"
     },
     "carmine": {
@@ -119,12 +85,7 @@
       "pelo": "#1e1814",
       "peinado": "corto",
       "barba": "bigote",
-      "ropa": {
-        "tipo": "camisa",
-        "color": "#4a4a52",
-        "color2": "#2e2a26",
-        "detalle": "#6a5a4a"
-      },
+      "ropa": { "tipo": "camisa", "color": "#4a4a52", "color2": "#2e2a26", "detalle": "#6a5a4a" },
       "sombrero": "gorra",
       "colorSombrero": "#2a2a2e",
       "gafas": false,
@@ -136,12 +97,7 @@
       "pelo": "#b8b0a8",
       "peinado": "corto",
       "barba": "bigote",
-      "ropa": {
-        "tipo": "abrigo",
-        "color": "#3a3a3e",
-        "color2": "#2e2a26",
-        "detalle": "#5a4a3a"
-      },
+      "ropa": { "tipo": "abrigo", "color": "#3a3a3e", "color2": "#2e2a26", "detalle": "#5a4a3a" },
       "sombrero": "gorra",
       "colorSombrero": "#2a2a2e",
       "gafas": false,
@@ -153,12 +109,7 @@
       "pelo": "#3a3030",
       "peinado": "coronilla",
       "barba": "bigote",
-      "ropa": {
-        "tipo": "camisa",
-        "color": "#e8e2d6",
-        "color2": "#2e2a26",
-        "detalle": "#d8d2c4"
-      },
+      "ropa": { "tipo": "camisa", "color": "#e8e2d6", "color2": "#2e2a26", "detalle": "#d8d2c4" },
       "sombrero": "ninguno",
       "gafas": true,
       "altura": 0.98,
@@ -169,12 +120,7 @@
       "pelo": "#2a1e16",
       "peinado": "corto",
       "barba": "ninguna",
-      "ropa": {
-        "tipo": "camisa",
-        "color": "#5a5a4a",
-        "color2": "#3a3430",
-        "detalle": "#4a4a3a"
-      },
+      "ropa": { "tipo": "camisa", "color": "#5a5a4a", "color2": "#3a3430", "detalle": "#4a4a3a" },
       "sombrero": "gorra",
       "colorSombrero": "#4a4540",
       "gafas": false,
@@ -186,12 +132,7 @@
       "pelo": "#6a4a2a",
       "peinado": "corto",
       "barba": "ninguna",
-      "ropa": {
-        "tipo": "uniforme",
-        "color": "#1f2a44",
-        "color2": "#1a2238",
-        "detalle": "#e8e6e0"
-      },
+      "ropa": { "tipo": "uniforme", "color": "#1f2a44", "color2": "#1a2238", "detalle": "#e8e6e0" },
       "sombrero": "gorro-lana",
       "colorSombrero": "#1f2a44",
       "gafas": false,
@@ -203,12 +144,7 @@
       "pelo": "#5a3a24",
       "peinado": "coleta",
       "barba": "ninguna",
-      "ropa": {
-        "tipo": "vestido",
-        "color": "#e8e6e0",
-        "color2": "#e0ded8",
-        "detalle": "#c0392b"
-      },
+      "ropa": { "tipo": "vestido", "color": "#e8e6e0", "color2": "#e0ded8", "detalle": "#c0392b" },
       "sombrero": "panuelo",
       "colorSombrero": "#ffffff",
       "gafas": false,
@@ -221,12 +157,7 @@
       "pelo": "#5a4a3a",
       "peinado": "corto",
       "barba": "bigote",
-      "ropa": {
-        "tipo": "traje",
-        "color": "#2e3440",
-        "color2": "#262b35",
-        "detalle": "#e8e6e0"
-      },
+      "ropa": { "tipo": "traje", "color": "#2e3440", "color2": "#262b35", "detalle": "#e8e6e0" },
       "sombrero": "ninguno",
       "gafas": false,
       "altura": 1.02,
@@ -237,12 +168,7 @@
       "pelo": "#1e1814",
       "peinado": "corto",
       "barba": "ninguna",
-      "ropa": {
-        "tipo": "uniforme",
-        "color": "#6b6544",
-        "color2": "#5e5a3e",
-        "detalle": "#4a4630"
-      },
+      "ropa": { "tipo": "uniforme", "color": "#6b6544", "color2": "#5e5a3e", "detalle": "#4a4630" },
       "sombrero": "casco",
       "colorSombrero": "#55553a",
       "gafas": false,
@@ -253,2221 +179,842 @@
   "largo": {
     "escenas": [
       {
-        "texto": "En Nueva Inglaterra, de algo muy lento se dice que va «lento como la melaza en enero». El quince de enero de mil novecientos diecinueve, la melaza de mi barrio corrió más que un caballo. Yo la vi bajar por la calle.",
+        "texto": "En Nueva Inglaterra, de algo muy lento se dice «lento como la melaza en enero». Aquel enero de mil novecientos diecinueve, la melaza de mi barrio corrió más que un caballo. Yo la vi bajar por la calle.",
         "drama": 0.8,
         "fondo": {
-          "lugar": "calle",
-          "hora": "dia",
-          "clima": "despejado",
-          "nevado": false,
+          "lugar": "calle", "hora": "dia", "clima": "despejado", "nevado": true,
           "props": [
-            {
-              "tipo": "elevado",
-              "x": -0.9,
-              "escala": 0.7
-            },
-            {
-              "tipo": "poste",
-              "x": -1.45
-            },
-            {
-              "tipo": "tanque-melaza",
-              "x": 1.15,
-              "escala": 0.7
-            }
+            { "tipo": "elevado", "x": -0.9, "escala": 0.7 },
+            { "tipo": "poste", "x": -1.45 },
+            { "tipo": "tanque-melaza", "x": 1.15, "escala": 0.7 }
           ]
         },
         "personajes": [
-          {
-            "quien": "nino",
-            "x": 0.3,
-            "accion": "quieto",
-            "emocion": "miedo",
-            "mirar": 1
-          }
+          { "quien": "nino", "x": 0.35, "accion": "quieto", "emocion": "miedo", "mirar": 1 }
         ],
         "camara": "lenta",
         "corte": true
       },
       {
-        "texto": "Me llamo Nino Rúso, tengo catorce años y soy chico de los recados en el barrio del Norte de Bóston. Mis padres vinieron de Avelíno, en Italia. Esta es la historia de mi último mes antes de la ola.",
+        "texto": "Me llamo Nino Rúso, tengo catorce años y mis padres vinieron de Avelíno, en Italia. Soy chico de los recados en el barrio del Norte de Bóston. Este es mi último mes antes de la ola.",
         "fondo": {
-          "lugar": "calle",
-          "hora": "dia",
-          "clima": "nieve",
+          "lugar": "calle", "hora": "dia", "clima": "nieve",
           "props": [
-            {
-              "tipo": "puesto",
-              "x": -1.2,
-              "escala": 0.9
-            },
-            {
-              "tipo": "barril",
-              "x": -0.8,
-              "escala": 0.7
-            },
-            {
-              "tipo": "farola",
-              "x": 0.95
-            }
+            { "tipo": "puesto", "x": -1.2, "escala": 0.9 },
+            { "tipo": "barril", "x": -0.8, "escala": 0.7 },
+            { "tipo": "farola", "x": 0.95 }
           ]
         },
         "personajes": [
-          {
-            "quien": "nino",
-            "x": 0.35,
-            "accion": "hablar",
-            "emocion": "feliz",
-            "mirar": -1
-          }
+          { "quien": "nino", "x": 0.35, "accion": "hablar", "emocion": "feliz", "mirar": -1 }
         ],
         "camara": "lenta",
-        "insercion": {
-          "tipo": "mapa",
-          "lugar": "Boston · North End",
-          "detalle": "Massachusetts · diciembre de 1918 – enero de 1919",
-          "icono": "📍"
-        }
+        "insercion": { "tipo": "mapa", "lugar": "Boston · North End", "detalle": "Massachusetts · diciembre de 1918 – enero de 1919", "icono": "📍" }
       },
       {
         "dia": 1,
         "capitulo": "El tanque que gruñe",
-        "texto": "Es martes, diecisiete de diciembre, y la tienda de don Salvatóre huele a queso y a café. Yo cargo las cestas y las subo por las escaleras de las casas de vecinos. Cinco pisos, a veces seis.",
+        "texto": "La tienda de don Salvatóre huele a queso y a café. Yo subo sus cestas por las escaleras de los vecinos. Cinco pisos, y siempre me toca el último.",
         "fondo": {
-          "lugar": "interior",
-          "hora": "dia",
-          "clima": "nieve",
-          "pared": "madera",
-          "ventana": true,
+          "lugar": "interior", "hora": "dia", "clima": "nieve", "pared": "madera", "ventana": true,
           "props": [
-            {
-              "tipo": "estanteria",
-              "x": -1.3
-            },
-            {
-              "tipo": "mostrador",
-              "x": -0.85
-            },
-            {
-              "tipo": "barril",
-              "x": 1.0,
-              "escala": 0.8
-            },
-            {
-              "tipo": "cajas",
-              "x": 1.35
-            }
+            { "tipo": "estanteria", "x": -1.3 },
+            { "tipo": "mostrador", "x": -0.85 },
+            { "tipo": "barril", "x": 1.0, "escala": 0.8 },
+            { "tipo": "cajas", "x": 1.35 }
           ]
         },
         "personajes": [
-          {
-            "quien": "nino",
-            "x": 0.35,
-            "accion": "cargar",
-            "emocion": "neutral",
-            "mirar": -1,
-            "objeto": "🧺"
-          },
-          {
-            "quien": "salvatore",
-            "x": -0.45,
-            "accion": "hablar",
-            "emocion": "feliz",
-            "mirar": 1,
-            "habla": false
-          }
+          { "quien": "nino", "x": 0.4, "accion": "cargar", "emocion": "neutral", "mirar": -1, "objeto": "🧺" },
+          { "quien": "salvatore", "x": -0.45, "accion": "hablar", "emocion": "feliz", "mirar": 1, "habla": false }
         ],
         "camara": "general"
       },
       {
         "dia": 1,
-        "texto": "En la calle Séilem se oye italiano, inglés y algo de yidis. Hay carritos de fruta, ropa tendida entre las ventanas y nieve sucia en los adoquines. Aquí casi todos somos hijos de italianos.",
+        "texto": "En la calle Séilem se oye italiano por todas partes. Casi nueve de cada diez vecinos somos italianos o hijos de italianos.",
         "fondo": {
-          "lugar": "calle",
-          "hora": "dia",
-          "clima": "nieve",
+          "lugar": "calle", "hora": "dia", "clima": "nieve",
           "props": [
-            {
-              "tipo": "puesto",
-              "x": -1.2,
-              "escala": 0.9
-            },
-            {
-              "tipo": "barril",
-              "x": -0.8,
-              "escala": 0.7
-            },
-            {
-              "tipo": "farola",
-              "x": 0.95
-            }
+            { "tipo": "puesto", "x": -1.2, "escala": 0.9 },
+            { "tipo": "barril", "x": -0.8, "escala": 0.7 },
+            { "tipo": "farola", "x": 0.95 }
           ]
         },
         "personajes": [
-          {
-            "quien": "nino",
-            "x": 0.2,
-            "accion": "caminar",
-            "emocion": "feliz",
-            "mirar": -1,
-            "objeto": "🧺"
-          }
+          { "quien": "nino", "x": 0.2, "accion": "caminar", "emocion": "feliz", "mirar": -1, "objeto": "🧺" }
         ],
         "camara": "paneo"
       },
       {
         "dia": 1,
-        "texto": "Al bajar hacia el puerto por la calle Comercial, siempre lo veo. Es un tanque redondo de chapa, más alto que las casas, pegado a la vía del tren elevado. Todos lo llamamos el tanque de la melaza.",
+        "texto": "Al bajar hacia el puerto por la calle Comercial, siempre lo veo. Es un tanque redondo de chapa, más alto que las casas de al lado.",
         "fondo": {
-          "lugar": "calle",
-          "hora": "dia",
-          "clima": "nublado",
-          "nevado": true,
+          "lugar": "calle", "hora": "dia", "clima": "nublado", "nevado": true,
           "props": [
-            {
-              "tipo": "elevado",
-              "x": -0.9,
-              "escala": 0.7
-            },
-            {
-              "tipo": "poste",
-              "x": -1.45
-            },
-            {
-              "tipo": "tanque-melaza",
-              "x": 1.15,
-              "escala": 0.7
-            }
+            { "tipo": "elevado", "x": -0.9, "escala": 0.7 },
+            { "tipo": "poste", "x": -1.45 },
+            { "tipo": "tanque-melaza", "x": 1.15, "escala": 0.7 }
           ]
         },
         "personajes": [
-          {
-            "quien": "nino",
-            "x": -0.2,
-            "accion": "senalar",
-            "emocion": "neutral",
-            "mirar": 1
-          }
+          { "quien": "nino", "x": -0.2, "accion": "senalar", "emocion": "neutral", "mirar": 1 }
         ],
         "camara": "lenta"
       },
       {
         "dia": 1,
-        "texto": "Mide unos quince metros de alto y casi treinta de ancho. Dentro guardan melaza del Caribe para una destilería de Quéimbrich. Con ella hacen alcohol, y en la guerra lo usaban para las municiones.",
+        "texto": "Mide unos quince metros de alto y casi treinta de ancho. Guarda melaza del Caribe para una destilería de Quéimbrich, que hace alcohol.",
         "personajes": [],
         "camara": "paneo",
-        "insercion": {
-          "tipo": "dato",
-          "valor": "15 m",
-          "etiqueta": "de alto y 27 de ancho: el tanque de Purity Distilling, levantado en 1915",
-          "prop": "tanque-melaza"
-        }
+        "insercion": { "tipo": "dato", "valor": "15 m", "etiqueta": "de alto y 27 de ancho: el tanque de Purity Distilling, levantado en 1915", "prop": "tanque-melaza" }
       },
       {
         "dia": 2,
-        "texto": "Es miércoles, y salgo en el carro del señor Fláerti, un carretero irlandés de sesenta años. Su caballo se llama Diuk y es más listo que muchos hombres. Repartimos por los muelles de la calle Comercial.",
+        "texto": "Algunos días salgo en el carro del señor Fláerti, un carretero irlandés de sesenta años. Su caballo se llama Diuk, y según Fláerti es más listo que medio puerto.",
         "fondo": {
-          "lugar": "calle",
-          "hora": "dia",
-          "clima": "nublado",
-          "nevado": true,
+          "lugar": "calle", "hora": "dia", "clima": "nublado", "nevado": true,
           "props": [
-            {
-              "tipo": "elevado",
-              "x": -0.9,
-              "escala": 0.7
-            },
-            {
-              "tipo": "carro",
-              "x": -1.35,
-              "escala": 0.75
-            },
-            {
-              "tipo": "tanque-melaza",
-              "x": 1.15,
-              "escala": 0.7
-            }
+            { "tipo": "elevado", "x": -0.9, "escala": 0.7 },
+            { "tipo": "carro", "x": -1.35, "escala": 0.75 },
+            { "tipo": "tanque-melaza", "x": 1.15, "escala": 0.7 }
           ]
         },
         "personajes": [
-          {
-            "quien": "flaherty",
-            "x": -0.4,
-            "accion": "hablar",
-            "emocion": "feliz",
-            "mirar": 1,
-            "habla": false
-          },
-          {
-            "quien": "nino",
-            "x": 0.2,
-            "accion": "quieto",
-            "emocion": "feliz",
-            "mirar": -1
-          }
+          { "quien": "flaherty", "x": -0.4, "accion": "hablar", "emocion": "feliz", "mirar": 1, "habla": false },
+          { "quien": "nino", "x": 0.4, "accion": "quieto", "emocion": "feliz", "mirar": -1 }
         ],
         "camara": "general"
       },
       {
         "dia": 2,
-        "texto": "En mi barrio hay un tanque gigante que gotea melaza por las costuras. Los niños la rascan con palos y se la llevan a casa en cubos, para endulzar. Yo también lo hacía de pequeño.",
+        "texto": "En mi barrio hay un tanque gigante que gotea melaza por las costuras. Los niños la rascan con palos y se la llevan en cubos. Yo también lo hacía de pequeño.",
+        "fondo": {
+          "lugar": "calle", "hora": "dia", "clima": "nublado", "nevado": true,
+          "props": [
+            { "tipo": "elevado", "x": -0.9, "escala": 0.7 },
+            { "tipo": "poste", "x": -1.45 },
+            { "tipo": "tanque-melaza", "x": 1.15, "escala": 0.7 }
+          ]
+        },
         "personajes": [
-          {
-            "quien": "nino",
-            "x": -0.3,
-            "accion": "quieto",
-            "emocion": "neutral",
-            "mirar": 1
-          },
-          {
-            "quien": "chico",
-            "x": 0.3,
-            "accion": "trabajar",
-            "emocion": "feliz",
-            "mirar": -1,
-            "habla": false,
-            "objeto": "🪣"
-          }
+          { "quien": "nino", "x": -0.4, "accion": "quieto", "emocion": "neutral", "mirar": 1 },
+          { "quien": "chico", "x": 0.4, "accion": "trabajar", "emocion": "feliz", "mirar": -1, "habla": false, "objeto": "🪣" }
         ],
-        "camara": "general"
+        "camara": "general",
+        "corte": true
       },
       {
         "dia": 2,
-        "texto": "Los vecinos se quejan de las fugas. Pero la compañía, en vez de arreglarlo, lo ha pintado de marrón. Así las manchas no se ven.",
+        "texto": "Los vecinos se quejan de las fugas. La compañía no lo arregla: lo pinta de marrón. Así las manchas casi no se ven.",
         "personajes": [
-          {
-            "quien": "flaherty",
-            "x": -0.4,
-            "accion": "pensar",
-            "emocion": "enfado",
-            "mirar": 1,
-            "habla": false
-          },
-          {
-            "quien": "nino",
-            "x": 0.25,
-            "accion": "quieto",
-            "emocion": "neutral",
-            "mirar": 1
-          }
+          { "quien": "flaherty", "x": -0.4, "accion": "pensar", "emocion": "enfado", "mirar": 1, "habla": false },
+          { "quien": "nino", "x": 0.4, "accion": "quieto", "emocion": "neutral", "mirar": -1 }
         ],
         "camara": "lenta"
       },
       {
         "dia": 4,
-        "texto": "Es viernes, y el carro va cargado de carbón y de bacalao seco. Al pasar junto al tanque se oye un crujido largo de metal. «El tanque gruñe», dice Fláerti, y sigue adelante.",
+        "texto": "Un día, al pasar junto al tanque, se oye un crujido largo de metal. «El tanque gruñe», dice Fláerti, y sigue adelante.",
         "fondo": {
-          "lugar": "calle",
-          "hora": "dia",
-          "clima": "nieve",
-          "nevado": true,
+          "lugar": "calle", "hora": "dia", "clima": "nieve", "nevado": true,
           "props": [
-            {
-              "tipo": "elevado",
-              "x": -0.9,
-              "escala": 0.7
-            },
-            {
-              "tipo": "carro",
-              "x": -1.35,
-              "escala": 0.75
-            },
-            {
-              "tipo": "tanque-melaza",
-              "x": 1.15,
-              "escala": 0.7
-            }
+            { "tipo": "elevado", "x": -0.9, "escala": 0.7 },
+            { "tipo": "carro", "x": -1.35, "escala": 0.75 },
+            { "tipo": "tanque-melaza", "x": 1.15, "escala": 0.7 }
           ]
         },
         "personajes": [
-          {
-            "quien": "flaherty",
-            "x": -0.4,
-            "accion": "caminar",
-            "emocion": "neutral",
-            "mirar": 1,
-            "habla": false
-          },
-          {
-            "quien": "nino",
-            "x": 0.2,
-            "accion": "caminar",
-            "emocion": "sorpresa",
-            "mirar": 1
-          }
+          { "quien": "flaherty", "x": -0.4, "accion": "senalar", "emocion": "neutral", "mirar": 1, "habla": false },
+          { "quien": "nino", "x": 0.4, "accion": "quieto", "emocion": "sorpresa", "mirar": -1 }
         ],
         "camara": "lenta"
       },
       {
         "dia": 4,
-        "texto": "Dicen que, cuando lo construyeron, solo lo probaron con un palmo de agua. Quince centímetros de agua para un tanque de quince metros. Ningún ingeniero lo revisó nunca.",
+        "texto": "Cuando lo levantaron, solo lo probaron con un palmo de agua. Quince centímetros de agua para un tanque de quince metros. Lo encargó un tesorero, no un ingeniero, y ningún ingeniero lo revisó.",
         "personajes": [],
         "camara": "paneo",
-        "insercion": {
-          "tipo": "dato",
-          "valor": "15 cm",
-          "etiqueta": "de agua: la única prueba que se hizo al tanque",
-          "icono": "🪣"
-        }
+        "insercion": { "tipo": "dato", "valor": "15 cm", "etiqueta": "de agua: la única prueba que se hizo al tanque en 1915", "icono": "🪣" }
       },
       {
         "dia": 5,
-        "texto": "Es sábado, y llega carta de mi hermano Pietro, que es soldado en Francia. La guerra terminó en noviembre, pero su división sigue allí. No sabe cuándo volverá.",
+        "texto": "Llega carta de mi hermano Pietro, soldado en Francia. La guerra terminó en noviembre, pero su división sigue allí. No sabe cuándo volverá.",
         "fondo": {
-          "lugar": "interior",
-          "hora": "dia",
-          "clima": "nieve",
-          "pared": "ladrillo",
-          "ventana": true,
+          "lugar": "interior", "hora": "dia", "clima": "nieve", "pared": "ladrillo", "ventana": true,
           "props": [
-            {
-              "tipo": "estufa",
-              "x": -1.05,
-              "escala": 0.85
-            },
-            {
-              "tipo": "mesa",
-              "x": 0.0
-            },
-            {
-              "tipo": "cuadro",
-              "x": 0.85
-            },
-            {
-              "tipo": "reloj",
-              "x": 1.35
-            }
+            { "tipo": "estufa", "x": -1.05, "escala": 0.85 },
+            { "tipo": "mesa", "x": 0.0 },
+            { "tipo": "cuadro", "x": 0.85 },
+            { "tipo": "reloj", "x": 1.35 }
           ]
         },
         "personajes": [
-          {
-            "quien": "assunta",
-            "x": -0.4,
-            "accion": "quieto",
-            "emocion": "triste",
-            "mirar": 1,
-            "habla": false,
-            "objeto": "✉️"
-          },
-          {
-            "quien": "nino",
-            "x": 0.4,
-            "accion": "quieto",
-            "emocion": "neutral",
-            "mirar": -1
-          }
+          { "quien": "assunta", "x": -0.4, "accion": "quieto", "emocion": "triste", "mirar": 1, "habla": false, "objeto": "✉️" },
+          { "quien": "nino", "x": 0.4, "accion": "quieto", "emocion": "neutral", "mirar": -1 }
         ],
         "camara": "general"
       },
       {
         "dia": 5,
-        "texto": "Mi madre, Asúnta, cose a destajo en la cocina, junto a la estufa de carbón. En otoño, la gripe se llevó a familias enteras del barrio. Ella todavía se asusta cuando alguien tose.",
+        "texto": "Mi madre, Asúnta, cose a destajo junto a la estufa. En otoño, la gripe dejó a muchos niños del barrio sin padres. Ella todavía se asusta cuando alguien tose.",
         "personajes": [
-          {
-            "quien": "assunta",
-            "x": -0.4,
-            "accion": "trabajar",
-            "emocion": "triste",
-            "mirar": 1,
-            "habla": false
-          }
+          { "quien": "assunta", "x": -0.3, "accion": "trabajar", "emocion": "triste", "mirar": 1, "habla": false }
         ],
         "camara": "cerca"
       },
       {
         "dia": 6,
-        "texto": "Es domingo, y vamos a misa a San Leonardo, la iglesia de los italianos. Algunas mujeres aún llevan mascarilla de gasa. Mi madre reza por Pietro, y mi hermana Rosa cuenta las velas.",
+        "texto": "En misa, en San Leonardo, mi madre reza por Pietro. Mi hermana Rosa cuenta las velas y se inventa la mitad.",
         "fondo": {
-          "lugar": "interior",
-          "hora": "dia",
-          "clima": "nublado",
-          "pared": "ladrillo",
-          "ventana": true,
+          "lugar": "interior", "hora": "dia", "clima": "nublado", "pared": "ladrillo", "ventana": true,
           "props": [
-            {
-              "tipo": "cuadro",
-              "x": -1.0
-            },
-            {
-              "tipo": "cuadro",
-              "x": 1.0
-            }
+            { "tipo": "cuadro", "x": -1.0 },
+            { "tipo": "cuadro", "x": 1.0 }
           ]
         },
         "personajes": [
-          {
-            "quien": "assunta",
-            "x": -0.4,
-            "accion": "pensar",
-            "emocion": "triste",
-            "mirar": 1,
-            "habla": false
-          },
-          {
-            "quien": "rosa",
-            "x": 0.0,
-            "accion": "quieto",
-            "emocion": "neutral",
-            "mirar": 1,
-            "habla": false
-          },
-          {
-            "quien": "nino",
-            "x": 0.4,
-            "accion": "quieto",
-            "emocion": "neutral",
-            "mirar": -1
-          }
+          { "quien": "assunta", "x": -0.7, "accion": "pensar", "emocion": "triste", "mirar": 1, "habla": false },
+          { "quien": "rosa", "x": 0.0, "accion": "quieto", "emocion": "feliz", "mirar": 1, "habla": false },
+          { "quien": "nino", "x": 0.7, "accion": "quieto", "emocion": "neutral", "mirar": -1 }
         ],
         "camara": "general"
       },
       {
         "dia": 7,
-        "texto": "El lunes antes de Navidad es el día de más recados del año. Llevo bacalao, anguilas, castañas, aceite y harina para los dulces. Al final del día no siento los brazos.",
+        "texto": "Antes de Navidad llevo bacalao, anguilas, castañas y harina. Por la noche no siento los brazos. Y al fondo, junto al puerto, el tanque sigue goteando.",
         "fondo": {
-          "lugar": "interior",
-          "hora": "dia",
-          "clima": "nieve",
-          "pared": "madera",
-          "ventana": true,
+          "lugar": "interior", "hora": "dia", "clima": "nieve", "pared": "madera", "ventana": true,
           "props": [
-            {
-              "tipo": "estanteria",
-              "x": -1.3
-            },
-            {
-              "tipo": "mostrador",
-              "x": -0.85
-            },
-            {
-              "tipo": "barril",
-              "x": 1.0,
-              "escala": 0.8
-            },
-            {
-              "tipo": "cajas",
-              "x": 1.35
-            }
+            { "tipo": "estanteria", "x": -1.3 },
+            { "tipo": "mostrador", "x": -0.85 },
+            { "tipo": "barril", "x": 1.0, "escala": 0.8 },
+            { "tipo": "cajas", "x": 1.35 }
           ]
         },
         "personajes": [
-          {
-            "quien": "nino",
-            "x": 0.35,
-            "accion": "cargar",
-            "emocion": "cansado",
-            "mirar": -1,
-            "objeto": "🧺"
-          },
-          {
-            "quien": "salvatore",
-            "x": -0.45,
-            "accion": "quieto",
-            "emocion": "feliz",
-            "mirar": 1,
-            "habla": false
-          }
+          { "quien": "nino", "x": 0.4, "accion": "cargar", "emocion": "cansado", "mirar": -1, "objeto": "🧺" },
+          { "quien": "salvatore", "x": -0.45, "accion": "quieto", "emocion": "feliz", "mirar": 1, "habla": false }
         ],
         "camara": "general",
         "insercion": {
           "tipo": "objetos",
           "titulo": "Lo que llevaba en mi cesta",
           "items": [
-            {
-              "icono": "🐟",
-              "nombre": "Bacalao seco"
-            },
-            {
-              "icono": "🌰",
-              "nombre": "Castañas"
-            },
-            {
-              "icono": "🍞",
-              "nombre": "Pan y harina"
-            },
-            {
-              "icono": "🪙",
-              "nombre": "El cambio, contado dos veces"
-            }
+            { "icono": "🐟", "nombre": "Bacalao seco" },
+            { "icono": "🌰", "nombre": "Castañas" },
+            { "icono": "🍞", "nombre": "Pan y harina" },
+            { "icono": "🪙", "nombre": "El cambio, contado dos veces" }
           ]
         }
       },
       {
         "dia": 8,
         "capitulo": "La primera Navidad de la paz",
-        "texto": "Es martes, veinticuatro, Nochebuena. En casa cenamos la Vigilia, como en el sur de Italia: pescado y nada de carne. La silla de Pietro se queda vacía.",
+        "texto": "En Nochebuena cenamos la Vigilia, como en el sur de Italia: pescado y nada de carne. La silla de Pietro se queda vacía.",
         "drama": 0.45,
         "fondo": {
-          "lugar": "interior",
-          "hora": "noche",
-          "clima": "nieve",
-          "pared": "ladrillo",
-          "ventana": true,
+          "lugar": "interior", "hora": "noche", "clima": "nieve", "pared": "ladrillo", "ventana": true,
           "props": [
-            {
-              "tipo": "estufa",
-              "x": -1.05,
-              "escala": 0.85
-            },
-            {
-              "tipo": "mesa",
-              "x": 0.0
-            },
-            {
-              "tipo": "cuadro",
-              "x": 0.85
-            },
-            {
-              "tipo": "reloj",
-              "x": 1.35
-            }
+            { "tipo": "estufa", "x": -1.05, "escala": 0.85 },
+            { "tipo": "mesa", "x": 0.0 },
+            { "tipo": "cuadro", "x": 0.85 },
+            { "tipo": "reloj", "x": 1.35 }
           ]
         },
         "personajes": [
-          {
-            "quien": "carmine",
-            "x": 0.4,
-            "accion": "sentado",
-            "emocion": "neutral",
-            "mirar": -1,
-            "habla": false
-          },
-          {
-            "quien": "assunta",
-            "x": -0.4,
-            "accion": "sentado",
-            "emocion": "triste",
-            "mirar": 1,
-            "habla": false,
-            "objeto": "🐟"
-          }
+          { "quien": "carmine", "x": 0.4, "accion": "sentado", "emocion": "neutral", "mirar": -1, "habla": false },
+          { "quien": "assunta", "x": -0.4, "accion": "sentado", "emocion": "triste", "mirar": 1, "habla": false, "objeto": "🐟" }
         ],
         "camara": "general"
       },
       {
         "dia": 8,
-        "texto": "A medianoche vamos a la misa del gallo, con la nieve hasta los tobillos. Mi padre, Cármine, es estibador y casi nunca habla. Esa noche me pone la mano en el hombro.",
+        "texto": "A medianoche vamos a misa con la nieve hasta los tobillos. Mi padre, Cármine, es estibador y casi nunca habla. Esa noche me pone la mano en el hombro.",
         "drama": 0.45,
         "fondo": {
-          "lugar": "calle",
-          "hora": "noche",
-          "clima": "nieve",
+          "lugar": "calle", "hora": "noche", "clima": "nieve",
           "props": [
-            {
-              "tipo": "farola",
-              "x": -1.0
-            },
-            {
-              "tipo": "farola",
-              "x": 0.95
-            },
-            {
-              "tipo": "puesto",
-              "x": -1.45,
-              "escala": 0.8
-            }
+            { "tipo": "farola", "x": -1.0 },
+            { "tipo": "farola", "x": 0.95 },
+            { "tipo": "puesto", "x": -1.45, "escala": 0.8 }
           ]
         },
         "personajes": [
-          {
-            "quien": "carmine",
-            "x": -0.3,
-            "accion": "caminar",
-            "emocion": "neutral",
-            "mirar": 1,
-            "habla": false
-          },
-          {
-            "quien": "nino",
-            "x": 0.3,
-            "accion": "caminar",
-            "emocion": "feliz",
-            "mirar": -1
-          }
+          { "quien": "carmine", "x": -0.4, "accion": "caminar", "emocion": "neutral", "mirar": 1, "habla": false },
+          { "quien": "nino", "x": 0.4, "accion": "caminar", "emocion": "feliz", "mirar": -1 }
         ],
         "camara": "lenta"
-      },
-      {
-        "dia": 9,
-        "texto": "El día de Navidad, Rosa, que tiene nueve años, mira la foto de Pietro en uniforme. Le pregunta a mamá si en Francia también nieva. Mi madre dice que sí, que allí también.",
-        "drama": 0.45,
-        "fondo": {
-          "lugar": "interior",
-          "hora": "dia",
-          "clima": "nieve",
-          "pared": "ladrillo",
-          "ventana": true,
-          "props": [
-            {
-              "tipo": "estufa",
-              "x": -1.05,
-              "escala": 0.85
-            },
-            {
-              "tipo": "mesa",
-              "x": 0.0
-            },
-            {
-              "tipo": "cuadro",
-              "x": 0.85
-            },
-            {
-              "tipo": "reloj",
-              "x": 1.35
-            }
-          ]
-        },
-        "personajes": [
-          {
-            "quien": "rosa",
-            "x": 0.4,
-            "accion": "pensar",
-            "emocion": "triste",
-            "mirar": 1,
-            "habla": false
-          }
-        ],
-        "camara": "cerca"
       },
       {
         "dia": 10,
-        "texto": "Es jueves, veintiséis, y una tormenta sopla sobre el puerto. Dicen que el viento ha tumbado la montaña rusa de la playa de Rívir. Las gaviotas no se atreven a volar.",
+        "texto": "Tras la Navidad, una tormenta sopla sobre el puerto. Dicen que el viento ha tumbado la montaña rusa de la playa de Rívir.",
         "fondo": {
-          "lugar": "rio",
-          "hora": "dia",
-          "clima": "tormenta",
+          "lugar": "rio", "hora": "dia", "clima": "tormenta", "nevado": true,
           "props": [
-            {
-              "tipo": "barco",
-              "x": -1.05,
-              "escala": 0.75
-            },
-            {
-              "tipo": "cajas",
-              "x": 1.2
-            }
+            { "tipo": "barco", "x": -1.05, "escala": 0.75 },
+            { "tipo": "cajas", "x": 1.2 }
           ]
         },
         "personajes": [
-          {
-            "quien": "nino",
-            "x": 0.2,
-            "accion": "quieto",
-            "emocion": "miedo",
-            "mirar": -1
-          }
+          { "quien": "nino", "x": 0.2, "accion": "quieto", "emocion": "miedo", "mirar": -1 }
         ],
         "camara": "lenta"
       },
       {
-        "dia": 11,
-        "texto": "Al día siguiente reparto con aguanieve. Los adoquines están helados, y Diuk resbala delante del tanque. Fláerti le habla bajito hasta que se calma.",
+        "dia": 12,
+        "texto": "Tras las fiestas, la gripe vuelve a subir en Bóston. Corro a la farmacia por el vecino del tercero. Este año ha matado a más de cuatro mil bostonianos.",
         "fondo": {
-          "lugar": "calle",
-          "hora": "dia",
-          "clima": "nieve",
-          "nevado": true,
+          "lugar": "calle", "hora": "dia", "clima": "nieve",
           "props": [
-            {
-              "tipo": "elevado",
-              "x": -0.9,
-              "escala": 0.7
-            },
-            {
-              "tipo": "carro",
-              "x": -1.35,
-              "escala": 0.75
-            },
-            {
-              "tipo": "tanque-melaza",
-              "x": 1.15,
-              "escala": 0.7
-            }
+            { "tipo": "puesto", "x": -1.2, "escala": 0.9 },
+            { "tipo": "barril", "x": -0.8, "escala": 0.7 },
+            { "tipo": "farola", "x": 0.95 }
           ]
         },
         "personajes": [
-          {
-            "quien": "flaherty",
-            "x": -0.35,
-            "accion": "hablar",
-            "emocion": "neutral",
-            "mirar": -1,
-            "habla": false
-          },
-          {
-            "quien": "nino",
-            "x": 0.25,
-            "accion": "quieto",
-            "emocion": "miedo",
-            "mirar": -1
-          }
+          { "quien": "nino", "x": 0.1, "accion": "correr", "emocion": "miedo", "mirar": -1 }
+        ],
+        "camara": "lenta",
+        "insercion": { "tipo": "dato", "valor": "+4.000", "etiqueta": "vecinos de Boston muertos de gripe en 1918", "icono": "🌡️" }
+      },
+      {
+        "dia": 14,
+        "texto": "Cobro mi sobre: cinco dólares por la semana y algunas propinas. Se lo doy entero a mi madre, que me devuelve una moneda para tonterías.",
+        "fondo": {
+          "lugar": "interior", "hora": "dia", "clima": "nieve", "pared": "ladrillo", "ventana": true,
+          "props": [
+            { "tipo": "estufa", "x": -1.05, "escala": 0.85 },
+            { "tipo": "mesa", "x": 0.0 },
+            { "tipo": "cuadro", "x": 0.85 },
+            { "tipo": "reloj", "x": 1.35 }
+          ]
+        },
+        "personajes": [
+          { "quien": "assunta", "x": -0.4, "accion": "quieto", "emocion": "feliz", "mirar": 1, "habla": false, "objeto": "🪙" },
+          { "quien": "nino", "x": 0.4, "accion": "quieto", "emocion": "feliz", "mirar": -1 }
         ],
         "camara": "general"
       },
       {
-        "dia": 12,
-        "texto": "Después de las fiestas, la gripe vuelve a subir en Bóston. El vecino del tercero está enfermo, y yo corro a la farmacia por él. Este año ha matado a más de cuatro mil bostonianos.",
-        "fondo": {
-          "lugar": "calle",
-          "hora": "dia",
-          "clima": "nieve",
-          "props": [
-            {
-              "tipo": "puesto",
-              "x": -1.2,
-              "escala": 0.9
-            },
-            {
-              "tipo": "barril",
-              "x": -0.8,
-              "escala": 0.7
-            },
-            {
-              "tipo": "farola",
-              "x": 0.95
-            }
-          ]
-        },
-        "personajes": [
-          {
-            "quien": "nino",
-            "x": 0.1,
-            "accion": "correr",
-            "emocion": "miedo",
-            "mirar": -1
-          }
-        ],
-        "camara": "lenta",
-        "insercion": {
-          "tipo": "dato",
-          "valor": "+4.000",
-          "etiqueta": "vecinos de Boston muertos de gripe en 1918",
-          "icono": "🌡️"
-        }
-      },
-      {
-        "dia": 13,
-        "texto": "El domingo subo a la colina de Cops, al cementerio viejo. Desde allí se ven el puerto, Chárlstaun y, abajo, el tanque marrón. Parece pequeño, como una lata olvidada en la orilla.",
-        "fondo": {
-          "lugar": "rio",
-          "hora": "dia",
-          "clima": "nublado",
-          "nevado": true,
-          "props": [
-            {
-              "tipo": "arbol-desnudo",
-              "x": -1.15
-            },
-            {
-              "tipo": "valla",
-              "x": 0.75,
-              "escala": 0.8
-            },
-            {
-              "tipo": "arbol-desnudo",
-              "x": 1.25
-            }
-          ]
-        },
-        "personajes": [
-          {
-            "quien": "nino",
-            "x": 0.0,
-            "accion": "quieto",
-            "emocion": "neutral",
-            "mirar": 1
-          }
-        ],
-        "camara": "paneo"
-      },
-      {
-        "dia": 14,
-        "texto": "Es lunes, treinta, y cobro mi sobre: cinco dólares por la semana y algunas propinas. Se lo doy entero a mi madre. Ella me devuelve una moneda para mí.",
-        "fondo": {
-          "lugar": "interior",
-          "hora": "dia",
-          "clima": "nieve",
-          "pared": "ladrillo",
-          "ventana": true,
-          "props": [
-            {
-              "tipo": "estufa",
-              "x": -1.05,
-              "escala": 0.85
-            },
-            {
-              "tipo": "mesa",
-              "x": 0.0
-            },
-            {
-              "tipo": "cuadro",
-              "x": 0.85
-            },
-            {
-              "tipo": "reloj",
-              "x": 1.35
-            }
-          ]
-        },
-        "personajes": [
-          {
-            "quien": "assunta",
-            "x": -0.4,
-            "accion": "quieto",
-            "emocion": "feliz",
-            "mirar": 1,
-            "habla": false,
-            "objeto": "🪙"
-          },
-          {
-            "quien": "nino",
-            "x": 0.4,
-            "accion": "quieto",
-            "emocion": "feliz",
-            "mirar": -1
-          }
-        ],
-        "camara": "general",
-        "insercion": {
-          "tipo": "dato",
-          "valor": "5 $",
-          "etiqueta": "a la semana, más propinas: el sueldo de un chico de los recados de Boston",
-          "icono": "🪙"
-        }
-      },
-      {
         "dia": 15,
         "capitulo": "Un año seco",
-        "texto": "En Nochevieja, a medianoche, suenan las campanas y las sirenas de los barcos. Los vecinos golpean ollas en las ventanas. Es el primer año nuevo de la paz.",
+        "texto": "En Nochevieja suenan las campanas y las sirenas de los barcos. Los vecinos golpean ollas en las ventanas, y Rosa gana a todos. Es el primer año nuevo de la paz.",
         "fondo": {
-          "lugar": "calle",
-          "hora": "noche",
-          "clima": "despejado",
-          "nevado": true,
+          "lugar": "calle", "hora": "noche", "clima": "despejado", "nevado": true,
           "props": [
-            {
-              "tipo": "farola",
-              "x": -1.0
-            },
-            {
-              "tipo": "farola",
-              "x": 0.95
-            },
-            {
-              "tipo": "puesto",
-              "x": -1.45,
-              "escala": 0.8
-            }
+            { "tipo": "farola", "x": -1.0 },
+            { "tipo": "farola", "x": 0.95 },
+            { "tipo": "puesto", "x": -1.45, "escala": 0.8 }
           ]
         },
         "personajes": [
-          {
-            "quien": "nino",
-            "x": 0.35,
-            "accion": "celebrar",
-            "emocion": "feliz",
-            "mirar": -1
-          },
-          {
-            "quien": "rosa",
-            "x": -0.3,
-            "accion": "celebrar",
-            "emocion": "feliz",
-            "mirar": 1,
-            "habla": false
-          }
+          { "quien": "nino", "x": 0.4, "accion": "celebrar", "emocion": "feliz", "mirar": -1 },
+          { "quien": "rosa", "x": -0.4, "accion": "celebrar", "emocion": "feliz", "mirar": 1, "habla": false }
         ],
         "camara": "general"
       },
       {
         "dia": 16,
-        "texto": "Es miércoles, uno de enero de mil novecientos diecinueve. Mi madre cuelga en la ventana la bandera con la estrella de Pietro. Dice que este año volverá.",
+        "texto": "El día de Año Nuevo, mi madre pone la foto de Pietro junto a la ventana. Dice que este año volverá.",
         "drama": 0.45,
         "fondo": {
-          "lugar": "interior",
-          "hora": "dia",
-          "clima": "nieve",
-          "pared": "ladrillo",
-          "ventana": true,
+          "lugar": "interior", "hora": "dia", "clima": "nieve", "pared": "ladrillo", "ventana": true,
           "props": [
-            {
-              "tipo": "estufa",
-              "x": -1.05,
-              "escala": 0.85
-            },
-            {
-              "tipo": "mesa",
-              "x": 0.0
-            },
-            {
-              "tipo": "cuadro",
-              "x": 0.85
-            },
-            {
-              "tipo": "reloj",
-              "x": 1.35
-            }
+            { "tipo": "estufa", "x": -1.05, "escala": 0.85 },
+            { "tipo": "mesa", "x": 0.0 },
+            { "tipo": "cuadro", "x": 0.85 },
+            { "tipo": "reloj", "x": 1.35 }
           ]
         },
         "personajes": [
-          {
-            "quien": "assunta",
-            "x": -0.4,
-            "accion": "quieto",
-            "emocion": "feliz",
-            "mirar": 1,
-            "habla": false
-          }
+          { "quien": "assunta", "x": -0.3, "accion": "quieto", "emocion": "feliz", "mirar": 1, "habla": false }
         ],
         "camara": "cerca"
       },
       {
         "dia": 17,
-        "texto": "En la tienda, don Salvatóre lee el periódico en voz alta. Cálvin Cúlich acaba de jurar como gobernador de Masachúsets. A él solo le preocupa el precio de la harina.",
+        "texto": "En la tienda, don Salvatóre lee el periódico en voz alta. Cálvin Cúlich acaba de jurar como gobernador de Masachúsets. A don Salvatóre solo le importa la harina.",
         "fondo": {
-          "lugar": "interior",
-          "hora": "dia",
-          "clima": "nieve",
-          "pared": "madera",
-          "ventana": true,
+          "lugar": "interior", "hora": "dia", "clima": "nieve", "pared": "madera", "ventana": true,
           "props": [
-            {
-              "tipo": "estanteria",
-              "x": -1.3
-            },
-            {
-              "tipo": "mostrador",
-              "x": -0.85
-            },
-            {
-              "tipo": "barril",
-              "x": 1.0,
-              "escala": 0.8
-            },
-            {
-              "tipo": "cajas",
-              "x": 1.35
-            }
+            { "tipo": "estanteria", "x": -1.3 },
+            { "tipo": "mostrador", "x": -0.85 },
+            { "tipo": "barril", "x": 1.0, "escala": 0.8 },
+            { "tipo": "cajas", "x": 1.35 }
           ]
         },
         "personajes": [
-          {
-            "quien": "salvatore",
-            "x": -0.45,
-            "accion": "hablar",
-            "emocion": "neutral",
-            "mirar": 1,
-            "habla": false,
-            "objeto": "🗞️"
-          },
-          {
-            "quien": "nino",
-            "x": 0.35,
-            "accion": "quieto",
-            "emocion": "neutral",
-            "mirar": -1
-          }
+          { "quien": "salvatore", "x": -0.45, "accion": "hablar", "emocion": "neutral", "mirar": 1, "habla": false, "objeto": "🗞️" },
+          { "quien": "nino", "x": 0.4, "accion": "quieto", "emocion": "neutral", "mirar": -1 }
         ],
         "camara": "general",
-        "insercion": {
-          "tipo": "dato",
-          "valor": "2 ene. 1919",
-          "etiqueta": "Calvin Coolidge jura como gobernador de Massachusetts",
-          "icono": "📜"
-        }
+        "insercion": { "tipo": "dato", "valor": "2 ene. 1919", "etiqueta": "Calvin Coolidge jura como gobernador de Massachusetts", "icono": "📜" }
       },
       {
         "dia": 18,
-        "texto": "Hace un frío que corta la cara, y el carro reparte carbón casa por casa. Al pasar junto al tanque, Fláerti se ríe. «Con este frío, esa melaza no se mueve ni a empujones», dice.",
+        "texto": "Hace un frío que corta la cara, y el carro reparte carbón. Junto al tanque, Fláerti se ríe: «Con este frío, esa melaza no se mueve ni a empujones».",
         "fondo": {
-          "lugar": "calle",
-          "hora": "dia",
-          "clima": "nieve",
-          "nevado": true,
+          "lugar": "calle", "hora": "dia", "clima": "nieve", "nevado": true,
           "props": [
-            {
-              "tipo": "elevado",
-              "x": -0.9,
-              "escala": 0.7
-            },
-            {
-              "tipo": "carro",
-              "x": -1.35,
-              "escala": 0.75
-            },
-            {
-              "tipo": "tanque-melaza",
-              "x": 1.15,
-              "escala": 0.7
-            }
+            { "tipo": "elevado", "x": -0.9, "escala": 0.7 },
+            { "tipo": "carro", "x": -1.35, "escala": 0.75 },
+            { "tipo": "tanque-melaza", "x": 1.15, "escala": 0.7 }
           ]
         },
         "personajes": [
-          {
-            "quien": "flaherty",
-            "x": -0.4,
-            "accion": "hablar",
-            "emocion": "feliz",
-            "mirar": 1,
-            "habla": false
-          },
-          {
-            "quien": "nino",
-            "x": 0.25,
-            "accion": "quieto",
-            "emocion": "feliz",
-            "mirar": -1
-          }
+          { "quien": "flaherty", "x": -0.4, "accion": "hablar", "emocion": "feliz", "mirar": 1, "habla": false },
+          { "quien": "nino", "x": 0.4, "accion": "quieto", "emocion": "feliz", "mirar": -1 }
         ],
         "camara": "general"
       },
       {
-        "dia": 19,
-        "texto": "Los periódicos solo hablan de la Ley Seca. Faltan muy pocos estados para prohibir el alcohol en todo el país. En el puerto dicen que la compañía tiene prisa por llenar el tanque antes.",
+        "dia": 21,
+        "texto": "Los periódicos solo hablan de la Ley Seca: faltan muy pocos estados para aprobarla. En el puerto dicen que la compañía tiene prisa por llenar el tanque antes.",
+        "drama": 0.6,
         "fondo": {
-          "lugar": "calle",
-          "hora": "dia",
-          "clima": "nieve",
+          "lugar": "calle", "hora": "dia", "clima": "nieve",
           "props": [
-            {
-              "tipo": "puesto",
-              "x": -1.2,
-              "escala": 0.9
-            },
-            {
-              "tipo": "barril",
-              "x": -0.8,
-              "escala": 0.7
-            },
-            {
-              "tipo": "farola",
-              "x": 0.95
-            }
+            { "tipo": "puesto", "x": -1.2, "escala": 0.9 },
+            { "tipo": "barril", "x": -0.8, "escala": 0.7 },
+            { "tipo": "farola", "x": 0.95 }
           ]
         },
         "personajes": [
-          {
-            "quien": "nino",
-            "x": 0.2,
-            "accion": "quieto",
-            "emocion": "neutral",
-            "mirar": -1,
-            "objeto": "🗞️"
-          }
+          { "quien": "nino", "x": 0.2, "accion": "quieto", "emocion": "neutral", "mirar": -1, "objeto": "🗞️" }
         ],
         "camara": "lenta"
-      },
-      {
-        "dia": 20,
-        "texto": "La noche del cinco, la abuela le cuenta a Rosa la historia de la Befána. Es una vieja que trae dulces a los niños buenos y carbón a los malos. Rosa deja un calcetín junto a la estufa.",
-        "drama": 0.45,
-        "fondo": {
-          "lugar": "interior",
-          "hora": "noche",
-          "clima": "nieve",
-          "pared": "ladrillo",
-          "ventana": true,
-          "props": [
-            {
-              "tipo": "estufa",
-              "x": -1.05,
-              "escala": 0.85
-            },
-            {
-              "tipo": "mesa",
-              "x": 0.0
-            },
-            {
-              "tipo": "cuadro",
-              "x": 0.85
-            },
-            {
-              "tipo": "reloj",
-              "x": 1.35
-            }
-          ]
-        },
-        "personajes": [
-          {
-            "quien": "nonna",
-            "x": -0.4,
-            "accion": "sentado",
-            "emocion": "feliz",
-            "mirar": 1,
-            "habla": false
-          },
-          {
-            "quien": "rosa",
-            "x": 0.4,
-            "accion": "sentado",
-            "emocion": "feliz",
-            "mirar": -1,
-            "habla": false
-          }
-        ],
-        "camara": "general"
       },
       {
         "dia": 23,
         "capitulo": "Lento como la melaza en enero",
-        "texto": "Es miércoles, ocho de enero, y el tren elevado pasa traqueteando sobre la calle Comercial. Va a la altura de los segundos pisos. El billete cuesta siete centavos, y yo casi nunca lo cojo.",
+        "texto": "El tren elevado pasa traqueteando por encima de la calle Comercial, pegado al tanque. El billete cuesta siete centavos, y yo casi nunca lo cojo. Mis piernas salen más baratas.",
         "fondo": {
-          "lugar": "calle",
-          "hora": "dia",
-          "clima": "nublado",
-          "nevado": true,
+          "lugar": "calle", "hora": "dia", "clima": "nublado", "nevado": true,
           "props": [
-            {
-              "tipo": "elevado",
-              "x": -0.9,
-              "escala": 0.7
-            },
-            {
-              "tipo": "poste",
-              "x": -1.45
-            },
-            {
-              "tipo": "tanque-melaza",
-              "x": 1.15,
-              "escala": 0.7
-            }
+            { "tipo": "elevado", "x": -0.9, "escala": 0.7 },
+            { "tipo": "poste", "x": -1.45 },
+            { "tipo": "tanque-melaza", "x": 1.15, "escala": 0.7 }
           ]
         },
         "personajes": [
-          {
-            "quien": "nino",
-            "x": 0.0,
-            "accion": "quieto",
-            "emocion": "neutral",
-            "mirar": -1
-          }
+          { "quien": "nino", "x": 0.0, "accion": "caminar", "emocion": "feliz", "mirar": -1 }
         ],
-        "camara": "lenta"
+        "camara": "lenta",
+        "insercion": { "tipo": "dato", "valor": "7 ¢", "etiqueta": "el billete del tren elevado y del tranvía de Boston desde agosto de 1918", "icono": "🪙" }
       },
       {
         "dia": 24,
-        "texto": "El jueves llega otra carta de Pietro. Escribe que quizá vuelvan en primavera, con toda la división. Mi madre la lee tres veces y la guarda en el cajón de los hilos.",
+        "texto": "Llega otra carta de Pietro: quizá vuelvan en primavera. Mi madre la lee tres veces y la guarda en el cajón de los hilos.",
         "drama": 0.45,
         "fondo": {
-          "lugar": "interior",
-          "hora": "dia",
-          "clima": "nieve",
-          "pared": "ladrillo",
-          "ventana": true,
+          "lugar": "interior", "hora": "dia", "clima": "nieve", "pared": "ladrillo", "ventana": true,
           "props": [
-            {
-              "tipo": "estufa",
-              "x": -1.05,
-              "escala": 0.85
-            },
-            {
-              "tipo": "mesa",
-              "x": 0.0
-            },
-            {
-              "tipo": "cuadro",
-              "x": 0.85
-            },
-            {
-              "tipo": "reloj",
-              "x": 1.35
-            }
+            { "tipo": "estufa", "x": -1.05, "escala": 0.85 },
+            { "tipo": "mesa", "x": 0.0 },
+            { "tipo": "cuadro", "x": 0.85 },
+            { "tipo": "reloj", "x": 1.35 }
           ]
         },
         "personajes": [
-          {
-            "quien": "assunta",
-            "x": -0.4,
-            "accion": "quieto",
-            "emocion": "feliz",
-            "mirar": 1,
-            "habla": false,
-            "objeto": "✉️"
-          }
-        ],
-        "camara": "cerca"
-      },
-      {
-        "dia": 25,
-        "texto": "Estos días el frío es terrible. Algunas mañanas bajamos a unos diecisiete grados bajo cero. El agua del cubo amanece con una costra de hielo.",
-        "fondo": {
-          "lugar": "calle",
-          "hora": "dia",
-          "clima": "nieve",
-          "props": [
-            {
-              "tipo": "puesto",
-              "x": -1.2,
-              "escala": 0.9
-            },
-            {
-              "tipo": "barril",
-              "x": -0.8,
-              "escala": 0.7
-            },
-            {
-              "tipo": "farola",
-              "x": 0.95
-            }
-          ]
-        },
-        "personajes": [
-          {
-            "quien": "nino",
-            "x": 0.2,
-            "accion": "quieto",
-            "emocion": "cansado",
-            "mirar": -1
-          }
+          { "quien": "assunta", "x": -0.3, "accion": "quieto", "emocion": "feliz", "mirar": 1, "habla": false, "objeto": "✉️" }
         ],
         "camara": "cerca"
       },
       {
         "dia": 26,
-        "texto": "Es sábado, once, y vamos con el carro a los muelles. Allí está amarrado el Nantáquet, un buque escuela lleno de cadetes poco mayores que yo. Fláerti los llama los marineritos del Estado.",
+        "texto": "En los muelles está amarrado el Nantáquet, un buque escuela lleno de cadetes jóvenes. Fláerti los llama los marineritos del Estado, y ellos no se ríen.",
         "fondo": {
-          "lugar": "rio",
-          "hora": "dia",
-          "clima": "nublado",
+          "lugar": "rio", "hora": "dia", "clima": "nublado", "nevado": true,
           "props": [
-            {
-              "tipo": "barco",
-              "x": -1.05,
-              "escala": 0.75
-            },
-            {
-              "tipo": "cajas",
-              "x": -0.8
-            },
-            {
-              "tipo": "bergantin",
-              "x": 1.0,
-              "escala": 0.9
-            }
+            { "tipo": "barco", "x": -1.05, "escala": 0.75 },
+            { "tipo": "cajas", "x": -0.8 },
+            { "tipo": "bergantin", "x": 1.0, "escala": 0.9 }
           ]
         },
         "personajes": [
-          {
-            "quien": "flaherty",
-            "x": -0.35,
-            "accion": "senalar",
-            "emocion": "feliz",
-            "mirar": 1,
-            "habla": false
-          },
-          {
-            "quien": "nino",
-            "x": 0.3,
-            "accion": "quieto",
-            "emocion": "feliz",
-            "mirar": 1
-          }
+          { "quien": "flaherty", "x": -0.4, "accion": "senalar", "emocion": "feliz", "mirar": 1, "habla": false },
+          { "quien": "nino", "x": 0.4, "accion": "quieto", "emocion": "feliz", "mirar": -1 }
         ],
         "camara": "general"
       },
       {
         "dia": 27,
-        "texto": "Por esos días llega un vapor del Caribe cargado de melaza. La bombean templada al tanque, porque así corre mejor por los tubos. Ahora el tanque está casi lleno.",
+        "texto": "Por esos días llega un vapor del Caribe cargado de melaza. La bombean templada al tanque, para que corra mejor por los tubos. Ahora el tanque está casi lleno.",
         "fondo": {
-          "lugar": "rio",
-          "hora": "dia",
-          "clima": "nublado",
+          "lugar": "rio", "hora": "dia", "clima": "nublado", "nevado": true,
           "props": [
-            {
-              "tipo": "barco",
-              "x": -0.2,
-              "escala": 0.9
-            },
-            {
-              "tipo": "cajas",
-              "x": 1.2
-            },
-            {
-              "tipo": "barril",
-              "x": 1.45,
-              "escala": 0.8
-            }
+            { "tipo": "barco", "x": -0.2, "escala": 0.9 },
+            { "tipo": "cajas", "x": 1.2 },
+            { "tipo": "barril", "x": 1.45, "escala": 0.8 }
           ]
         },
         "personajes": [],
         "camara": "paneo",
-        "insercion": {
-          "tipo": "dato",
-          "valor": "8,7 millones",
-          "etiqueta": "de litros de melaza: el tanque, casi lleno",
-          "icono": "🍯"
-        }
+        "insercion": { "tipo": "dato", "valor": "8,7 millones", "etiqueta": "de litros de melaza: el tanque, casi lleno", "icono": "🍯" }
       },
       {
         "dia": 28,
-        "texto": "Es lunes, trece, y el tanque cruje más que nunca. Por las costuras bajan regueros oscuros hasta la acera. Los niños llenan sus cubos más deprisa.",
-        "fondo": {
-          "lugar": "calle",
-          "hora": "dia",
-          "clima": "nublado",
-          "nevado": true,
-          "props": [
-            {
-              "tipo": "elevado",
-              "x": -0.9,
-              "escala": 0.7
-            },
-            {
-              "tipo": "poste",
-              "x": -1.45
-            },
-            {
-              "tipo": "tanque-melaza",
-              "x": 1.15,
-              "escala": 0.7
-            }
-          ]
-        },
-        "personajes": [
-          {
-            "quien": "nino",
-            "x": -0.3,
-            "accion": "pensar",
-            "emocion": "neutral",
-            "mirar": 1
-          },
-          {
-            "quien": "chico",
-            "x": 0.3,
-            "accion": "trabajar",
-            "emocion": "feliz",
-            "mirar": -1,
-            "habla": false,
-            "objeto": "🪣"
-          }
-        ],
-        "camara": "general"
-      },
-      {
-        "dia": 28,
-        "texto": "La melaza pesa un cuarenta por ciento más que el agua. Ahí dentro hay más de diez mil toneladas apoyadas en las chapas de abajo. Nadie lo sabía, pero esas chapas eran demasiado finas.",
-        "personajes": [],
-        "camara": "paneo",
-        "insercion": {
-          "tipo": "dato",
-          "valor": "1,4 kg",
-          "etiqueta": "pesa un litro de melaza: un 40 % más que el agua",
-          "icono": "🍯"
-        }
-      },
-      {
-        "dia": 29,
-        "texto": "Es martes, catorce, y por la mañana todavía hiela. Pero por la tarde el aire se ablanda, como si llegara la primavera. Mi madre abre la ventana por primera vez en semanas.",
-        "fondo": {
-          "lugar": "interior",
-          "hora": "dia",
-          "clima": "nieve",
-          "pared": "ladrillo",
-          "ventana": true,
-          "props": [
-            {
-              "tipo": "estufa",
-              "x": -1.05,
-              "escala": 0.85
-            },
-            {
-              "tipo": "mesa",
-              "x": 0.0
-            },
-            {
-              "tipo": "cuadro",
-              "x": 0.85
-            },
-            {
-              "tipo": "reloj",
-              "x": 1.35
-            }
-          ]
-        },
-        "personajes": [
-          {
-            "quien": "assunta",
-            "x": -0.4,
-            "accion": "quieto",
-            "emocion": "feliz",
-            "mirar": 1,
-            "habla": false
-          }
-        ],
-        "camara": "cerca"
-      },
-      {
-        "dia": 30,
-        "texto": "El quince de enero amanece templado en Bóston, a unos cinco grados. Después de semanas de hielo, parece primavera. La gente sale a comer al sol en los muelles.",
-        "fondo": {
-          "lugar": "calle",
-          "hora": "dia",
-          "clima": "despejado",
-          "nevado": false,
-          "props": [
-            {
-              "tipo": "elevado",
-              "x": -0.9,
-              "escala": 0.7
-            },
-            {
-              "tipo": "poste",
-              "x": -1.45
-            },
-            {
-              "tipo": "tanque-melaza",
-              "x": 1.15,
-              "escala": 0.7
-            }
-          ]
-        },
-        "personajes": [
-          {
-            "quien": "nino",
-            "x": -0.2,
-            "accion": "caminar",
-            "emocion": "feliz",
-            "mirar": 1,
-            "objeto": "🧺"
-          }
-        ],
-        "camara": "lenta"
-      },
-      {
-        "dia": 30,
-        "texto": "Ese calor importa. La melaza fría es espesa como el barro, pero la templada corre mucho más. Si la enfrías de diez grados a cero, se vuelve tres veces más espesa.",
-        "personajes": [],
-        "camara": "paneo",
-        "insercion": {
-          "tipo": "dato",
-          "valor": "×3",
-          "etiqueta": "más espesa al enfriar la melaza de 10 °C a 0 °C",
-          "icono": "🌡️"
-        }
-      },
-      {
-        "dia": 30,
-        "texto": "A mediodía, don Salvatóre me manda con un pedido a una casa de la cuesta, hacia la colina de Cops. Fláerti y Diuk están lejos, en Jéimarquet. Yo subo despacio, con el sol en la cara.",
-        "fondo": {
-          "lugar": "calle",
-          "hora": "dia",
-          "clima": "despejado",
-          "nevado": false,
-          "props": [
-            {
-              "tipo": "casa",
-              "x": -1.15,
-              "escala": 0.8
-            },
-            {
-              "tipo": "farola",
-              "x": 0.95
-            },
-            {
-              "tipo": "poste",
-              "x": 1.45
-            }
-          ]
-        },
-        "personajes": [
-          {
-            "quien": "nino",
-            "x": 0.2,
-            "accion": "caminar",
-            "emocion": "feliz",
-            "mirar": -1,
-            "objeto": "🧺"
-          }
-        ],
-        "camara": "lenta"
-      },
-      {
-        "dia": 30,
-        "texto": "Hacia las doce y media oigo un ruido sordo, como un trueno debajo de la tierra. Luego, un tableteo, como de ametralladora. Son los remaches del tanque, que saltan uno detrás de otro.",
-        "drama": 0.8,
-        "personajes": [
-          {
-            "quien": "nino",
-            "x": 0.2,
-            "accion": "asustado",
-            "emocion": "miedo",
-            "mirar": 1
-          }
-        ],
-        "camara": "cerca"
-      },
-      {
-        "dia": 30,
-        "texto": "El tanque se abre como una lata. Una ola marrón, más alta que una casa, cae sobre la calle Comercial. Arranca tablas y dobla los pilares del tren elevado.",
-        "drama": 0.85,
-        "fondo": {
-          "lugar": "calle",
-          "hora": "dia",
-          "clima": "despejado",
-          "nevado": false,
-          "props": [
-            {
-              "tipo": "elevado",
-              "x": -0.4,
-              "escala": 0.7
-            },
-            {
-              "tipo": "poste",
-              "x": 1.3
-            },
-            {
-              "tipo": "ola-melaza",
-              "x": 0,
-              "escala": 1,
-              "detras": false
-            }
-          ]
-        },
-        "personajes": [],
-        "camara": "general"
-      },
-      {
-        "dia": 30,
-        "texto": "Desde la cuesta veo cómo avanza entre las casas de abajo. Dicen que iba a más de cincuenta kilómetros por hora. Yo echo a correr cuesta arriba sin mirar atrás.",
-        "drama": 0.85,
-        "fondo": {
-          "lugar": "calle",
-          "hora": "dia",
-          "clima": "despejado",
-          "nevado": false,
-          "props": [
-            {
-              "tipo": "casa",
-              "x": -1.15,
-              "escala": 0.8
-            },
-            {
-              "tipo": "farola",
-              "x": 0.95
-            },
-            {
-              "tipo": "poste",
-              "x": 1.45
-            }
-          ]
-        },
-        "personajes": [
-          {
-            "quien": "nino",
-            "x": -0.1,
-            "accion": "correr",
-            "emocion": "miedo",
-            "mirar": -1
-          }
-        ],
-        "camara": "lenta",
-        "insercion": {
-          "tipo": "dato",
-          "valor": "≈56 km/h",
-          "etiqueta": "la velocidad de la ola, según los relatos: más que un caballo al galope",
-          "icono": "🐴"
-        }
-      },
-      {
-        "dia": 30,
-        "texto": "Allí arriba, en la vía, un guardafrenos llamado Róyal Líman ve que el tramo ha desaparecido. Detiene su tren a tiempo. Y corre por las vías para parar el siguiente.",
-        "drama": 0.8,
-        "fondo": {
-          "lugar": "calle",
-          "hora": "dia",
-          "clima": "despejado",
-          "nevado": false,
-          "props": [
-            {
-              "tipo": "elevado",
-              "x": 0.3,
-              "escala": 0.75
-            },
-            {
-              "tipo": "cajas",
-              "x": -1.2
-            },
-            {
-              "tipo": "ola-melaza",
-              "x": 0,
-              "escala": 1,
-              "detras": false
-            }
-          ]
-        },
-        "personajes": [],
-        "camara": "general"
-      },
-      {
-        "dia": 30,
-        "texto": "Los primeros en llegar son los cadetes del Nantáquet. Bajan corriendo del barco y se meten en la melaza para sacar a la gente. Detrás llegan marineros, policías y bomberos.",
-        "drama": 0.75,
-        "fondo": {
-          "lugar": "calle",
-          "hora": "dia",
-          "clima": "despejado",
-          "nevado": false,
-          "props": [
-            {
-              "tipo": "elevado",
-              "x": -0.95,
-              "escala": 0.7
-            },
-            {
-              "tipo": "cajas",
-              "x": 1.0
-            },
-            {
-              "tipo": "barril",
-              "x": 1.35,
-              "escala": 0.8
-            }
-          ]
-        },
-        "personajes": [
-          {
-            "quien": "cadete",
-            "x": -0.2,
-            "accion": "correr",
-            "emocion": "miedo",
-            "mirar": 1,
-            "habla": false
-          }
-        ],
-        "camara": "lenta"
-      },
-      {
-        "dia": 30,
-        "texto": "Yo bajo con mi cesta vacía, y una enfermera de la Cruz Roja me pone a trabajar. Llevo mantas y café caliente a los que buscan. Nadie me pregunta la edad.",
-        "drama": 0.7,
-        "fondo": {
-          "lugar": "calle",
-          "hora": "dia",
-          "clima": "despejado",
-          "nevado": false,
-          "props": [
-            {
-              "tipo": "elevado",
-              "x": -0.95,
-              "escala": 0.7
-            },
-            {
-              "tipo": "cajas",
-              "x": 1.0
-            },
-            {
-              "tipo": "barril",
-              "x": 1.35,
-              "escala": 0.8
-            }
-          ]
-        },
-        "personajes": [
-          {
-            "quien": "enfermera",
-            "x": -0.35,
-            "accion": "hablar",
-            "emocion": "neutral",
-            "mirar": 1,
-            "habla": false,
-            "objeto": "☕"
-          },
-          {
-            "quien": "nino",
-            "x": 0.3,
-            "accion": "cargar",
-            "emocion": "triste",
-            "mirar": -1,
-            "objeto": "🧣"
-          }
-        ],
-        "camara": "general"
-      },
-      {
-        "dia": 30,
-        "texto": "Al caer la tarde vuelve el frío. La melaza se espesa hasta parecer cemento pegajoso, y cada paso de los rescatadores es una pelea. Por eso costó tanto el rescate.",
-        "drama": 0.7,
-        "fondo": {
-          "lugar": "calle",
-          "hora": "atardecer",
-          "clima": "despejado",
-          "nevado": false,
-          "sol": false,
-          "props": [
-            {
-              "tipo": "elevado",
-              "x": -0.95,
-              "escala": 0.7
-            },
-            {
-              "tipo": "cajas",
-              "x": 1.0
-            },
-            {
-              "tipo": "barril",
-              "x": 1.35,
-              "escala": 0.8
-            }
-          ]
-        },
-        "personajes": [
-          {
-            "quien": "cadete",
-            "x": 0.3,
-            "accion": "trabajar",
-            "emocion": "cansado",
-            "mirar": -1,
-            "habla": false
-          }
-        ],
-        "camara": "lenta"
-      },
-      {
-        "dia": 30,
-        "texto": "Los heridos van al hospital de socorro de Jéimarquet. Al anochecer aparece por fin Fláerti, sano y salvo. Me abraza sin decir nada.",
+        "texto": "El tanque cruje como siempre, pero ahora lo oigo de otra manera. Por las costuras bajan regueros oscuros hasta la acera.",
         "drama": 0.6,
         "fondo": {
-          "lugar": "calle",
-          "hora": "atardecer",
-          "clima": "despejado",
-          "nevado": false,
-          "sol": false,
+          "lugar": "calle", "hora": "dia", "clima": "nublado", "nevado": true,
           "props": [
-            {
-              "tipo": "elevado",
-              "x": -0.95,
-              "escala": 0.7
-            },
-            {
-              "tipo": "cajas",
-              "x": 1.0
-            },
-            {
-              "tipo": "barril",
-              "x": 1.35,
-              "escala": 0.8
-            }
+            { "tipo": "elevado", "x": -0.9, "escala": 0.7 },
+            { "tipo": "poste", "x": -1.45 },
+            { "tipo": "tanque-melaza", "x": 1.15, "escala": 0.7 }
           ]
         },
         "personajes": [
-          {
-            "quien": "flaherty",
-            "x": -0.27,
-            "accion": "abrazar",
-            "emocion": "triste",
-            "mirar": 1,
-            "habla": false
-          },
-          {
-            "quien": "nino",
-            "x": 0.27,
-            "accion": "abrazar",
-            "emocion": "triste",
-            "mirar": -1
-          }
+          { "quien": "nino", "x": -0.4, "accion": "pensar", "emocion": "neutral", "mirar": 1 },
+          { "quien": "chico", "x": 0.4, "accion": "trabajar", "emocion": "feliz", "mirar": -1, "habla": false, "objeto": "🪣" }
         ],
         "camara": "general"
+      },
+      {
+        "dia": 28,
+        "texto": "La melaza pesa un cuarenta por ciento más que el agua. Ahí dentro hay más de diez mil toneladas apoyadas en las chapas de abajo. Y esas chapas eran demasiado finas.",
+        "drama": 0.6,
+        "personajes": [],
+        "camara": "paneo",
+        "insercion": { "tipo": "dato", "valor": "1,4 kg", "etiqueta": "pesa un litro de melaza: un 40 % más que el agua", "icono": "🍯" }
       },
       {
         "dia": 30,
-        "texto": "Esa noche, en casa, nadie tiene hambre. Mi madre me lava la melaza del pelo con agua caliente. Por la ventana se oyen los sopletes, que siguen cortando chapa en la oscuridad.",
-        "drama": 0.55,
+        "texto": "El quince de enero amanece templado, a unos cinco grados. Después de semanas de hielo, la gente sale a comer al sol en los muelles.",
         "fondo": {
-          "lugar": "interior",
-          "hora": "noche",
-          "clima": "nieve",
-          "pared": "ladrillo",
-          "ventana": true,
+          "lugar": "calle", "hora": "dia", "clima": "despejado", "nevado": true,
           "props": [
-            {
-              "tipo": "estufa",
-              "x": -1.05,
-              "escala": 0.85
-            },
-            {
-              "tipo": "mesa",
-              "x": 0.0
-            },
-            {
-              "tipo": "cuadro",
-              "x": 0.85
-            },
-            {
-              "tipo": "reloj",
-              "x": 1.35
-            }
+            { "tipo": "elevado", "x": -0.9, "escala": 0.7 },
+            { "tipo": "poste", "x": -1.45 },
+            { "tipo": "tanque-melaza", "x": 1.15, "escala": 0.7 }
           ]
         },
         "personajes": [
-          {
-            "quien": "assunta",
-            "x": -0.4,
-            "accion": "trabajar",
-            "emocion": "triste",
-            "mirar": 1,
-            "habla": false
-          },
-          {
-            "quien": "nino",
-            "x": 0.4,
-            "accion": "sentado",
-            "emocion": "triste",
-            "mirar": -1
-          }
-        ],
-        "camara": "general"
-      },
-      {
-        "texto": "Al día siguiente, Nebráska vota la Ley Seca. Es el estado número treinta y seis, y con él la prohibición queda aprobada. Aquella melaza era, sobre todo, para fabricar alcohol.",
-        "drama": 0.5,
-        "fondo": {
-          "lugar": "calle",
-          "hora": "dia",
-          "clima": "nublado",
-          "nevado": false,
-          "props": [
-            {
-              "tipo": "elevado",
-              "x": -0.95,
-              "escala": 0.7
-            },
-            {
-              "tipo": "cajas",
-              "x": 1.0
-            },
-            {
-              "tipo": "barril",
-              "x": 1.35,
-              "escala": 0.8
-            }
-          ]
-        },
-        "personajes": [
-          {
-            "quien": "nino",
-            "x": 0.1,
-            "accion": "quieto",
-            "emocion": "triste",
-            "mirar": -1,
-            "objeto": "🗞️"
-          }
-        ],
-        "camara": "lenta",
-        "insercion": {
-          "tipo": "dato",
-          "valor": "24 h",
-          "etiqueta": "después de la ola, Nebraska ratificó la Ley Seca (16 de enero de 1919)",
-          "icono": "📜"
-        }
-      },
-      {
-        "texto": "Más de trescientos hombres limpian las calles durante semanas, con agua del mar y arena. El puerto se queda marrón. Dicen que así siguió hasta el verano.",
-        "drama": 0.5,
-        "fondo": {
-          "lugar": "rio",
-          "hora": "dia",
-          "clima": "nublado",
-          "props": [
-            {
-              "tipo": "barco",
-              "x": 1.05,
-              "escala": 0.7
-            },
-            {
-              "tipo": "cajas",
-              "x": -1.2
-            },
-            {
-              "tipo": "barril",
-              "x": -0.85,
-              "escala": 0.7
-            }
-          ]
-        },
-        "personajes": [
-          {
-            "quien": "nino",
-            "x": 0.25,
-            "accion": "quieto",
-            "emocion": "triste",
-            "mirar": -1
-          }
+          { "quien": "nino", "x": -0.2, "accion": "caminar", "emocion": "feliz", "mirar": 1, "objeto": "🧺" }
         ],
         "camara": "lenta"
       },
       {
-        "texto": "Murieron veintiuna personas, y unas ciento cincuenta quedaron heridas. Eran carreteros, estibadores, un bombero, una madre en su cocina y dos niños de diez años. Murieron también muchos caballos de los carros.",
-        "drama": 0.5,
+        "dia": 30,
+        "texto": "Ese calor importa más de lo que parece. La melaza fría es espesa como el barro, y la templada corre. Al enfriarla de diez grados a cero, se vuelve tres veces más espesa.",
+        "personajes": [],
+        "camara": "paneo",
+        "insercion": { "tipo": "dato", "valor": "×3", "etiqueta": "más espesa al enfriar la melaza de 10 °C a 0 °C", "icono": "🌡️" }
+      },
+      {
+        "dia": 30,
+        "texto": "Don Salvatóre me manda con un pedido hacia la colina de Cops. Fláerti y Diuk están lejos, en Jéimarquet. Yo subo despacio, con el sol en la cara.",
         "fondo": {
-          "lugar": "interior",
-          "hora": "dia",
-          "clima": "nublado",
-          "pared": "ladrillo",
-          "ventana": true,
+          "lugar": "calle", "hora": "dia", "clima": "despejado", "nevado": true,
           "props": [
-            {
-              "tipo": "cuadro",
-              "x": -1.0
-            },
-            {
-              "tipo": "cuadro",
-              "x": 1.0
-            }
+            { "tipo": "casa", "x": -1.15, "escala": 0.8 },
+            { "tipo": "farola", "x": 0.95 },
+            { "tipo": "poste", "x": 1.45 }
           ]
         },
         "personajes": [
-          {
-            "quien": "assunta",
-            "x": -0.35,
-            "accion": "triste",
-            "emocion": "triste",
-            "mirar": 1,
-            "habla": false
-          },
-          {
-            "quien": "nino",
-            "x": 0.35,
-            "accion": "triste",
-            "emocion": "triste",
-            "mirar": -1
-          }
+          { "quien": "nino", "x": 0.2, "accion": "caminar", "emocion": "feliz", "mirar": -1, "objeto": "🧺" }
+        ],
+        "camara": "lenta"
+      },
+      {
+        "dia": 30,
+        "texto": "Poco después de mediodía oigo un ruido sordo, como un trueno debajo de la tierra. Luego, un tableteo seco, como de ametralladora. Son los remaches del tanque, que saltan uno detrás de otro.",
+        "drama": 0.8,
+        "personajes": [
+          { "quien": "nino", "x": 0.2, "accion": "asustado", "emocion": "miedo", "mirar": 1 }
+        ],
+        "camara": "cerca",
+        "corte": true
+      },
+      {
+        "dia": 30,
+        "texto": "El tanque se abre como una lata. Una ola marrón, más alta que una casa, cae sobre la calle Comercial. Derriba casas de madera y retuerce los pilares del tren elevado.",
+        "drama": 0.85,
+        "fondo": {
+          "lugar": "calle", "hora": "dia", "clima": "despejado", "nevado": true,
+          "props": [
+            { "tipo": "elevado", "x": -0.4, "escala": 0.7 },
+            { "tipo": "poste", "x": 1.3 },
+            { "tipo": "ola-melaza", "x": 0, "escala": 1, "detras": false }
+          ]
+        },
+        "personajes": [],
+        "camara": "general"
+      },
+      {
+        "dia": 30,
+        "texto": "Dicen que iba a unos cincuenta y seis kilómetros por hora. Hay quien dice que la ola medía quince metros, pero eso medía el tanque. Yo echo a correr cuesta arriba sin mirar atrás.",
+        "drama": 0.85,
+        "fondo": {
+          "lugar": "calle", "hora": "dia", "clima": "despejado", "nevado": true,
+          "props": [
+            { "tipo": "casa", "x": -1.15, "escala": 0.8 },
+            { "tipo": "farola", "x": 0.95 },
+            { "tipo": "poste", "x": 1.45 }
+          ]
+        },
+        "personajes": [
+          { "quien": "nino", "x": -0.1, "accion": "correr", "emocion": "miedo", "mirar": -1 }
+        ],
+        "camara": "lenta",
+        "insercion": { "tipo": "dato", "valor": "≈56 km/h", "etiqueta": "la velocidad de la ola, según los relatos: más que un caballo al galope", "icono": "🐴" }
+      },
+      {
+        "dia": 30,
+        "texto": "Arriba, en la vía, el guardafrenos Róyal Líman ve que el tramo ha desaparecido. Detiene su tren a tiempo y corre por las vías para parar el siguiente.",
+        "drama": 0.8,
+        "fondo": {
+          "lugar": "calle", "hora": "dia", "clima": "despejado", "nevado": true,
+          "props": [
+            { "tipo": "elevado", "x": 0.3, "escala": 0.75 },
+            { "tipo": "cajas", "x": -1.2 },
+            { "tipo": "ola-melaza", "x": 0, "escala": 1, "detras": false }
+          ]
+        },
+        "personajes": [],
+        "camara": "general"
+      },
+      {
+        "dia": 30,
+        "texto": "Los primeros en llegar son los cadetes del Nantáquet, el buque escuela amarrado al lado. Bajan corriendo y se meten en la melaza para sacar a la gente. Fláerti nunca volverá a llamarlos marineritos.",
+        "drama": 0.75,
+        "fondo": {
+          "lugar": "calle", "hora": "dia", "clima": "despejado", "nevado": true,
+          "props": [
+            { "tipo": "elevado", "x": -0.95, "escala": 0.7 },
+            { "tipo": "cajas", "x": 1.0 },
+            { "tipo": "barril", "x": 1.35, "escala": 0.8 }
+          ]
+        },
+        "personajes": [
+          { "quien": "cadete", "x": -0.2, "accion": "correr", "emocion": "miedo", "mirar": 1, "habla": false }
+        ],
+        "camara": "lenta",
+        "corte": true
+      },
+      {
+        "dia": 30,
+        "texto": "Detrás llegan marineros, policías, bomberos y la Cruz Roja. Bajo con mi cesta vacía, y una enfermera me pone a repartir mantas y café.",
+        "drama": 0.7,
+        "personajes": [
+          { "quien": "enfermera", "x": -0.4, "accion": "hablar", "emocion": "neutral", "mirar": 1, "habla": false, "objeto": "☕" },
+          { "quien": "nino", "x": 0.4, "accion": "cargar", "emocion": "triste", "mirar": -1, "objeto": "🧣" }
         ],
         "camara": "general",
         "insercion": {
-          "tipo": "dato",
-          "valor": "21",
-          "etiqueta": "personas muertas y unas 150 heridas el 15 de enero de 1919",
-          "icono": "🕯️"
+          "tipo": "objetos",
+          "titulo": "Lo que repartía la Cruz Roja",
+          "items": [
+            { "icono": "☕", "nombre": "Café caliente" },
+            { "icono": "🧣", "nombre": "Mantas" },
+            { "icono": "🍞", "nombre": "Pan" },
+            { "icono": "🕯️", "nombre": "Luz para seguir buscando" }
+          ]
         }
       },
       {
-        "texto": "La compañía dijo que unos anarquistas habían volado el tanque con una bomba. Las familias la llevaron a juicio: ciento diecinueve demandas. Fue uno de los primeros grandes juicios colectivos del estado.",
-        "drama": 0.55,
+        "dia": 30,
+        "texto": "Al caer la tarde vuelve el frío. La melaza se espesa hasta parecer cemento pegajoso, y cada paso es una pelea. Por eso el rescate fue tan lento.",
+        "drama": 0.7,
         "fondo": {
-          "lugar": "interior",
-          "hora": "dia",
-          "clima": "nublado",
-          "pared": "madera",
-          "ventana": true,
+          "lugar": "calle", "hora": "atardecer", "clima": "despejado", "nevado": true, "sol": false,
           "props": [
-            {
-              "tipo": "estanteria",
-              "x": -1.25
-            },
-            {
-              "tipo": "mesa",
-              "x": -0.15
-            },
-            {
-              "tipo": "reloj",
-              "x": 1.25
-            }
+            { "tipo": "elevado", "x": -0.95, "escala": 0.7 },
+            { "tipo": "cajas", "x": 1.0 },
+            { "tipo": "barril", "x": 1.35, "escala": 0.8 }
           ]
         },
         "personajes": [
-          {
-            "quien": "ogden",
-            "x": 0.3,
-            "accion": "escribir",
-            "emocion": "neutral",
-            "mirar": -1,
-            "habla": false
-          }
+          { "quien": "cadete", "x": 0.3, "accion": "trabajar", "emocion": "cansado", "mirar": -1, "habla": false }
         ],
         "camara": "lenta"
       },
       {
-        "texto": "El auditor del tribunal, Jiú Ógden, escuchó a más de mil testigos durante años. Los ingenieros explicaron que no hubo ninguna bomba. El acero era demasiado fino y nadie lo había comprobado.",
-        "drama": 0.55,
-        "personajes": [
-          {
-            "quien": "ogden",
-            "x": 0.3,
-            "accion": "pensar",
-            "emocion": "neutral",
-            "mirar": -1,
-            "habla": false
-          }
-        ],
-        "camara": "cerca"
-      },
-      {
-        "texto": "El veintiocho de abril de mil novecientos veinticinco dio su veredicto: la compañía era responsable. Pagó a las víctimas y a sus familias más de medio millón de dólares.",
+        "dia": 30,
+        "texto": "Los heridos van al hospital de socorro de Jéimarquet. Al anochecer aparece Fláerti, sano y salvo, con Diuk. Me mira, respira hondo y no dice nada.",
         "drama": 0.6,
         "personajes": [
-          {
-            "quien": "ogden",
-            "x": 0.3,
-            "accion": "quieto",
-            "emocion": "neutral",
-            "mirar": -1,
-            "habla": false
-          }
-        ],
-        "camara": "lenta",
-        "insercion": {
-          "tipo": "cita",
-          "frase": "La compañía es responsable.",
-          "firma": "Hugh Ogden, auditor del tribunal, 28 de abril de 1925 (resumen)"
-        }
-      },
-      {
-        "texto": "Desde entonces, en Bóston, los cálculos de una obra grande tienen que ir firmados por un ingeniero. Luego lo exigió todo el país. Un palmo de agua ya no basta para probar un tanque.",
-        "drama": 0.55,
-        "fondo": {
-          "lugar": "calle",
-          "hora": "dia",
-          "clima": "despejado",
-          "nevado": true,
-          "props": [
-            {
-              "tipo": "puesto",
-              "x": -1.2,
-              "escala": 0.9
-            },
-            {
-              "tipo": "barril",
-              "x": -0.8,
-              "escala": 0.7
-            },
-            {
-              "tipo": "farola",
-              "x": 0.95
-            }
-          ]
-        },
-        "personajes": [
-          {
-            "quien": "nino",
-            "x": 0.3,
-            "accion": "pensar",
-            "emocion": "neutral",
-            "mirar": -1
-          }
-        ],
-        "camara": "lenta"
-      },
-      {
-        "texto": "Pietro volvió en abril con la División Yanqui, y desfiló por Bóston con miles de soldados. Mi madre lloró en la acera. Yo la sujeté del brazo para que no saliera corriendo detrás de él.",
-        "drama": 0.45,
-        "fondo": {
-          "lugar": "calle",
-          "hora": "dia",
-          "clima": "despejado",
-          "nevado": false,
-          "props": [
-            {
-              "tipo": "bandera-eeuu",
-              "x": -1.0
-            },
-            {
-              "tipo": "farola",
-              "x": 1.0
-            },
-            {
-              "tipo": "poste",
-              "x": 1.45
-            }
-          ]
-        },
-        "personajes": [
-          {
-            "quien": "pietro",
-            "x": -0.4,
-            "accion": "saludar",
-            "emocion": "feliz",
-            "mirar": 1,
-            "habla": false
-          },
-          {
-            "quien": "assunta",
-            "x": 0.0,
-            "accion": "celebrar",
-            "emocion": "feliz",
-            "mirar": -1,
-            "habla": false
-          },
-          {
-            "quien": "nino",
-            "x": 0.4,
-            "accion": "celebrar",
-            "emocion": "feliz",
-            "mirar": -1
-          }
+          { "quien": "flaherty", "x": -0.4, "accion": "quieto", "emocion": "triste", "mirar": 1, "habla": false },
+          { "quien": "nino", "x": 0.4, "accion": "quieto", "emocion": "triste", "mirar": -1 }
         ],
         "camara": "general"
       },
       {
-        "texto": "Hoy, donde estaba el tanque, hay un campo de béisbol, el parque Langóne. Una placa pequeña recuerda veintiún nombres. Entre ellos están Pascuále Iantósca y María Di Stásio, que tenían diez años.",
+        "dia": 30,
+        "texto": "Esa noche, en casa, nadie tiene hambre. Mi madre me lava la melaza del pelo. Por la ventana se oye trabajar a los hombres en la oscuridad.",
+        "drama": 0.55,
+        "fondo": {
+          "lugar": "interior", "hora": "noche", "clima": "despejado", "pared": "ladrillo", "ventana": true,
+          "props": [
+            { "tipo": "estufa", "x": -1.05, "escala": 0.85 },
+            { "tipo": "mesa", "x": 0.0 },
+            { "tipo": "cuadro", "x": 0.85 },
+            { "tipo": "reloj", "x": 1.35 }
+          ]
+        },
+        "personajes": [
+          { "quien": "assunta", "x": -0.4, "accion": "trabajar", "emocion": "triste", "mirar": 1, "habla": false },
+          { "quien": "nino", "x": 0.4, "accion": "sentado", "emocion": "triste", "mirar": -1 }
+        ],
+        "camara": "general"
+      },
+      {
+        "texto": "Al día siguiente, Nebráska vota la Ley Seca. Es el estado número treinta y seis, el que faltaba. Aquella melaza era, sobre todo, para fabricar alcohol.",
         "drama": 0.5,
         "fondo": {
-          "lugar": "campo",
-          "hora": "atardecer",
-          "clima": "despejado",
+          "lugar": "calle", "hora": "dia", "clima": "nublado", "nevado": true,
           "props": [
-            {
-              "tipo": "arbol",
-              "x": -1.1
-            },
-            {
-              "tipo": "valla",
-              "x": 0.0,
-              "escala": 0.8
-            },
-            {
-              "tipo": "arbol",
-              "x": 1.2
-            },
-            {
-              "tipo": "farola",
-              "x": 0.75
-            }
+            { "tipo": "elevado", "x": -0.95, "escala": 0.7 },
+            { "tipo": "cajas", "x": 1.0 },
+            { "tipo": "barril", "x": 1.35, "escala": 0.8 }
+          ]
+        },
+        "personajes": [
+          { "quien": "nino", "x": 0.1, "accion": "quieto", "emocion": "triste", "mirar": -1, "objeto": "🗞️" }
+        ],
+        "camara": "lenta",
+        "insercion": { "tipo": "dato", "valor": "24 h", "etiqueta": "después de la ola, Nebraska ratificó la Ley Seca (16 de enero de 1919)", "icono": "📜" }
+      },
+      {
+        "texto": "Más de trescientos hombres limpian las calles durante semanas, con agua del mar y arena. Dicen que el puerto se quedó marrón hasta el verano.",
+        "drama": 0.5,
+        "fondo": {
+          "lugar": "rio", "hora": "dia", "clima": "nublado", "nevado": true,
+          "props": [
+            { "tipo": "barco", "x": 1.05, "escala": 0.7 },
+            { "tipo": "cajas", "x": -1.2 },
+            { "tipo": "barril", "x": -0.85, "escala": 0.7 }
+          ]
+        },
+        "personajes": [
+          { "quien": "nino", "x": 0.25, "accion": "quieto", "emocion": "triste", "mirar": -1 }
+        ],
+        "camara": "lenta"
+      },
+      {
+        "texto": "Murieron veintiuna personas, y unas ciento cincuenta quedaron heridas. Eran carreteros, estibadores, un bombero, una madre en su casa y dos niños de diez años.",
+        "drama": 0.5,
+        "fondo": {
+          "lugar": "interior", "hora": "dia", "clima": "nublado", "pared": "ladrillo", "ventana": true,
+          "props": [
+            { "tipo": "cuadro", "x": -1.0 },
+            { "tipo": "cuadro", "x": 1.0 }
+          ]
+        },
+        "personajes": [
+          { "quien": "assunta", "x": -0.4, "accion": "triste", "emocion": "triste", "mirar": 1, "habla": false },
+          { "quien": "nino", "x": 0.4, "accion": "triste", "emocion": "triste", "mirar": -1 }
+        ],
+        "camara": "general",
+        "insercion": { "tipo": "dato", "valor": "21", "etiqueta": "personas muertas y unas 150 heridas el 15 de enero de 1919", "icono": "🕯️" }
+      },
+      {
+        "texto": "La compañía dijo que unos anarquistas habían volado el tanque con una bomba. Las familias la llevaron a juicio con ciento diecinueve demandas. Fue uno de los primeros grandes juicios colectivos del estado.",
+        "drama": 0.55,
+        "fondo": {
+          "lugar": "interior", "hora": "dia", "clima": "nublado", "pared": "madera", "ventana": true,
+          "props": [
+            { "tipo": "estanteria", "x": -1.25 },
+            { "tipo": "mesa", "x": -0.15 },
+            { "tipo": "reloj", "x": 1.25 }
+          ]
+        },
+        "personajes": [
+          { "quien": "ogden", "x": 0.3, "accion": "escribir", "emocion": "neutral", "mirar": -1, "habla": false }
+        ],
+        "camara": "lenta",
+        "corte": true
+      },
+      {
+        "texto": "El auditor del tribunal, Jiú Ógden, escuchó durante años a más de mil testigos. Los ingenieros explicaron que no hubo ninguna bomba. El acero era demasiado fino, y nadie lo había comprobado.",
+        "drama": 0.55,
+        "personajes": [
+          { "quien": "ogden", "x": 0.3, "accion": "pensar", "emocion": "neutral", "mirar": -1, "habla": false }
+        ],
+        "camara": "cerca"
+      },
+      {
+        "texto": "Ógden dio su veredicto el veintiocho de abril de mil novecientos veinticinco: la compañía era responsable. Tuvo que pagar a las víctimas y a sus familias más de medio millón de dólares.",
+        "drama": 0.6,
+        "personajes": [
+          { "quien": "ogden", "x": 0.3, "accion": "quieto", "emocion": "neutral", "mirar": -1, "habla": false }
+        ],
+        "camara": "lenta",
+        "insercion": { "tipo": "cita", "frase": "La compañía es responsable.", "firma": "Hugh Ogden, auditor del tribunal, 28 de abril de 1925 (resumen)" }
+      },
+      {
+        "texto": "En aquellos años también se habló de la fermentación, de gas dentro del tanque. Pero el día templado solo fue la última gota en un tanque mal hecho.",
+        "drama": 0.55,
+        "fondo": {
+          "lugar": "calle", "hora": "dia", "clima": "despejado", "nevado": true,
+          "props": [
+            { "tipo": "puesto", "x": -1.2, "escala": 0.9 },
+            { "tipo": "barril", "x": -0.8, "escala": 0.7 },
+            { "tipo": "farola", "x": 0.95 }
+          ]
+        },
+        "personajes": [
+          { "quien": "nino", "x": 0.3, "accion": "pensar", "emocion": "neutral", "mirar": -1 }
+        ],
+        "camara": "lenta"
+      },
+      {
+        "texto": "Desde entonces, en Bóston, los cálculos de una obra grande van firmados por un ingeniero. Luego lo exigió todo el país.",
+        "drama": 0.55,
+        "personajes": [
+          { "quien": "nino", "x": 0.3, "accion": "hablar", "emocion": "neutral", "mirar": -1 }
+        ],
+        "camara": "general"
+      },
+      {
+        "texto": "Pietro volvió en abril con la División Yanqui, y desfiló por Bóston con miles de soldados. Mi madre lloró en la acera, y yo la sujeté del brazo.",
+        "drama": 0.45,
+        "fondo": {
+          "lugar": "calle", "hora": "dia", "clima": "despejado", "nevado": false,
+          "props": [
+            { "tipo": "bandera-eeuu", "x": -1.0 },
+            { "tipo": "farola", "x": 1.0 },
+            { "tipo": "poste", "x": 1.45 }
+          ]
+        },
+        "personajes": [
+          { "quien": "pietro", "x": -0.7, "accion": "saludar", "emocion": "feliz", "mirar": 1, "habla": false },
+          { "quien": "assunta", "x": 0.0, "accion": "celebrar", "emocion": "feliz", "mirar": -1, "habla": false },
+          { "quien": "nino", "x": 0.7, "accion": "celebrar", "emocion": "feliz", "mirar": -1 }
+        ],
+        "camara": "general"
+      },
+      {
+        "texto": "Hoy, donde estaba el tanque, hay un campo de béisbol, el parque Langóne. Una placa pequeña recuerda aquel quince de enero. Entre las víctimas estaban Pascuále Iantósca y María Di Stásio, que tenían diez años.",
+        "drama": 0.5,
+        "fondo": {
+          "lugar": "campo", "hora": "atardecer", "clima": "despejado",
+          "props": [
+            { "tipo": "arbol", "x": -1.1 },
+            { "tipo": "valla", "x": 0.0, "escala": 0.8 },
+            { "tipo": "farola", "x": 0.75 },
+            { "tipo": "arbol", "x": 1.2 }
           ]
         },
         "personajes": [],
         "camara": "paneo"
       },
       {
-        "texto": "Nino Rúso y su familia, don Salvatóre y el señor Fláerti somos inventados. El tanque, la ola, el tren elevado, los cadetes, las víctimas y el juicio son reales.",
+        "texto": "Nino Rúso y su familia, don Salvatóre, el señor Fláerti y Diuk somos inventados. El tanque, la ola, el tren elevado, los cadetes, las víctimas y el juicio son reales.",
         "drama": 0.5,
         "fondo": {
-          "lugar": "calle",
-          "hora": "dia",
-          "clima": "despejado",
-          "nevado": true,
+          "lugar": "calle", "hora": "dia", "clima": "despejado", "nevado": true,
           "props": [
-            {
-              "tipo": "puesto",
-              "x": -1.2,
-              "escala": 0.9
-            },
-            {
-              "tipo": "barril",
-              "x": -0.8,
-              "escala": 0.7
-            },
-            {
-              "tipo": "farola",
-              "x": 0.95
-            }
+            { "tipo": "puesto", "x": -1.2, "escala": 0.9 },
+            { "tipo": "barril", "x": -0.8, "escala": 0.7 },
+            { "tipo": "farola", "x": 0.95 }
           ]
         },
         "personajes": [
-          {
-            "quien": "nino",
-            "x": 0.35,
-            "accion": "quieto",
-            "emocion": "neutral",
-            "mirar": -1
-          },
-          {
-            "quien": "flaherty",
-            "x": -0.35,
-            "accion": "quieto",
-            "emocion": "neutral",
-            "mirar": 1,
-            "habla": false
-          }
+          { "quien": "nino", "x": 0.4, "accion": "quieto", "emocion": "neutral", "mirar": -1 },
+          { "quien": "flaherty", "x": -0.4, "accion": "quieto", "emocion": "neutral", "mirar": 1, "habla": false }
         ],
         "camara": "general"
       },
@@ -2475,21 +1022,8 @@
         "texto": "Si alguna vez oyes «lento como la melaza en enero», acuérdate de ellos. ¿Qué mes de la historia quieres vivir ahora? Déjalo en los comentarios y suscríbete.",
         "drama": 0.5,
         "personajes": [
-          {
-            "quien": "nino",
-            "x": 0.35,
-            "accion": "saludar",
-            "emocion": "neutral",
-            "mirar": -1
-          },
-          {
-            "quien": "flaherty",
-            "x": -0.35,
-            "accion": "saludar",
-            "emocion": "neutral",
-            "mirar": 1,
-            "habla": false
-          }
+          { "quien": "nino", "x": 0.4, "accion": "saludar", "emocion": "neutral", "mirar": -1 },
+          { "quien": "flaherty", "x": -0.4, "accion": "saludar", "emocion": "neutral", "mirar": 1, "habla": false }
         ],
         "camara": "general"
       }
@@ -2501,36 +1035,36 @@
       "hasta": 10,
       "rotulo": "EL TANQUE QUE GRUÑÍA",
       "titulo": "En mi barrio había un tanque que goteaba melaza",
-      "descripcion": "Boston, diciembre de 1918: un tanque de 15 metros que goteaba, que la compañía pintó de marrón y que solo se probó con 15 cm de agua. Narrador inventado, hechos reales. #shorts #historia #boston"
+      "descripcion": "Boston, diciembre de 1918: un tanque de 15 metros que goteaba, que la compañía pintó de marrón y que solo se probó con 15 cm de agua. Narrador inventado; hechos reales. #shorts #historia #boston"
     },
     {
-      "desde": 37,
+      "desde": 34,
+      "hasta": 36,
+      "rotulo": "MÁS RÁPIDA QUE UN CABALLO",
+      "titulo": "La melaza de enero corrió más que un caballo",
+      "descripcion": "Boston, 15 de enero de 1919: poco después de mediodía revienta el tanque de melaza del North End y una ola marrón baja por Commercial Street. Narrador inventado; hechos reales. #shorts #historia #boston"
+    },
+    {
+      "desde": 38,
       "hasta": 41,
-      "rotulo": "LENTO COMO LA MELAZA",
-      "titulo": "Por qué un día templado de enero importó tanto",
-      "descripcion": "15 de enero de 1919 en Boston: tras días de hielo, un mediodía templado. La ciencia de la melaza: tres veces más espesa de 10 °C a 0 °C. Narrador inventado, hechos reales. #shorts #ciencia #historia"
+      "rotulo": "LOS PRIMEROS EN LLEGAR",
+      "titulo": "Los primeros en llegar fueron unos cadetes",
+      "descripcion": "Gran Inundación de Melaza, Boston, 1919: los cadetes del buque escuela Nantucket llegaron los primeros; detrás, marineros, policías, bomberos y la Cruz Roja. Al caer la tarde, el frío espesó la melaza. Narrador inventado; hechos reales. #shorts #historia #boston"
     },
     {
-      "desde": 43,
-      "hasta": 46,
-      "rotulo": "LA VÍA HABÍA DESAPARECIDO",
-      "titulo": "La ola que dobló el tren elevado de Boston",
-      "descripcion": "Gran Inundación de Melaza, Boston, 1919: el guardafrenos Royal Leeman paró su tren y corrió a detener el siguiente; los cadetes del buque escuela Nantucket llegaron los primeros. Narrador inventado, hechos reales. #shorts #historia #boston"
-    },
-    {
-      "desde": 54,
-      "hasta": 57,
+      "desde": 46,
+      "hasta": 48,
       "rotulo": "NO HUBO NINGUNA BOMBA",
-      "titulo": "La compañía culpó a unos anarquistas. El juez dijo otra cosa",
-      "descripcion": "Tras la ola de melaza de Boston (1919), la empresa habló de una bomba. Años de audiencias después, en 1925, el auditor Hugh Ogden la declaró responsable, y cambiaron las leyes de la construcción. #shorts #historia #boston"
+      "titulo": "La compañía culpó a unos anarquistas. El auditor dijo otra cosa",
+      "descripcion": "Tras la ola de melaza de Boston (1919), la empresa habló de una bomba. Años de audiencias después, en 1925, el auditor Hugh Ogden la declaró responsable. Narrador inventado; hechos reales. #shorts #historia #boston"
     }
   ],
   "publicacion": {
-    "tituloLargo": "Un mes en la vida de UN REPARTIDOR DEL NORTH END | La ola de melaza de Boston, 1919",
+    "tituloLargo": "Un mes en la vida de UN REPARTIDOR DE BOSTON (1919) | La ola de melaza",
     "tituloShort": "La melaza de enero corrió más que un caballo",
     "tituloCorto": "Boston, 1919",
     "capituloInicial": "Lento como la melaza en enero",
-    "descripcion": "Treinta días en el barrio del North End de Boston, del 17 de diciembre de 1918 al 15 de enero de 1919, contados por Nino Russo, un chico de los recados de 14 años, hijo de inmigrantes de Avellino: los repartos por Salem Street, el carro del señor Flaherty en los muelles de Commercial Street, la gripe que no se iba, la Navidad de la Vigilia con el hermano todavía en Francia, la Befana, la Ley Seca que llegaba y, junto a la vía del tren elevado, un tanque de melaza de 15 metros que goteaba y crujía. El 15 de enero de 1919, tras días de hielo, amaneció templado. Hacia las 12:30 el tanque reventó y una ola de melaza barrió Commercial Street. Contado sin nada gráfico, con la ciencia de por qué una cosa tan lenta fue tan rápida y tan peligrosa, y con respeto por las víctimas y sus familias.\n\nAVISO: Nino Russo, su familia, don Salvatore y el señor Flaherty con su caballo Duke son personajes INVENTADOS. Son reales el tanque de Purity Distilling (filial de United States Industrial Alcohol), levantado en 1915 y probado solo con unos 15 cm de agua; las fugas y el color marrón; el tren elevado de Atlantic Avenue; la carga de melaza templada del Caribe; el día templado del 15 de enero; el guardafrenos Royal Leeman, que paró su tren y corrió a detener el siguiente; los cadetes del buque escuela Nantucket, los marineros, la Cruz Roja y el hospital de socorro de Haymarket; las 21 personas muertas (entre ellas Pasquale Iantosca y Maria Di Stasio, de 10 años) y unos 150 heridos; la ratificación de la Ley Seca por Nebraska el 16 de enero de 1919; la defensa de la empresa, que culpó a unos anarquistas; el dictamen del auditor Hugh Ogden del 28 de abril de 1925 y las leyes que obligaron a que los ingenieros firmaran sus cálculos. La altura y la velocidad de la ola varían según la fuente; damos las más citadas.\n\n— Semana 1: El tanque que gruñe\n— Semana 2: La primera Navidad de la paz\n— Semana 3: Un año seco\n— Semana 4: Lento como la melaza en enero\n— Epílogo: la Ley Seca, el juicio y la placa de Langone Park\n\nEn memoria de las 21 personas que murieron el 15 de enero de 1919 en el North End de Boston.\n\nFuentes principales: Britannica; City of Boston (archivos municipales); Massachusetts Secretary of State; U.S. Navy History («A Sticky Situation»); American Physical Society y el estudio de Harvard de 2016 (Sharp, Kennedy y Rubinstein); Live Science; Christian Science Monitor; Smithsonian; NPR; Boston.com; Mass Moments; PBS American Experience; Boston College (Global Boston); Coolidge Foundation; UPI (1919); National Constitution Center.\n\n¿Qué mes de la historia quieres vivir ahora? Déjalo en los comentarios y suscríbete.",
+    "descripcion": "Treinta días en el North End de Boston, del 17 de diciembre de 1918 al 15 de enero de 1919, contados por Nino Russo, un chico de los recados de 14 años, hijo de inmigrantes de Avellino: los repartos por Salem Street, el carro del señor Flaherty en los muelles de Commercial Street, la gripe que no se iba, la Nochebuena de la Vigilia con el hermano todavía en Francia, la Ley Seca que llegaba y, junto a la vía del tren elevado, un tanque de melaza de 15 metros que goteaba y crujía. El 15 de enero de 1919, tras días de hielo, amaneció templado. Poco después de mediodía el tanque reventó y una ola de melaza barrió Commercial Street. Contado sin nada gráfico, con la ciencia de por qué una cosa tan lenta fue tan rápida y tan peligrosa, y con respeto por las víctimas y sus familias.\n\nQUÉ ES INVENTADO Y QUÉ ES REAL\nInventados: Nino Russo y su familia (Assunta, Carmine, Rosa y Pietro), don Salvatore, el señor Flaherty y su caballo Duke.\nReales: el tanque de Purity Distilling (filial de United States Industrial Alcohol), levantado en 1915 y probado solo con unos 15 cm de agua; las fugas, los crujidos y el color marrón; los niños que recogían la melaza en cubos; el tren elevado de Atlantic Avenue y su billete de 7 centavos; la gripe de 1918 en Boston; la jura de Calvin Coolidge como gobernador (2 de enero de 1919); la tormenta que tumbó la montaña rusa de Revere Beach; la carga de melaza templada del Caribe; el día templado del 15 de enero; el guardafrenos Royal Leeman, que paró su tren y corrió a detener el siguiente; los cadetes del buque escuela Nantucket, los marineros, la policía, los bomberos, la Cruz Roja y el hospital de socorro de Haymarket; las 21 personas muertas (entre ellas Pasquale Iantosca y Maria Di Stasio, de 10 años) y unos 150 heridos; la ratificación de la Ley Seca por Nebraska el 16 de enero de 1919; la defensa de la empresa, que culpó a unos anarquistas; el dictamen del auditor Hugh Ogden del 28 de abril de 1925; las leyes que obligaron a que los ingenieros firmaran sus cálculos; el desfile de la División Yanqui en abril de 1919 y la placa de Langone Park. La altura y la velocidad de la ola varían según la fuente; damos las más citadas.\n\n— Semana 1: El tanque que gruñe\n— Semana 2: La primera Navidad de la paz\n— Semana 3: Un año seco\n— Semana 4: Lento como la melaza en enero\n— Epílogo: la Ley Seca, el juicio y la placa de Langone Park\n\nEn memoria de las 21 personas que murieron el 15 de enero de 1919 en el North End de Boston.\n\nFuentes principales: Britannica; City of Boston (archivos municipales); Massachusetts Secretary of State; U.S. Navy History («A Sticky Situation»); American Physical Society y el estudio de Harvard de 2016 (Sharp, Kennedy y Rubinstein); Live Science; Christian Science Monitor; Smithsonian; NPR; Boston.com; Mass Moments; PBS American Experience; Boston College (Global Boston); Coolidge Foundation; UPI (1919); National Constitution Center; When and Where in Boston.\n\n¿Qué mes de la historia quieres vivir ahora? Déjalo en los comentarios y suscríbete.",
     "etiquetas": [
       "un mes en la vida de",
       "Gran Inundación de Melaza",
@@ -2550,10 +1084,29 @@
     ],
     "miniatura": {
       "texto": "UNA OLA DE MELAZA",
-      "escena": 37,
+      "escena": 34,
       "quien": "nino",
       "emocion": "miedo",
-      "accion": "quieto"
-    }
+      "accion": "asustado",
+      "prop": "tanque-melaza"
+    },
+    "shorts": [
+      {
+        "titulo": "En mi barrio había un tanque que goteaba melaza",
+        "descripcion": "Boston, diciembre de 1918: un tanque de 15 metros que goteaba, que la compañía pintó de marrón y que solo se probó con 15 cm de agua. Narrador inventado; hechos reales. #shorts #historia #boston"
+      },
+      {
+        "titulo": "La melaza de enero corrió más que un caballo",
+        "descripcion": "Boston, 15 de enero de 1919: poco después de mediodía revienta el tanque de melaza del North End y una ola marrón baja por Commercial Street. Narrador inventado; hechos reales. #shorts #historia #boston"
+      },
+      {
+        "titulo": "Los primeros en llegar fueron unos cadetes",
+        "descripcion": "Gran Inundación de Melaza, Boston, 1919: los cadetes del buque escuela Nantucket llegaron los primeros; detrás, marineros, policías, bomberos y la Cruz Roja. Al caer la tarde, el frío espesó la melaza. Narrador inventado; hechos reales. #shorts #historia #boston"
+      },
+      {
+        "titulo": "La compañía culpó a unos anarquistas. El auditor dijo otra cosa",
+        "descripcion": "Tras la ola de melaza de Boston (1919), la empresa habló de una bomba. Años de audiencias después, en 1925, el auditor Hugh Ogden la declaró responsable. Narrador inventado; hechos reales. #shorts #historia #boston"
+      }
+    ]
   }
 }
