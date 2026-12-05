@@ -42,6 +42,7 @@ Lanza los puestos como subagentes:
      - el largo como `LARGO <TEMA>.mp4`;
      - los shorts como `SHORT <TEMA> (1∕4).mp4`, `SHORT <TEMA> (2∕4).mp4`…
      - TEMA es el campo `"tema"` del guion, por ejemplo SOLDADO DE WASHINGTON, FARERO o GLADIADOR. El «∕» es la barra de división, porque «/» no vale en un nombre de archivo.
+     - Las miniaturas, como `MINIATURA LARGO <TEMA>.png` y `MINIATURA SHORT <TEMA>.png`.
      - Añade el tema nuevo a `oficina/temas.json`.
    - Envíame con SendUserFile el largo, `miniatura.png`, `miniatura-short.png`, `publicacion.md` y los shorts.
    - Marca `[x]` en `ideas/banco.md` y añade una línea en `registro.md`.
