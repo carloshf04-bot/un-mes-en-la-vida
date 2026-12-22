@@ -16,4 +16,8 @@ const vivo={year:"2026"},fin={year:"2026"};
 P.forEach(n=>vivo[+n]="1000");may.forEach(p=>vivo[+p.num]=CATS[p.cat].decimo*10+"");
 for(let i=0;i<1e5;i++){const n=String(i).padStart(5,"0"),t=premiosDe(n,may,P).reduce((x,y)=>x+y.eur,0);if(t)fin[i]=t*10+""}
 for(const l of [vivo,fin]){const d=leerFeed(l,R);a.deepEqual(d.pedrea,[...P].sort());a.ok(d.completa)}
+// A mitad de sorteo: unos premios altos con sus derivados ya en la lista y otros (el Gordo) todavía sin ellos.
+const medio={year:"2026"},con=may.filter(p=>p.cat!=="gordo");
+for(let i=0;i<1e5;i++){const n=String(i).padStart(5,"0"),t=premiosDe(n,con,P).reduce((x,y)=>x+y.eur,0);if(t)medio[i]=t*10+""}
+medio[12345]="4000000";a.deepEqual(leerFeed(medio,R).pedrea,[...P].sort());
 a.throws(()=>leerFeed({year:"2025"},R));console.log("feed ok");}

@@ -102,9 +102,16 @@ function leerFeed(lista, resumen) {
     if (Number.isInteger(n) && n >= 0 && n <= 99999) mayores.push({num: String(n).padStart(5, "0"), cat: i === 1 ? "gordo" : i === 2 ? "segundo" : i === 3 ? "tercero" : i <= 5 ? "cuarto" : "quinto", feed: true});
   }
   const todos = Object.entries(lista).filter(([k]) => /^\d{1,5}$/.test(k)).map(([k, v]) => [k.padStart(5, "0"), +v / 10]);
-  // Durante el sorteo solo hay premios cantados. Si la lista ya suma centenas, terminaciones, etc., se restan.
-  const cantados = todos.length <= PEDREA_TOTAL + 13;
-  const pedrea = todos.filter(([n, v]) => cantados ? v === PEDREA_DECIMO : v - premiosDe(n, mayores, new Set).reduce((s, x) => s + x.eur, 0) === PEDREA_DECIMO).map(x => x[0]).sort();
+  // Cuando sale un premio alto, el feed añade también sus centenas, terminaciones y aproximaciones.
+  // Se mira premio a premio si ya están (su centena casi entera en la lista) y se restan. El reintegro no cuenta.
+  const valor = new Map(todos), grandes = new Set(mayores.map(p => p.num));
+  const sumados = mayores.filter(p => {
+    let hay = 0;
+    for (let i = 0; i < 100; i++) if (valor.has(p.num.slice(0, 3) + String(i).padStart(2, "0"))) hay++;
+    return p.cat !== "quinto" && hay >= 90;
+  });
+  const resto = (n, v) => v - premiosDe(n, sumados, new Set).reduce((s, x) => s + (x.txt === "Reintegro" ? 0 : x.eur), 0);
+  const pedrea = todos.filter(([n, v]) => !grandes.has(n) && resto(n, v) >= PEDREA_DECIMO).map(x => x[0]).sort();
   if (pedrea.length > PEDREA_TOTAL) throw Error("Pedrea imposible: " + pedrea.length);
   return {mayores, pedrea, completa: pedrea.length === PEDREA_TOTAL, actualizado: (+resumen.timestamp || 0) * 1000};
 }
