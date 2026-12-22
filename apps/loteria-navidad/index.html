@@ -47,7 +47,7 @@ table{border-collapse:collapse;width:100%}th,td{text-align:left;padding:10px 8px
 <div class="top"><div class="w">
  <div class="head"><div><h1>Lotería de Navidad 2026</h1></div><button id="ya">Buscar premios ahora</button></div>
  <p id="estado" role="status" style="margin-top:10px">Cargando los premios…</p>
- <label style="display:flex;align-items:center;gap:10px;min-height:44px"><input type="checkbox" id="auto" checked style="min-height:0;width:20px;height:20px">Buscar sola cada 5 minutos mientras la tengas abierta</label>
+ <label style="display:flex;align-items:center;gap:10px;min-height:44px"><input type="checkbox" id="auto" checked style="min-height:0;width:20px;height:20px">Si los datos se retrasan, buscar en prensa cada 5 minutos</label>
  <div class="balls grande" id="g"></div><div class="balls" id="p"></div>
 </div></div>
 <div class="tot"><div class="w"><span>De momento te llevas</span><span class="num" id="total">0 €</span><span id="neto"></span></div></div>
@@ -60,17 +60,28 @@ table{border-collapse:collapse;width:100%}th,td{text-align:left;padding:10px 8px
 <div class="w two"><section><h2>Premios que han salido</h2><table><thead><tr><th>Número</th><th>Premio</th><th>Al décimo</th></tr></thead><tbody id="tab"></tbody></table>
  <details><summary>Corregir o añadir un premio a mano</summary><form id="m"><label>Premio<select id="mc"><option value="pedrea">Pedrea</option></select></label><label>Número<input id="mn" inputmode="numeric" maxlength="5" autocomplete="off"></label><button>Guardar</button><button type="button" class="q" id="mx">Borrar</button></form><p class="s" id="mm" role="status"></p></details></section>
  <section><h2>Pedrea</h2><p id="pi"></p><div id="ped"></div></section></div>
-<div class="w s"><p>Los premios se encuentran buscando en prensa y pueden llegar con retraso o contener errores. Antes de cobrar o tirar un décimo, compruébalo en <a href="https://www.loteriasyapuestas.es/es/loteria-nacional">Loterías y Apuestas del Estado</a>. Cada búsqueda gasta parte de tu uso de Claude.</p></div>
+<div class="w s"><p>Los premios y la pedrea salen de una <a href="https://api-loteria.pabloclementeperez.com/">API no oficial</a> y, si hace falta, de la prensa. Pueden llegar con retraso o contener errores. Antes de cobrar o tirar un décimo, compruébalo en <a href="https://www.loteriasyapuestas.es/es/loteria-nacional">Loterías y Apuestas del Estado</a>. Cada búsqueda en prensa gasta parte de tu uso de Claude.</p></div>
 <script src="premios.js"></script>
 <script>{
 const $=i=>document.getElementById(i),eu=n=>n.toLocaleString("es-ES",{style:"currency",currency:"EUR",useGrouping:"always",minimumFractionDigits:n%1?2:0,maximumFractionDigits:2});
 const el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e};
 const val=n=>/^\d{5}$/.test(n);
+const FEED="https://api-loteria.pabloclementeperez.com/output/",suelta=!window.claude;
+let datos={mayores:[],pedrea:[],completa:false,actualizado:0},dbM=[],dbP=new Set,dbOk=false;
 let db,sample,col,mayores=[],ped=new Set,pedOk=false,mis=[],meta={},listo=false,busy=false,fallos=0,timer,aviso="";
 const TOTAL=Object.values(CATS).reduce((s,c)=>s+c.total,0),fin=()=>mayores.length>=TOTAL;
 for(const k in CATS)$("mc").append(new Option(CATS[k].nombre,k));
 
-function pinta(){
+// Junta el feed con lo añadido a mano o encontrado en prensa. Manda el feed.
+function junta(){mayores=[...datos.mayores];for(const p of dbM)if(!mayores.some(x=>x.num===p.num)&&mayores.filter(x=>x.cat===p.cat).length<CATS[p.cat].total)mayores.push(p);
+  for(const p of mayores)if(p.feed)p.fuentes=dbM.find(x=>x.num===p.num&&x.cat===p.cat)?.fuentes||[];
+  pedOk=datos.completa||dbOk;ped=new Set(datos.completa?datos.pedrea:[...datos.pedrea,...dbP])}
+async function bajar(){const j=async u=>{const x=await fetch(u,{cache:"no-cache"});if(!x.ok)throw Error(x.status);return x.json()};
+  try{if(suelta){const [l,q]=await Promise.all([j(FEED+"LoteriaNavidad.json"),j(FEED+"LoteriaNavidadResumen.json")]);datos=leerFeed(l,q)}else datos=await j("datos.json");
+    listo=true;aviso=""}catch{if(suelta||!listo)aviso="No se han podido bajar los datos.";if(suelta)listo=true}
+  pinta()}
+const alDia=()=>Date.now()-datos.actualizado<18e5||(datos.completa&&datos.mayores.length>=TOTAL);
+function pinta(){junta();
   const mine=new Set(mis.map(d=>d.num));
   $("g").replaceChildren();$("p").replaceChildren();
   for(const k of ["segundo","gordo","tercero","cuarto","quinto"]){const c=CATS[k],l=mayores.filter(p=>p.cat===k);
@@ -82,7 +93,7 @@ function pinta(){
     if(u.length){const a=el("a","s",u.length>1?u.length+" fuentes":"1 fuente");a.href=u[0];c.append(a)}
     r.append(n,c,el("td","",eu(CATS[p.cat].decimo)));t.append(r)}
   if(!mayores.length){const r=el("tr"),d=el("td","","Todavía no hay premios cargados.");d.colSpan=3;d.style.textAlign="left";r.append(d);t.append(r)}
-  $("pi").textContent=pedOk?"Lista completa: 100 € al décimo.":ped.size?`${ped.size} números cargados. Faltan números por cargar: 100 € al décimo.`:"1.794 números con 100 € al décimo. La lista todavía no está cargada, así que tu décimo puede tener pedrea aunque aquí no aparezca.";
+  $("pi").textContent=pedOk?"Lista completa: 100 € al décimo.":ped.size?`Van ${ped.size} de 1.794 números, a 100 € al décimo.`:"1.794 números con 100 € al décimo. La lista todavía no está cargada, así que tu décimo puede tener pedrea aunque aquí no aparezca.";
   $("ped").replaceChildren(...[...ped].sort().map(n=>el("div","",n)));
   let B=0,N=0;const M=$("mis");M.replaceChildren();
   for(const d of mis){const l=premiosDe(d.num,mayores,ped),i=importe(l,d.euros);B+=i.bruto;N+=i.neto;
@@ -98,9 +109,9 @@ function pinta(){
   estado();
 }
 function estado(){
-  const h=meta.actualizado?new Date(meta.actualizado).toLocaleTimeString("es-ES",{hour:"2-digit",minute:"2-digit"}):"";
-  $("estado").textContent=busy?"Buscando premios nuevos… puede tardar un minuto.":!listo?"Cargando los premios…":`Han salido ${mayores.length} de los ${TOTAL} premios grandes.`+(h?` Última consulta a las ${h}.`:"")+(aviso?" "+aviso:"");
-  $("ya").disabled=busy;$("ya").hidden=!sample;
+  const h=Math.max(meta.actualizado||0,datos.actualizado)?new Date(Math.max(meta.actualizado||0,datos.actualizado)).toLocaleTimeString("es-ES",{hour:"2-digit",minute:"2-digit"}):"";
+  $("estado").textContent=busy?"Buscando premios nuevos… puede tardar un minuto.":!listo?"Cargando los premios…":`Han salido ${mayores.length} de los ${TOTAL} premios grandes.`+(h?` Datos de las ${h}.`:"")+(aviso?" "+aviso:"");
+  $("ya").disabled=busy;$("ya").hidden=!sample&&!suelta;$("auto").parentNode.style.display=suelta?"none":"flex";$("m").closest("details").hidden=suelta;
 }
 // Décimos: en la cuenta del usuario; si no hay, en este navegador.
 const local=()=>{try{localStorage.setItem("decimos",JSON.stringify(mis))}catch{}};
@@ -129,33 +140,34 @@ async function buscar(){
       const n=String(p?.num??"").replace(/\D/g,""),f=[...new Set((Array.isArray(p?.fuentes)?p.fuentes:[]).filter(u=>typeof u==="string"&&/^https:\/\//.test(u)))].slice(0,4);
       if(!val(n)||!Object.hasOwn(CATS,p.cat)||!f.length)continue;
       const ya=mayores.find(x=>x.num===n);
-      if(ya){if(ya.cat===p.cat&&!ya.mano&&f.length>(ya.fuentes||[]).length)await db.doc("premios/"+n).set({num:n,cat:p.cat,fuentes:f});continue}
+      if(ya){if(ya.cat===p.cat&&!ya.mano&&!dbM.some(x=>x.num===n&&x.mano)&&f.length>(ya.fuentes||[]).length)await db.doc("premios/"+n).set({num:n,cat:p.cat,fuentes:f});continue}
       if(mayores.filter(x=>x.cat===p.cat).length>=CATS[p.cat].total)continue;
       await db.doc("premios/"+n).set({num:n,cat:p.cat,fuentes:f});
-      if(!mayores.some(x=>x.num===n))mayores=[...mayores,{num:n,cat:p.cat,fuentes:f}];
+      if(!dbM.some(x=>x.num===n))dbM=[...dbM,{num:n,cat:p.cat,fuentes:f}];junta();
     }
     await db.doc("estado/sorteo").set({actualizado:Date.now()});fallos=0;
   }catch(e){fallos++;aviso=e?.code==="not_granted"?"Has denegado el permiso para buscar.":"La última búsqueda ha fallado.";if(e?.code==="not_granted")fallos=9}
   busy=false;pinta();programa();
 }
-function programa(){clearTimeout(timer);if(!sample||!$("auto").checked||fin()||fallos>3)return;
+function programa(){clearTimeout(timer);if(!sample||!$("auto").checked||fin()||fallos>3)return;if(alDia()){timer=setTimeout(programa,3e5);return}
   const espera=Math.max(5000,(meta.actualizado||0)+3e5-Date.now(),fallos?3e5*2**fallos:0);
   timer=setTimeout(()=>document.hidden?0:buscar(),espera)}
-$("ya").onclick=()=>{fallos=0;buscar()};
+$("ya").onclick=()=>{fallos=0;suelta?bajar():buscar()};
 $("auto").onchange=()=>{try{localStorage.setItem("auto",$("auto").checked?1:0)}catch{}fallos=0;programa()};
 document.addEventListener("visibilitychange",()=>{if(!document.hidden&&listo&&!busy)programa()});
 
 async function start(d){
   for(const i of ["num","eur","mn"])if(d?.[i])$(i).value=d[i];
   try{$("auto").checked=localStorage.getItem("auto")!=="0";mis=JSON.parse(localStorage.getItem("decimos"))||[]}catch{}
-  pinta();
+  pinta();await bajar();
+  if(suelta){setInterval(()=>{if(!document.hidden&&!(datos.completa&&datos.mayores.length>=TOTAL))bajar()},12e4);document.addEventListener("visibilitychange",()=>document.hidden||bajar());return}
   const u=n=>window.claude?.use?claude.use(n).catch(()=>null):null;
   const reloj=setTimeout(()=>{if(!listo){listo=true;aviso="No se han podido cargar los datos. Abre la página con tu cuenta de Claude.";pinta()}},15000);
   const [D,U]=await Promise.all([u("db"),u("user")]);db=D;
   if(!db)return;
   const bad=()=>{aviso="Se ha cortado la conexión. Vuelve a abrir la página.";estado()};
-  db.collection("premios").onSnapshot(s=>{mayores=s.docs.map(x=>x.data()).filter(p=>val(p.num)&&Object.hasOwn(CATS,p.cat));clearTimeout(reloj);if(!listo)aviso="";listo=true;pinta()},bad);
-  db.doc("pedrea/lista").onSnapshot(s=>{const x=s.exists?s.data():{};ped=new Set((x.nums||"").split(" ").filter(val));pedOk=!!x.completa;pinta()},bad);
+  db.collection("premios").onSnapshot(s=>{dbM=s.docs.map(x=>x.data()).filter(p=>val(p.num)&&Object.hasOwn(CATS,p.cat));clearTimeout(reloj);if(!listo)aviso="";listo=true;pinta()},bad);
+  db.doc("pedrea/lista").onSnapshot(s=>{const x=s.exists?s.data():{};dbP=new Set((x.nums||"").split(" ").filter(val));dbOk=!!x.completa;pinta()},bad);
   db.doc("estado/sorteo").onSnapshot(s=>{meta=s.exists?s.data():{};estado();if(!busy)programa()},bad);
   const id=U&&await U.id().catch(()=>null);
   if(id){const viejos=mis;col=db.collection("data/users/"+id);
