@@ -1,8 +1,9 @@
 import React from "react";
 import { AbsoluteFill, Sequence, staticFile, useVideoConfig, interpolate } from "remotion";
 import { Audio } from "@remotion/media";
-import type { Manifiesto } from "./tipos";
+import type { Escena, Manifiesto } from "./tipos";
 import { EscenaMundo } from "./mundo/EscenaMundo";
+import { Escena3D } from "./tresd/Escena3D";
 import { Insercion } from "./inserciones/Insercion";
 import { Calendario, Capitulo, Fundido, Grano, LlamadaFinal, Subtitulos, Titulo } from "./ui/Ui";
 import "./fuentes";
@@ -31,6 +32,9 @@ export const Video: React.FC<{ slug: string; manifiesto?: Manifiesto }> = ({ slu
   const esc = m.pieza.escenas;
   let numCap = 0;
   const caps = esc.map((e) => (e.capitulo ? ++numCap : 0));
+  // fondo efectivo: las escenas sin fondo heredan el del plano anterior
+  const fondoEf: Escena["fondo"][] = [];
+  esc.forEach((e, i) => fondoEf.push(e.fondo ?? fondoEf[i - 1]));
   const base = `obras/${slug}/${m.formato}`;
 
   // tramos con voz (para bajar la música mientras se habla)
@@ -62,8 +66,13 @@ export const Video: React.FC<{ slug: string; manifiesto?: Manifiesto }> = ({ slu
         return (
           <Sequence key={`v${i}`} from={bl.inicio - adelanto} durationInFrames={dur + adelanto + (ultimo ? 0 : CRUCE)} name={`${i} ${e.texto.slice(0, 30)}`}>
             <Fundido dur={dur + adelanto + CRUCE} entrada={i === 0 ? 1 : continua ? 1 : adelanto} salida={ultimo ? fps : 0}>
+              {m.graficos === "3d" ? (
+                <Escena3D escena={e} reparto={m.reparto as never} dur={dur + adelanto} env={audio.env} adelanto={adelanto} fondoEf={fondoEf[i]}
+                  desenfoque={!!e.insercion && !e.capitulo} desenfoqueDesde={e.capitulo && e.insercion ? adelanto + Math.round(fps * 3.2) : undefined} />
+              ) : (
               <EscenaMundo escena={e} reparto={m.reparto} dur={dur + adelanto} id={`e${i}`} env={audio.env} adelanto={adelanto} previa={continua ? esc[i - 1] : undefined}
                 desenfoque={!!e.insercion && !e.capitulo} desenfoqueDesde={e.capitulo && e.insercion ? adelanto + Math.round(fps * 3.2) : undefined} />
+              )}
               {e.insercion && (
                 <Sequence from={adelanto + (e.capitulo ? Math.round(fps * 3.2) : 0)} layout="none">
                   <Insercion ins={e.insercion} paleta={m.paleta} dur={dur - (e.capitulo ? Math.round(fps * 3.2) : 0)} />

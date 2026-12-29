@@ -32,6 +32,7 @@ export type Pieza = { escenas: Escena[] }; // la primera escena es la portada, l
 
 export type Guion = {
   slug: string;
+  graficos?: "3d"; // "3d": decorados y personajes en 3D (tresd/), con reflejos, bloom, niebla volumétrica, etalonaje y lluvia
   titulo: string;
   lugar: string;
   epoca: string;
