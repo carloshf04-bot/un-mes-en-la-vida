@@ -136,7 +136,7 @@ const barro = (rep: [number, number]): PBR => {
     const v = (36 + base[i] * 30 + piedras[i] * 10) * charco;
     return [v * 0.92, v * 0.82, v * 0.7];
   });
-  const rug = gris(n, (i) => (alto[i] < 0.3 ? 0.05 : 0.75 + piedras[i] * 0.2));
+  const rug = gris(n, (i) => Math.min(0.95, Math.max(0.18, 0.25 + (alto[i] - 0.25) * 1.6 + piedras[i] * 0.15)));
   return { map: aTextura(color, true, rep), roughnessMap: aTextura(rug, false, rep), normalMap: aTextura(normales(alto, n, 4), false, rep) };
 };
 
@@ -208,7 +208,7 @@ const tarima = (rep: [number, number]): PBR => {
     const junta = g < 0.03;
     alto[i] = junta ? 0 : 0.7 + veta[i] * 0.2;
     const k = (0.7 + tonos[(t * 7 + Math.floor((y / n) * 2 + t * 0.5)) % 64] * 0.4) * (junta ? 0.4 : 1);
-    const v = (110 + Math.sin(y / 9 + veta[i] * 20) * 18) * k;
+    const v = (110 + Math.sin(y / 3 + veta[i] * 6) * 8 + veta[i] * 20) * k;
     return [v * 1.05, v * 0.78, v * 0.5];
   });
   const rug = gris(n, (i) => 0.55 + veta[i] * 0.2);

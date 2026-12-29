@@ -16,4 +16,5 @@ Config.setDefaultPremountInSeconds(2);
 import { existsSync } from "node:fs";
 const SHELL = "/opt/pw-browsers/chromium_headless_shell-1243/chrome-headless-shell-linux64/chrome-headless-shell";
 if (existsSync(SHELL)) Config.setBrowserExecutable(SHELL);
-// Config.setChromiumOpenGlRenderer("swangle");
+// WebGL por software (SwiftShader): necesario para el motor 3D (tresd/) en máquinas sin GPU
+Config.setChromiumOpenGlRenderer("swangle");

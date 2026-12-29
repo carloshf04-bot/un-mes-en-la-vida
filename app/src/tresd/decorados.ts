@@ -31,7 +31,7 @@ const NIEBLA = {
   dia: (): Niebla => ({ densidad: 0.03, caida: 0.12, ruidoK: 0.6, lejos: 120, alturaBase: 0, colorAmbiente: C(0.32, 0.35, 0.4) }),
   atardecer: (): Niebla => ({ densidad: 0.03, caida: 0.14, ruidoK: 0.6, lejos: 110, alturaBase: 0, colorAmbiente: C(0.2, 0.17, 0.2) }),
   // en interiores: humo de tabaco y polvo, que hace visibles los conos de luz de las lámparas
-  interior: (): Niebla => ({ densidad: 0.05, caida: 0.05, ruidoK: 0.5, lejos: 30, alturaBase: 0, colorAmbiente: C(0.006, 0.006, 0.008) }),
+  interior: (): Niebla => ({ densidad: 0.032, caida: 0.05, ruidoK: 0.5, lejos: 30, alturaBase: 0, colorAmbiente: C(0.006, 0.006, 0.008) }),
 };
 const BLOOM = { fuerza: 0.55, radio: 0.5, umbral: 1.6 };
 
@@ -145,8 +145,12 @@ const locomotora = (noche: boolean) => {
 };
 const coche = (noche: boolean, semilla: number) => {
   const g = new THREE.Group();
-  const madera = materialPBR("madera", [2, 1], { color: 0x6a3a26 });
-  g.add(unir([caja(11, 2.6, 2.7, 0, 2.3, 0)], madera));
+  const madera = MAT.c("cocheBarniz", () => materialPBR("madera", [3, 1], { color: 0xc8963c, roughness: 0.5 }));
+  g.add(unir([caja(11, 2.4, 2.7, 0, 2.2, 0)], madera));
+  const marcos: THREE.BufferGeometry[] = [caja(11.2, 0.12, 2.8, 0, 1.0, 0), caja(11.2, 0.1, 2.8, 0, 3.35, 0)];
+  for (let i = 0; i <= 10; i++) marcos.push(caja(0.08, 1.0, 2.76, -5.1 + i * 1.02, 2.7, 0));
+  for (const x of [-5.8, 5.8]) marcos.push(caja(0.6, 0.1, 2.4, x, 1.0, 0), caja(0.06, 1.6, 0.06, x, 1.8, 1.1), caja(0.06, 1.6, 0.06, x, 1.8, -1.1));
+  g.add(unir(marcos, MAT.c("verdeOscuro", () => new THREE.MeshStandardMaterial({ color: 0x24302a, roughness: 0.5 }))));
   const techo = new THREE.Mesh(new THREE.CylinderGeometry(1.5, 1.5, 11.2, 20, 1, false, -Math.PI / 2 + 0.8, Math.PI - 1.6), MAT.tejado()); techo.rotation.z = Math.PI / 2; techo.position.set(0, 2.85, 0); g.add(techo);
   for (let i = 0; i < 10; i++)
     for (const z of [-1.36, 1.36]) {
@@ -181,10 +185,10 @@ export const estacion = (hora: Hora): Decorado => {
   loco.grupo.position.set(6, 0.12, -3);
   escena.add(loco.grupo, ...[0, 1].map((i) => { const k = coche(noche, i); k.position.set(-7.5 - i * 11.6, 0.12, -3); return k; }));
   if (noche) luces.push({ pos: loco.faro.clone().add(loco.grupo.position), color: new THREE.Color(1, 0.85, 0.5), intensidad: 6 });
-  [-14, -2, 10].forEach((x, i) => { const f = farola(x, 4.3, noche, 20 + i); escena.add(f.grupo); if (f.luz) luces.push(f.luz); });
+  [-16, -6, 4, 14].forEach((x, i) => { const f = farola(x, -0.6, noche, 20 + i); escena.add(f.grupo); if (f.luz) luces.push(f.luz); });
   escena.add(arbolDesnudo(18, 8, 21, 1.1), arbolDesnudo(-22, 10, 23, 1.0), colinas(), telegrafo([[-60, -6.5], [-30, -6.5], [0, -6.5], [30, -6.5], [60, -6.5]]));
   for (const l of luces) luzPuntual(escena, l);
-  if (noche) escena.add(new THREE.HemisphereLight(0x223048, 0x0c0a08, 0.25));
+  if (noche) escena.add(new THREE.HemisphereLight(0x34405a, 0x0c0a08, 0.5));
   else { const sol = new THREE.DirectionalLight(0xdfe6f0, 1.6); sol.position.set(-20, 30, 25); escena.add(sol, new THREE.HemisphereLight(0xb8c4d4, 0x3a3428, 1.4)); }
   // vapor de la locomotora: bocanadas que suben y se deshacen
   const humoMat = new THREE.ShaderMaterial({
@@ -202,7 +206,7 @@ export const estacion = (hora: Hora): Decorado => {
   escena.add(lluvia.mesh);
   return {
     escena, luces, centro: new THREE.Vector3(0, 0.45, 2.2), distancia: 9, alturaCam: 2.0,
-    niebla: noche ? NIEBLA.noche() : NIEBLA.dia(), grading: noche ? GRADING.noche() : GRADING.dia(), bloom: BLOOM,
+    niebla: noche ? NIEBLA.noche() : NIEBLA.dia(), grading: noche ? { ...GRADING.noche(), exposicion: 1.05 } : GRADING.dia(), bloom: BLOOM,
     actualizar: (t, cam) => {
       c.actualizar(t); suelo.actualizar(t); lluvia.actualizar(t, cam, luces);
       humoMat.uniforms.t.value = t;
@@ -263,7 +267,7 @@ export const calle = (hora: Hora): Decorado => {
 // ---------- INTERIORES ----------
 // caja de habitación: suelo de tarima, paredes, techo con vigas y ventanas a los lados con la noche o el día lluvioso
 const habitacion = (escena: THREE.Scene, W: number, D: number, H: number, pared: THREE.Material, hora: Hora, ventanasLado = 3) => {
-  const suelo = new THREE.Mesh(new THREE.PlaneGeometry(W, D), MAT.c("tarima", () => materialPBR("tarima", [3, 3], { roughness: 0.9 })));
+  const suelo = new THREE.Mesh(new THREE.PlaneGeometry(W, D), MAT.c("tarima", () => materialPBR("tarima", [7, 7], { roughness: 0.9 })));
   suelo.rotation.x = -Math.PI / 2; suelo.receiveShadow = true; escena.add(suelo);
   escena.add(unir([caja(W, H, 0.2, 0, H / 2, -D / 2), caja(0.2, H, D, -W / 2, H / 2, 0), caja(0.2, H, D, W / 2, H / 2, 0), caja(W, 0.2, D, 0, H, 0)], pared));
   const vigas: THREE.BufferGeometry[] = [];
@@ -501,13 +505,17 @@ export const salaConferencias = (hora: Hora): Decorado => {
   const luces: Luz[] = [];
   habitacion(escena, 14, 12, 6, MAT.c("estuco", () => new THREE.MeshStandardMaterial({ color: 0xb8ac98, roughness: 0.85 })), "noche", 0);
   const marmol = MAT.c("marmol", () => new THREE.MeshStandardMaterial({ color: 0xe0dccf, roughness: 0.35 }));
-  for (const x of [-5, -2.5, 2.5, 5]) escena.add(unir([cilindro(0.3, 5.2, x, 0.4, -4.5, 20, 0.26), caja(0.8, 0.4, 0.8, x, 0.2, -4.5), caja(0.8, 0.4, 0.8, x, 5.8, -4.5)], marmol));
-  escena.add(unir([caja(8, 0.4, 3, 0, 0.2, -3.5)], MAT.madera()));
-  escena.add(unir([caja(0.7, 1.1, 0.5, 1.4, 0.95, -2.8)], MAT.madera()));
-  const b = new THREE.Mesh(new THREE.SphereGeometry(0.07, 16, 12), MAT.bombilla()); b.scale.y = 1.4; b.position.set(-1.2, 1.6, -2.8); escena.add(b);
-  escena.add(unir([cilindro(0.3, 0.05, -1.2, 0.9, -2.8, 20), cilindro(0.02, 0.6, -1.2, 0.95, -2.8, 6)], MAT.madera()));
+  for (const x of [-5.5, -3.2, 3.2, 5.5]) escena.add(unir([cilindro(0.3, 5.2, x, 0.4, -5.2, 20, 0.26), caja(0.8, 0.4, 0.8, x, 0.2, -5.2), caja(0.8, 0.4, 0.8, x, 5.8, -5.2)], marmol));
+  escena.add(unir([caja(9, 0.4, 4, 0, 0.2, -3.0)], MAT.c("tarimaOscura", () => materialPBR("tarima", [6, 6], { color: 0x8a6a50 }))));
+  escena.add(unir([caja(14, 1.4, 0.08, 0, 0.7, -5.9)], MAT.madera()));
+  escena.add(unir([caja(0.7, 1.1, 0.5, 1.5, 0.95, -3.2)], MAT.madera()));
+  // pizarra con el dibujo de la lámpara y cortinaje de terciopelo
+  escena.add(unir([caja(3, 1.8, 0.06, -3.4, 2.6, -5.85)], MAT.c("pizarra", () => new THREE.MeshStandardMaterial({ color: 0x1e2422, roughness: 0.9 }))));
+  for (const x of [-6.4, 6.4]) escena.add(unir([caja(1.2, 5.6, 0.2, x, 2.8, -5.7)], MAT.c("terciopelo", () => materialPBR("pano", [2, 4], { color: 0x5a1a22 }))));
+  const b = new THREE.Mesh(new THREE.SphereGeometry(0.07, 16, 12), MAT.bombilla()); b.scale.y = 1.4; b.position.set(-1.3, 1.6, -3.0); escena.add(b);
+  escena.add(unir([cilindro(0.3, 0.05, -1.3, 0.9, -3.0, 20), cilindro(0.02, 0.6, -1.3, 0.95, -3.0, 6), caja(0.8, 0.5, 0.6, -1.3, 0.65, -3.0)], MAT.madera()));
   const l = { pos: b.position.clone(), color: CALIDA_LUZ, intensidad: 3 }; luces.push(l); luzPuntual(escena, l, 16, 6);
-  const d = interiorBase(escena, luces, hora, new THREE.Vector3(0, 0.4, -1.8), 6);
+  const d = interiorBase(escena, luces, hora, new THREE.Vector3(0, 0.4, -2.2), 6);
   return d;
 };
 

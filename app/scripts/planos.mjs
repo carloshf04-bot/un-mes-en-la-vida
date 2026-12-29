@@ -29,7 +29,7 @@ for (let i = 0; i < audios.length; i++) {
   const dur = Math.ceil((audios[i].duracion + COLCHON) * FPS);
   if (!solo || solo.includes(i)) {
     const out = join(dir, `escena-${String(i).padStart(3, "0")}.png`);
-    await renderStill({ composition: comp, serveUrl, output: out, frame: Math.min(comp.durationInFrames - 1, inicio + Math.floor(dur * 0.6)), inputProps: { slug }, scale: 0.4, browserExecutable });
+    await renderStill({ composition: comp, serveUrl, output: out, frame: Math.min(comp.durationInFrames - 1, inicio + Math.floor(dur * 0.6)), inputProps: { slug }, scale: 0.4, browserExecutable, chromiumOptions: { gl: "swangle" } });
     hechos.push(out);
     process.stdout.write(`${i} `);
   }

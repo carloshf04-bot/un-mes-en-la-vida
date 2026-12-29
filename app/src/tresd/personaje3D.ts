@@ -76,6 +76,7 @@ export class Personaje3D {
       rod.position.y = -0.45;
       m.add(rod);
       rod.add(capsula(0.072, 0.37, pantalon));
+      rod.add(elipsoide(0.078, 0.078, 0.078, pantalon, 12));
       const pie = mesh(new THREE.CapsuleGeometry(0.05, 0.14, 4, 10), zap);
       pie.rotation.x = Math.PI / 2;
       pie.position.set(0, -0.46, 0.05);
@@ -138,9 +139,11 @@ export class Personaje3D {
       this.pecho.add(h);
       const manga = this.mujer ? matPano(r.color) : r.tipo === "camisa" ? camisa : chaqueta;
       h.add(capsula(0.068, 0.25, manga));
+      h.add(elipsoide(0.075, 0.07, 0.075, manga, 14));
       c.position.y = -0.3;
       h.add(c);
       c.add(capsula(0.058, 0.21, manga));
+      c.add(elipsoide(0.062, 0.062, 0.062, manga, 12));
       if (r.tipo !== "camisa" && !this.mujer) { const puno = mesh(new THREE.CylinderGeometry(0.044, 0.046, 0.03, 12), camisa); puno.position.y = -0.255; c.add(puno); }
       const mano = elipsoide(0.045, 0.065, 0.03, piel, 14);
       mano.position.y = -0.31;
@@ -166,7 +169,7 @@ export class Personaje3D {
     this.cabeza.add(nariz);
     const punta = elipsoide(0.016, 0.014, 0.014, piel, 10); punta.position.set(0, 0.085, 0.128); this.cabeza.add(punta);
     for (const lado of [-1, 1]) {
-      const oreja = elipsoide(0.016, 0.03, 0.012, piel, 10); oreja.position.set(lado * 0.098, 0.11, 0); this.cabeza.add(oreja);
+      const oreja = elipsoide(0.013, 0.026, 0.01, piel, 10); oreja.position.set(lado * 0.096, 0.11, -0.005); this.cabeza.add(oreja);
       const ojo = elipsoide(0.017, 0.014, 0.01, matLiso("#f4f0ea", 0.15), 12); ojo.position.set(lado * 0.038, 0.128, 0.094); this.cabeza.add(ojo);
       const iris = elipsoide(0.009, 0.009, 0.006, matLiso("#3a2c22", 0.1), 10); iris.position.set(lado * 0.038, 0.128, 0.102); this.cabeza.add(iris);
       const brillo = elipsoide(0.0025, 0.0025, 0.002, new THREE.MeshStandardMaterial({ color: 0xffffff, emissive: 0xffffff, emissiveIntensity: 0.6 }), 6); brillo.position.set(lado * 0.038 + 0.003, 0.131, 0.106); this.cabeza.add(brillo);
@@ -178,8 +181,10 @@ export class Personaje3D {
     this.cabeza.add(this.boca);
     // pelo
     const p = L.peinado ?? "corto";
-    const casquete = mesh(new THREE.SphereGeometry(1, 28, 18, 0, Math.PI * 2, 0, Math.PI * (this.mujer ? 0.58 : 0.5)), pelo);
-    casquete.scale.set(0.103, 0.125, 0.114); casquete.position.y = 0.115; casquete.rotation.x = -0.2;
+    const casquete = mesh(new THREE.SphereGeometry(1, 28, 18, 0, Math.PI * 2, 0, Math.PI * (this.mujer ? 0.56 : 0.44)), pelo);
+    casquete.scale.set(0.104, 0.128, 0.116); casquete.position.y = 0.118; casquete.rotation.x = -0.35;
+    const nuca = elipsoide(0.095, 0.075, 0.06, pelo, 16); nuca.position.set(0, 0.12, -0.06); this.cabeza.add(nuca);
+    const tupe = elipsoide(0.07, 0.03, 0.05, pelo, 14); tupe.position.set(0.015, 0.215, 0.04); tupe.rotation.z = -0.2; this.cabeza.add(tupe);
     this.cabeza.add(casquete);
     if (!this.mujer) for (const lado of [-1, 1]) { const pat = elipsoide(0.01, 0.03, 0.02, pelo, 8); pat.position.set(lado * 0.093, 0.1, 0.03); this.cabeza.add(pat); }
     if (p === "mono") { const mono = elipsoide(0.05, 0.045, 0.045, pelo); mono.position.set(0, 0.17, -0.09); this.cabeza.add(mono); }

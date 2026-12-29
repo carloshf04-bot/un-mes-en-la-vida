@@ -45,7 +45,7 @@ export const Escena3D: React.FC<{
       const p = new Personaje3D(look ?? { piel: "#e0c0a0", pelo: "#3a2a20", ropa: { tipo: "camisa", color: "#ccc", color2: "#333", detalle: "#555" } }, i + 1);
       const base = dec.centro.clone().add(new THREE.Vector3((pj.x ?? 0) * lateral, 0, -Math.abs(pj.x ?? 0) * 0.4));
       const mirar = pj.mirar ?? ((pj.x ?? 0) > 0.2 ? -1 : 1);
-      const rotY = mirar * 0.5; // de cara a la cámara, girado un poco hacia donde mira
+      const rotY = escena.camara === "retrato" ? -0.25 : mirar * 0.5; // de cara a la cámara, girado un poco hacia donde mira
       p.raiz.position.copy(base);
       p.raiz.rotation.y = rotY;
       dec.escena.add(p.raiz);
@@ -75,7 +75,13 @@ export const Escena3D: React.FC<{
     const cam = escena.camara ?? "lenta";
     const pos = new THREE.Vector3(), mira = new THREE.Vector3();
     const prota = s.pjs[0];
-    if (cam === "cerca" && prota) {
+    if (cam === "retrato" && prota) {
+      // miniatura: plano de pecho; en horizontal el personaje queda en el tercio derecho, en vertical abajo en el centro
+      const vertical = height > width;
+      const cab = prota.base.clone().add(new THREE.Vector3(0, 1.5 * prota.p.escala, 0));
+      pos.copy(cab).add(vertical ? new THREE.Vector3(0, 0.35, 2.6) : new THREE.Vector3(-0.85, 0.05, 2.5));
+      mira.copy(cab).add(vertical ? new THREE.Vector3(0, 0.55, 0) : new THREE.Vector3(-0.85, -0.05, 0));
+    } else if (cam === "cerca" && prota) {
       const cab = prota.base.clone().add(new THREE.Vector3(0, 1.55 * prota.p.escala, 0));
       pos.copy(cab).add(new THREE.Vector3(Math.sin(prota.rotY) * 0.4 + 0.15, 0.05, 2.3 - e * 0.25));
       mira.copy(cab).add(new THREE.Vector3(0, -0.12, 0));
@@ -113,7 +119,7 @@ export const Escena3D: React.FC<{
     s.dec.actualizar(t, s.cam);
     s.post.render(s.dec.escena, s.cam, t, s.dec.luces, s.dec.niebla, s.dec.grading);
     continueRender(h);
-  }, [frame, fps, dur, escena, env, adelanto]);
+  }, [frame, fps, dur, escena, env, adelanto, width, height]);
 
   const borroso = desenfoque || (desenfoqueDesde !== undefined && frame >= desenfoqueDesde);
   return (

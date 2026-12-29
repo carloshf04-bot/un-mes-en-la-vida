@@ -2,6 +2,7 @@ import React from "react";
 import { AbsoluteFill, useVideoConfig } from "remotion";
 import type { Manifiesto, Escena } from "./tipos";
 import type { Accion, Emocion } from "./personajes/tipos";
+import { Escena3D } from "./tresd/Escena3D";
 import { EscenaMundo } from "./mundo/EscenaMundo";
 import { Prop } from "./mundo/Props";
 import { emoji, sans, serif } from "./fuentes";
@@ -22,6 +23,9 @@ export const Miniatura: React.FC<{ slug: string; manifiesto?: Manifiesto }> = ({
   const cfg = m.publicacion?.miniatura ?? { texto: m.titulo.toUpperCase() };
   const escenas = m.pieza.escenas;
   const base: Escena = escenas[Math.min(escenas.length - 1, Math.max(0, cfg.escena ?? 0))];
+  // fondo efectivo de la escena elegida (las escenas sin fondo heredan el anterior)
+  let fondoMini = base.fondo;
+  for (let j = Math.min(escenas.length - 1, Math.max(0, cfg.escena ?? 0)); !fondoMini && j >= 0; j--) fondoMini = escenas[j].fondo;
   const quien = cfg.quien ?? base.personajes?.[0]?.quien ?? Object.keys(m.reparto)[0];
   const escena: Escena = {
     ...base,
@@ -41,7 +45,11 @@ export const Miniatura: React.FC<{ slug: string; manifiesto?: Manifiesto }> = ({
   return (
     <AbsoluteFill style={{ background: "#000" }}>
       {/* en la miniatura, niños y personajes bajos a tamaño adulto: el encuadre "retrato" está pensado para altura 1 */}
+      {m.graficos === "3d" ? (
+        <Escena3D escena={escena} reparto={m.reparto as never} dur={60} env={[]} fondoEf={fondoMini} />
+      ) : (
       <EscenaMundo escena={escena} reparto={{ ...m.reparto, [quien]: { ...m.reparto[quien], altura: Math.max(1, m.reparto[quien]?.altura ?? 1) } }} dur={60} id="mini" env={[]} />
+      )}
       <AbsoluteFill
         style={{
           background: vertical
