@@ -536,7 +536,7 @@
         "camara": "general"
       },
       {
-        "texto": "Aquella lámpara aguantó unas catorce horas, no las cuarenta que contarán algunos. Y lo de las diez mil maneras que no funcionan no tiene fuente. Lo más antiguo es de mil novecientos diez, y habla de baterías.",
+        "texto": "Aquella lámpara aguantó unas catorce horas, no las cuarenta que contarán algunos. Y lo de las diez mil maneras que no funcionan no tiene fuente. Lo más antiguo saldrá en mil novecientos diez, y hablará de baterías.",
         "drama": 0.65,
         "personajes": [
           {
@@ -946,7 +946,7 @@
       },
       {
         "dia": 5,
-        "texto": "El más joven es Fráncis Yel, de diecinueve años. Entró en febrero y lo apunta todo en un diario. Por él sabemos cómo vivíamos aquí.",
+        "texto": "El más joven es Fráncis Yel, de diecinueve años. Entró en febrero y lo apunta todo en un diario. Gracias a él se sabrá cómo vivíamos aquí.",
         "drama": 0.55,
         "personajes": [
           {
@@ -1279,7 +1279,7 @@
             },
             {
               "icono": "👶",
-              "nombre": "William Leslie, de 14 meses"
+              "nombre": "William Leslie, de 13 meses"
             }
           ]
         }
@@ -1668,7 +1668,8 @@
             "habla": false
           }
         ],
-        "camara": "general"
+        "camara": "general",
+        "capitulo": "Nochevieja en Menlo Park"
       },
       {
         "dia": 24,
@@ -1826,7 +1827,6 @@
       },
       {
         "dia": 25,
-        "capitulo": "Nochevieja en Menlo Park",
         "texto": "No todos aplauden. En el Niu Iork Táims, el profesor Jénri Mórton, del instituto Stívens, protesta contra mi luz. Es un físico serio, y su duda pesa.",
         "drama": 0.7,
         "fondo": {
@@ -1925,7 +1925,7 @@
       },
       {
         "dia": 26,
-        "texto": "Abro las puertas al público. El Jérald escribe que cada tren de la noche deja por lo menos un par de docenas de visitantes.",
+        "texto": "Abro las puertas al público. El Jérald escribe que cada tren de la noche deja por lo menos unos cuarenta visitantes.",
         "drama": 0.7,
         "fondo": {
           "lugar": "calle",
@@ -2107,7 +2107,7 @@
       },
       {
         "dia": 28,
-        "texto": "La gente se pega al vidrio, buscando la llama. No hay llama. Solo un hilo de carbono en herradura que brilla en el vacío.",
+        "texto": "La gente se pega al vidrio, buscando la llama. No hay llama. Solo una tira de cartulina hecha carbón, en herradura, que brilla en el vacío.",
         "drama": 0.8,
         "fondo": {
           "lugar": "interior",
@@ -2156,7 +2156,7 @@
       },
       {
         "dia": 28,
-        "texto": "En el laboratorio arden veinticinco lámparas, ocho en el despacho y veinte por la calle y algunas casas. Cincuenta y tres en total, según el recuento del Jérald.",
+        "texto": "En el laboratorio arden veinticinco lámparas, ocho en la oficina y veinte por la calle y algunas casas. Cincuenta y tres en total, según el recuento del Jérald.",
         "drama": 0.75,
         "personajes": [],
         "camara": "subir",
@@ -2173,7 +2173,7 @@
               "nombre": "8 en la oficina y la contaduría"
             },
             {
-              "icono": "🏮",
+              "icono": "💡",
               "nombre": "20 en la calle y en algunas casas"
             }
           ]
@@ -2220,7 +2220,7 @@
       },
       {
         "dia": 28,
-        "texto": "En plena Nochevieja, alguien intenta dejar mi luz a oscuras con un cortocircuito. Es lo que más temía. Y varias lámparas acaban en bolsillos ajenos.",
+        "texto": "En plena Nochevieja, alguien intenta dejar mi luz a oscuras con un cortocircuito. Imagino que era lo que más temía. Y varias lámparas acaban en bolsillos ajenos.",
         "drama": 0.9,
         "fondo": {
           "lugar": "calle",
@@ -2526,7 +2526,7 @@
         }
       },
       {
-        "texto": "Ese mismo año cambiamos la cartulina por bambú, que dura mucho más. Y en mil ochocientos ochenta y dos abrimos la planta eléctrica de la calle Perl, en Niu Iork.",
+        "texto": "Ese mismo año cambiamos la cartulina por bambú. Y en mil ochocientos ochenta y dos abrimos la planta eléctrica de la calle Perl, en Niu Iork.",
         "drama": 0.6,
         "fondo": {
           "lugar": "calle",

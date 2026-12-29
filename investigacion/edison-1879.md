@@ -134,7 +134,7 @@
 - **Últimos días de diciembre:** la gente empieza a venir **antes** de la fecha oficial: cientos cada noche. [V, vol. 5]
 
 ### Semana 5 — Nochevieja en Menlo Park (29 dic. – 4 ene.)
-- **29 dic. (lunes):** **empieza la exhibición pública** en el laboratorio y sus alrededores (la cronología dice "c. 29 de diciembre"). El *Herald*: "the afternoon trains brought some visitors, but in the evening every train set down a couple of score at least" ("los trenes de la tarde trajeron algunos visitantes, pero por la noche cada tren dejaba por lo menos un par de docenas"). Carta de Edison a Goddard: ninguna compañía de gas puede dar 1.000 pies cúbicos de gas al precio que dicen, contando las fugas; él reúne cifras para rebatirlas. [V la exhibición y la carta; D la cifra de 35 centavos]
+- **29 dic. (lunes):** **empieza la exhibición pública** en el laboratorio y sus alrededores (la cronología dice "c. 29 de diciembre"). El *Herald*: "the afternoon trains brought some visitors, but in the evening every train set down a couple of score at least" ("los trenes de la tarde trajeron algunos visitantes, pero por la noche cada tren dejaba por lo menos unos cuarenta"; a couple of score = dos veintenas). Carta de Edison a Goddard: ninguna compañía de gas puede dar 1.000 pies cúbicos de gas al precio que dicen, contando las fugas; él reúne cifras para rebatirlas. [V la exhibición y la carta; D la cifra de 35 centavos]
   - El *Philadelphia Public Ledger* publica su crónica. [V que existe]
 - **30 dic. (martes):** el *Herald*: "Menlo Park [was] thronged with visitors coming from all directions" ("Menlo Park estaba abarrotado de visitantes que venían de todas partes"). Otro texto del *Herald* entrevista a Edison; el *New York Sun* repasa el estado de la compañía. [V]
 - **31 dic. (miércoles) — LA NOCHEVIEJA** [C el día de la semana]:
@@ -342,7 +342,7 @@ Evitar en `texto` palabras con z/ce/ci cuando haya sinónimo: «luz» es inevita
    - el **cuaderno de Batchelor** del 22 de octubre ("experimentos muy interesantes con carbones de hilo de algodón") [V];
    - el **telegrama a Londres** del 21 de diciembre [V];
    - las **cartas de Upton** del 7 (el domingo de trabajo), 21 (el *Herald*, "algo grande") y 28 de diciembre (la acción a 3.500 dólares) [V];
-   - el **New York Herald**: "como la suave puesta de sol de un otoño italiano" (21 dic.), "cada tren dejaba por lo menos un par de docenas" (29 dic.), "abarrotado de visitantes" (30 dic.), y la orden de dejar encendidas la casa y las farolas (2 ene.) [V];
+   - el **New York Herald**: "como la suave puesta de sol de un otoño italiano" (21 dic.), "cada tren dejaba por lo menos unos cuarenta" (29 dic.), "abarrotado de visitantes" (30 dic.), y la orden de dejar encendidas la casa y las farolas (2 ene.) [V];
    - la frase de **enero de 1880** sobre las velas y los "extravagantes" [V];
    - el recuento de lámparas del *Herald* [V].
 2. **Qué es imaginado (decirlo):** los pensamientos de Edison, las conversaciones con Batchelor, Upton, Jehl, Kruesi o Mary, lo que hizo cada día sin documento, la comida de Nochevieja, quién encendió el interruptor, las reacciones concretas de los visitantes.
