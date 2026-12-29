@@ -470,6 +470,8 @@ export const salon = (hora: Hora): Decorado => {
   escena.add(new THREE.Mesh(cilindro(0.015, 0.35, -0.6, 0.8, -2.8, 6), MAT.madera()));
   const lm = { pos: b.position.clone(), color: CALIDA_LUZ, intensidad: 2 }; luces.push(lm); luzPuntual(escena, lm, 10, 5);
   const alf = new THREE.Mesh(new THREE.PlaneGeometry(4.5, 3), MAT.c("alfombra", () => materialPBR("pano", [3, 2], { color: 0x6a2a2a }))); alf.rotation.x = -Math.PI / 2; alf.position.set(0, 0.005, -0.5); escena.add(alf);
+  const relleno = new THREE.PointLight(0xffc890, 9, 14, 1.6); relleno.position.set(0, 3.3, 0.5); escena.add(relleno);
+  escena.add(new THREE.HemisphereLight(0x8a6a58, 0x2a1810, 0.55));
   const d = interiorBase(escena, luces, hora, new THREE.Vector3(0, 0, 0.6), 5.5);
   d.actualizar = (t) => {
     llamas.forEach((f, i) => { const k = 0.8 + Math.sin(t * 9 + i * 1.7) * 0.15 + Math.sin(t * 17 + i) * 0.08; f.scale.set(1, k, 1); });
@@ -526,7 +528,7 @@ export const elegirDecorado = (fondo: { lugar?: string; hora?: string; props?: (
   const props = (fondo?.props ?? []).map((p) => (typeof p === "string" ? p : p.tipo));
   const h: Hora = hora === "amanecer" ? "dia" : hora;
   if (lugar !== "interior") {
-    if (props.includes("tren")) return { clave: `estacion-${h}`, crear: () => estacion(h) };
+    if (props.includes("tren") && !props.includes("laboratorio-menlo")) return { clave: `estacion-${h}`, crear: () => estacion(h) };
     if (props.includes("casa") && !props.includes("laboratorio-menlo")) return { clave: `calle-${h}`, crear: () => calle(h) };
     return { clave: `exterior-${h}`, crear: () => exteriorLaboratorio(h) };
   }
