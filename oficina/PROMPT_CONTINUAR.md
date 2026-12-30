@@ -142,4 +142,4 @@ Mira también `oficina/temas.json`, `registro.md` e `ideas/banco.md`.
 | dickens-1843 | DICKENS | *Canción de Navidad*, 1843 |
 | tsunami-2004 | NIÑO PESCADOR | tsunami del Índico en Sri Lanka, 2004 |
 
-Ya investigados y reservados para la semana pendiente: DC-3 1948 (RADIOTELEGRAFISTA), Ládoga 1941 (CONDUCTOR DEL HIELO), doce uvas 1909 (NIÑA VIÑATERA), Edison 1879 (EDISON) y melaza de Boston 1919 (REPARTIDOR DE BOSTON).
+Ya investigados y reservados para la semana pendiente: DC-3 1948 (RADIOTELEGRAFISTA), Ládoga 1941 (CONDUCTOR DEL HIELO), doce uvas 1909 (NIÑA VIÑATERA) y melaza de Boston 1919 (REPARTIDOR DE BOSTON). Edison 1879 (EDISON) ya está hecho, en 3D (`"graficos": "3d"`).
