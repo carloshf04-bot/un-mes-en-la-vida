@@ -193,6 +193,10 @@ La voz (Chatterbox, narrador de España, con `"velocidad": 1.15`) lee unas **120
 
 - **cuaderno:** hoja de papel sepia con `titulo` y `firma` (opcionales). Con `filas`, una fila por noche al estilo de Galileo: la fecha, «Ori.» a la izquierda, Júpiter como un círculo, un asterisco por luna en sus posiciones (las mismas `lunas` y `tamanos` que en la vista `jupiter`) y «Occ.» a la derecha; con `"nublado": true` la fila dice «nubes». Las filas aparecen una tras otra; caben bien hasta 5–6. Con `"dibujo": "luna"` y `fase`, una acuarela sepia de la Luna.
 
+## Episodios en 3D (`"graficos": "3d"`)
+
+Con `"graficos": "3d"` en la raíz del guion, cada escena se dibuja con el motor three.js de `app/src/tresd/` en lugar de los fondos SVG: geometría detallada, texturas PBR procedurales, reflejos planos en suelo mojado, bloom emisivo, niebla volumétrica, etalonaje y lluvia. El campo `fondo` se interpreta igual (lugar, hora, props), pero se elige un decorado 3D (`elegirDecorado` en `decorados.ts`): exterior del laboratorio, estación (prop `tren` sin `laboratorio-menlo`), calle (`casa`), taller (`dinamo`/`maquina`), salón (`chimenea`+`cuadro`), casa de cristal, sala de conferencias (`columna`) o despacho. Los decorados hoy son los de Menlo Park 1879: para otra época hay que añadir decorados nuevos. Subtítulos, inserciones, calendario y shorts funcionan igual. Render por software: unas 9 h por episodio de 11 min (`remotion.config.ts` usa `swangle`). Revisa siempre con `planos.mjs` antes del render completo.
+
 ## Emojis prohibidos o engañosos
 
 - **🗼** es la Torre de Tokio, no un faro. Usa el prop `faro`.
